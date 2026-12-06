@@ -6,18 +6,27 @@ of RAM)". Everything computed here is floating point except what the exact check
 has been read by a person; nothing is formalized. The route, the statements and the risks are in `../PLAN.md`; the
 steps A to D are those of `../PLAN-FAST.md`. Current state: `STATE.md` in this folder.*
 
-Server twin: `worldstream:~/Extrapolation/N15/camp` (the programs, the records and the certificates live there; the
-local folder holds the programs and copies of the small records).
+> **Paused on 6 December 2026 and handed over: read `../HANDOFF.md` first.** Since that day the scripts do not
+> depend on the first machine any more: the folder of the campaign is found from the place of `run/env.sh`, and the
+> machine's figures (CPU set, threads, memory, interpreter) are in `run/site.sh` (not in git; `run/site.sh.example`,
+> `bash run/sitecheck.sh`). Where this file names `worldstream`, `~/Extrapolation/N15/camp`, the CPU set
+> `16-31,48-63` or 60 GiB, it speaks of the first machine.
+
+The first machine: `worldstream:~/Extrapolation/N15/camp` (the programs, the records, the certificates and the
+solver's solutions live there). The repository holds the programs and the records; the certificates are files of
+its release (`../HANDOFF.md`, Section 3).
 
 ## 1. The budget and how it is kept
 
-* **CPU.** Every process of the campaign runs inside the CPU set `16-31,48-63`: the 16 physical cores 16 to 31 with
-  both of their hardware threads (`run/env.sh`; on this machine CPU `i` and CPU `i + 32` are the two threads of core
-  `i`). Everything that computes is started through `run/in.sh` or `run/enumx.sh`, which apply `taskset` and nice 19.
-  So the campaign cannot use more than 32 hardware threads on 16 cores, whatever it starts.
+* **CPU.** Every process of the campaign runs inside the CPU set `CPUSET` of `run/site.sh`; on the first machine
+  `16-31,48-63`: the 16 physical cores 16 to 31 with both of their hardware threads (there CPU `i` and CPU `i + 32`
+  are the two threads of core `i`). Everything that computes is started through `run/in.sh` or `run/enumx.sh`, which apply `taskset` and nice 19.
+  So the campaign cannot use more than these hardware threads (32 on 16 cores on the first machine), whatever it
+  starts.
 * **Memory.** The supervisor counts the resident memory of the processes inside that CPU set and ends the
-  enumeration's master if they hold 60 GiB together (or if less than 4 GiB are left on the machine); the caps of the
-  levels (`levels.conf`) are set so that enumeration, one cell of the top and the certificate pass stay below that.
+  enumeration's master if they hold `BUDGET_GIB` together (60 GiB on the first machine; or if less than 4 GiB are
+  left on the machine); the caps of the levels (`levels.conf`) are reckoned from that figure so that enumeration,
+  the cells of the top beside it and the certificate pass stay below it.
 * **Other work on the machine is not touched.** No file of `N16/` is written (the interpreter `~/N16/env/py` is used
   read-only, and the programs here are copies). Processes are ended by process number only.
 
@@ -33,7 +42,7 @@ It runs the levels one after the other with the settings of `enum/campaign-C20/l
    (`audit/`: the reviewer's programs of the N = 16 study with the constants of 15 points) and the exact certificates
    of all excluding solves (`run/certall.py`). A hole in the audit writes `HOLD` and `ALARM`.
 
-One command shows everything: `ssh -o BatchMode=yes worldstream 'bash ~/Extrapolation/N15/camp/run/status.sh'`.
+One command shows everything: `bash run/status.sh` on the server (over ssh: `ssh -o BatchMode=yes SERVER 'bash <camp>/run/status.sh'`).
 
 | file (server, below `camp/`) | what |
 |---|---|
@@ -42,14 +51,15 @@ One command shows everything: `ssh -o BatchMode=yes worldstream 'bash ~/Extrapol
 | `enum/C20/run.log` | the log of the enumeration itself; `touch enum/C20/STOP` stops everything gently |
 | `rec/C20/level-L<k>.json`, `states-L<k>.jsonl`, `cands-L<k>.jsonl` | the row, the kept states and the decisions of each level |
 | `rec/solves.jsonl` | one line per solve |
-| `sol/` | the solutions of the excluding solves (the certificates are made from them) |
-| `cert/` | certificates and reports of the excluding solves; `cert/FAILED.txt` must stay empty |
+| `sol/` | the solutions of the excluding solves (the certificates are made from them; not in the repository: a solution is needed only until its certificate is written) |
+| `cert/` | certificates and reports of the excluding solves (the files are in the release of the repository; `python3 run/certcount.py` gives the account); `cert/FAILED.txt` must not exist |
 | `audit/out/audit-L<k>.t1.out`, `.t2.out` | the audit of each level: `HOLES: 0`, `PROBLEMS: 0` expected |
 
 To stop: `touch enum/C20/STOP` (gentle; the supervisor ends with the run). To pause between levels: `touch
 enum/campaign-C20/HOLD`. To continue: remove the file, or start the supervisor again with the same command:
 
-    ssh -n -f worldstream 'cd ~/Extrapolation/N15/camp && setsid nohup nice -n 19 bash run/campaign.sh C20 1 15 > /dev/null 2>&1 < /dev/null &'
+    cd <camp> && setsid nohup nice -n 19 bash run/campaign.sh C20 1 15 > /dev/null 2>&1 < /dev/null &
+    (over ssh: ssh -n -f SERVER 'cd <camp> && setsid nohup nice -n 19 bash run/campaign.sh C20 1 15 > /dev/null 2>&1 < /dev/null &')
 
 ## 3. The two source folders
 

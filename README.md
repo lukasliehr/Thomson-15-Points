@@ -1,4 +1,27 @@
-# N = 15 on S² (Coulomb): strategy study
+# Thomson problem for 15 points on the sphere: a computer-assisted proof in progress
+
+**This repository holds a computation that aims at a computer-assisted proof that the known configuration of 15
+points is, up to congruence, the only minimizer of the Coulomb energy on the unit sphere. It was paused on
+6 December 2026, about a third of the way, to be continued on another machine. Nothing here is a proof yet.**
+
+**Start with [`HANDOFF.md`](HANDOFF.md):** what exists, how to set up a machine, how to start again, what is left.
+
+| | |
+|---|---|
+| [`HANDOFF.md`](HANDOFF.md) | the hand-over |
+| [`camp/`](camp/) | the campaign: programs, records, logs; its state is [`camp/STATE.md`](camp/STATE.md) |
+| [`PLAN-FAST.md`](PLAN-FAST.md), [`PLAN.md`](PLAN.md) | the plan that is carried out; the route, the statements and the risks |
+| [`s1/`](s1/) | the study behind the plans ([`s1/NOTES.md`](s1/NOTES.md)) and the programs that design the covers |
+| [`env/`](env/) | how to build the interpreter |
+| release `pause-2026-12-06` | the exact certificates made so far (5.4 GB) |
+| everything else at the top level | the first study of 27 November 2026, described below; background only. Its `STATE.md` is the state of that study, not of the campaign |
+
+Everything is floating point except what the exact checkers print; nothing has been reviewed by a person; nothing
+is formalized.
+
+---
+
+## The first study (27 November 2026): N = 15 on S² (Coulomb), strategy study
 
 Everything here is floating point: no number is a certificate and nothing is a proof, unless a line says "proved".
 The result of the study is `STRATEGY.md`; the running state is `STATE.md`.

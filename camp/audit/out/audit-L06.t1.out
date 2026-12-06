@@ -1,0 +1,15 @@
+ends of the levels: {1: '2026-12-05T19:38:28', 2: '2026-12-05T19:38:38', 3: '2026-12-05T19:38:48', 4: '2026-12-05T19:39:03', 5: '2026-12-05T19:39:26', 6: '2026-12-05T19:41:47', 7: '2026-12-05T20:02:50', 8: '2026-12-05T22:35:14', 9: '2026-12-06T09:03:35'}
+19970 solves on record for theta = 1/5 at degree 4 or 6; 7837 excluded patterns; by size [(1, 1), (2, 1), (3, 2), (4, 2), (5, 13), (6, 67), (7, 512), (8, 1331), (9, 4120), (10, 1788)]
+level 1: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 2: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 3: 2 kept states in the file (level file: 2), 2 classes up to isomorphism (0 duplicates), 2 classes without the current point; sample_fraction 1.0 thin None
+level 4: 7 kept states in the file (level file: 7), 7 classes up to isomorphism (0 duplicates), 7 classes without the current point; sample_fraction 1.0 thin None
+level 5: 29 kept states in the file (level file: 29), 29 classes up to isomorphism (0 duplicates), 29 classes without the current point; sample_fraction 1.0 thin None
+level 6: 131 kept states in the file (level file: 131), 131 classes up to isomorphism (0 duplicates), 128 classes without the current point; sample_fraction 1.0 thin None
+level 5 (0 s): close: excluded (witness): 7; close: forbidden by the rule of the first point: 10; close: kept: 12; ext: excluded (witness): 76; ext: kept: 224
+level 6 (0 s): close: excluded (witness): 42; close: forbidden by the rule of the first point: 41; close: kept: 48
+total: close: excluded (witness): 49; close: forbidden by the rule of the first point: 51; close: kept: 60; ext: excluded (witness): 76; ext: kept: 224
+witness searches 285, embedding tests 1155
+HOLES: 0
+INFO items: 0
+distinct excluded patterns used as witnesses: 67; by size [(5, 12), (6, 55)]; by degree and status of their solve [((4, 'NumericalError'), 1), ((4, 'Solved'), 38), ((6, 'Solved'), 28)]; smallest recorded margin 0.00029858109037661507

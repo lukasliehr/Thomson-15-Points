@@ -1,0 +1,334 @@
+# Thomson problem for 15 points on the sphere: hand-over of the proof computation
+
+*Written on 6 December 2026 by the Claude session that set up and ran the computation for the owner of this
+repository, for whoever continues it (a person, or an assistant working for one). The computation is **paused**; this
+file says what exists, how to put it on another machine, how to start it again, and what is left until there is a
+complete computer-assisted proof. Times are those of the clock of the first machine (CET).*
+
+**Three things to know before anything else.**
+
+1. **Nothing here is a proof yet.** The aim is a computer-assisted proof that the known configuration of 15 points
+   is, up to congruence, the only minimizer of the Coulomb energy on the sphere. The computation is about a third of
+   the way (Section 2). It is not Lean, and no person and no second session has reviewed any of it.
+2. **What is exact and what is not.** Every number that a solver prints is floating point and proves nothing. What
+   counts is what three programs print after a check in exact rational arithmetic: `camp/exact/check16.py` (the
+   certificate of an exclusion or of a cell), `camp/top/covercheck15.py` (a cover covers its cell) and the programs
+   of `camp/exact/base/` (the base statements). Wherever this file says "certified" or "verified exactly" it means
+   one of them said so on the first machine.
+3. **Read in this order:** this file; `camp/STATE.md` (the state in detail, and what to do on each event);
+   `camp/README.md` (files, budget, the two source folders); `PLAN-FAST.md` (the plan that is being carried out);
+   `PLAN.md` (the route, the statements, the risks); `s1/NOTES.md` (the measurements behind both plans). Do not start
+   anything on a machine before Section 4 is done.
+
+---
+
+## 1. What is being proved, and how
+
+**Theorem aimed at.** Every minimizer of `E = Σ_{i<j} 1/|x_i − x_j|` over 15 points of the unit sphere is congruent to
+`X*` (symmetry D3, chiral; `E* = 80.670244114293908…`; at the contact threshold 1/5 its contact graph has 39 edges).
+`Ẽ = 80670244115/10⁹` is a rational number just above `E*`; every certificate is checked against it.
+
+**The route** is that of `PLAN.md`, Section 1 (it follows the owner's computation for 16 points, which is not part of
+this repository). Six statements; together they give the theorem:
+
+| | statement | how | state at the pause |
+|---|---|---|---|
+| (U) | a rational configuration has `E ≤ Ẽ` | `camp/exact/base/upper15.py` | **exact, done** |
+| (SEP) | every configuration with `E ≤ Ẽ` has all inner products below 4/5 | `sep15.json`, `sepcheck15.py` | **exact, done** |
+| (ENUM) | a minimizer can be labelled so that its contact graph at the threshold 1/5 is in a list `F₁₅` | the enumeration along chains, levels 1 to 15 (step B below); every exclusion with an exact certificate | levels 1 to 9 complete, level 10 in part; all 7,837 exclusions on record certified |
+| (CELL) | for every graph of `F₁₅`: its cell holds no configuration with `E ≤ Ẽ` outside the inner box around `X*` | a cover of the cell by small cells, each excluded by an exact certificate (step C) | covers of the candidate's graph and of six "saddle graphs" verified exactly (288 cells); 35 cells certified; further graphs unknown until level 15 |
+| (IN) | on the inner box (half-width 0.06 around `X*`) the penalized energy is bounded below, `Ẽ − B ≤ 5.38·10⁻⁷` | one exact certificate, `camp/exact/base/in/` | **exact, done** |
+| (LOC) | on the inner box the minimizer is unique up to orthogonal maps | `camp/exact/base/LOCAL15.md` (a written argument along the proof for 13 points) with its arithmetic checked exactly by `localproof15.py` | written, arithmetic exact; **not machine-checked, read by nobody but its author** |
+
+**The four steps of the plan** (`PLAN-FAST.md`, Section 0):
+
+* **A, the exact base:** (U), (SEP), (IN), (LOC). Done; `bash camp/exact/base/check_base.sh` checks all of it.
+* **B, the enumeration** (`camp/src-a`, `camp/src-b`, `camp/run`). A *pattern* is a contact graph on `n` labelled points
+  together with the set of *closed* points (labelled points that no unlabelled point is in contact with); its *cell*
+  is the set of configurations in which the labelled pairs lie on the side of the threshold that the graph says and
+  the other `15 − n` points are free. A *state* is a pattern with a current point and the first point of its chain;
+  level `k` is the set of kept states with `k` labelled points. A candidate (a kept state extended by one point, or
+  with its current point closed) is kept unless its pattern is *excluded*: a semidefinite lower bound for the energy
+  on its cell exceeds `E*` by more than `10⁻⁴` (degree 4 first, degree 6 as the deciding bound; the head of
+  `camp/src-b/enum16run.py` says exactly what is decided and how). Keeping a state is always sound; an exclusion
+  counts only with its exact certificate. The graphs of the states of level 15 with every point closed are `F₁₅`.
+* **C, "the top":** the cells of step (CELL), each with all 15 points labelled (`camp/top`). A cell needs about 11 GB
+  and three threads for 20 to 80 minutes; its exact certificate is made from the solver's solution.
+* **D, assembly and review.** Not started; Section 7.
+
+---
+
+## 2. The state at the pause (6 December 2026, 11:08 to 11:22)
+
+**How it was paused.** The file `enum/C20/STOP` was written at 11:07:31: the enumeration finished its 30 running
+solves and stopped at 11:08:09 "with 9581 requests queued at level 10"; its supervisor ended at 11:08:36. The queue
+of the cells was ended with `top/QSTOP` at 11:08:16 and its two running cells finished by themselves (both certified,
+the last at 11:21:35). The certificate pass of level 9 was stopped between two certificates and the rest was made by
+24 processes at a time (11:11 to 11:20). After that no process of the campaign was left on the first machine. Nothing
+was killed; no solve was lost.
+
+**The enumeration (step B).** Run `C20`, contact threshold 1/5.
+
+| level | kept states | patterns | graphs | solves (of degree 6) | process-hours | forecast of `PLAN.md` |
+|---|---|---|---|---|---|---|
+| 1 to 4 | 1, 1, 2, 7 | | | 29 in all | 0.01 | |
+| 5 | 29 | 29 | 15 | 76 (29) | 0.06 | 29 |
+| 6 | 131 | 125 | 52 | 320 (136) | 0.85 | 142 |
+| 7 | 479 | 440 | 183 | 1,511 (599) | 10.1 | 574 |
+| 8 | 1,358 | 1,199 | 508 | 3,714 (1,494) | 75.4 | about 1,310 |
+| 9 | 2,749 | 2,371 | 1,077 | 9,944 (3,971) | 259.8 | 1,880 |
+| **10, in part** | 331 so far | | | 4,350 of 11,481 patterns have their solve of degree 4; none of degree 6 yet | 60.6 | 2,200 |
+
+(Process-hours are the solvers' own elapsed times on the loaded first machine, where a solve took about twice as long
+as on a quiet core.) Level 10 has 2,749 parents, 13,236 candidate states and 11,481 candidate patterns. Of the 4,350
+patterns solved so far with degree 4: 1,788 are excluded (1,150 of them by the cheaper first try), 288 are kept
+without a solve of degree 6 (their bound is below `E* − 0.04`), and 2,274 wait for degree 6. **Level 9 kept 1.46 times
+its forecast**; I reckon with the same excess from here on (about 3,300 states at level 10). The states of the
+candidate `X*` are among the kept states of every complete level, as they must be (7 of them at level 9).
+
+**Checks of the enumeration on record.** Two independent audit programs (`camp/audit`: closure of the kept family
+under the chain steps, and the chains of test configurations) were run for the levels 2 to 9: `HOLES: 0`,
+`PROBLEMS: 0`, no false exclusion (`camp/audit/out/`). **Every excluding solve on record has an exact certificate:
+7,837 of 7,837**, none failed (`python3 camp/run/certcount.py` prints the account; that includes the 1,788 exclusions
+of the unfinished level 10).
+
+**The cells of the final stage (step C).** The cover of the candidate's cell (174 cells) and the covers of the six
+saddle graphs (31, 7, 19, 17, 31 and 9 cells) are verified exactly. **35 of the 288 cells are certified, none
+failed**: the boxes of all six saddle graphs (margins `B − Ẽ` from 0.00106 to 0.00183) and 29 cells of the
+candidate's cell (thinnest margin 0.000454). 253 are pending (`cd camp/top && python3 -B toplist.py status`).
+
+**The base (step A).** `bash camp/exact/base/check_base.sh` ends with "THE BASE CHECKS PASSED".
+
+**What was not done.** Level 10 from where it stopped, and levels 11 to 15; 253 cells; covers and cells for any graph
+of `F₁₅` beyond the seven known ones; step D. The local step (LOC) has no reader and no Lean version.
+
+---
+
+## 3. What is in the repository, and what is not
+
+```
+HANDOFF.md           this file
+PLAN.md              the route, the statements, the measurements, the risks (5 December 2026)
+PLAN-FAST.md         the plan in four steps that the campaign carries out
+camp/                THE CAMPAIGN: programs, records, logs (Section 3.1)
+s1/                  the study behind the plans: NOTES.md, the design programs (s1/py), their data
+env/                 how to build the interpreter (env/README.md)
+README.md, STATE.md, STRATEGY.md, *.py, *.sh, cfg/, cols/, land/, logs/, rec/   (top level)
+                     the first study of 27 November 2026 (closed; background only; its STATE.md is NOT the state of
+                     the campaign)
+```
+
+### 3.1 The campaign folder `camp/`
+
+| path | what |
+|---|---|
+| `STATE.md`, `README.md` | the state in detail with the table of events; files and budget |
+| `run/` | `env.sh` (settings of every script), `site.sh.example` (the machine's settings), `sitecheck.sh`, `campaign.sh` (the supervisor), `levels.conf` (the settings of the levels, commented), `hook-level.sh` (what follows each level), `certall.py`, `certshards.sh`, `certcount.py` (certificates of the exclusions), `status.sh`, `watch.sh`, `packcerts.sh` |
+| `src-a/`, `src-b/` | the programs of the enumeration (pinned: checksums in `enum/campaign-C20/src-*.sha256`; the supervisor refuses to start with a changed program). `src-b` = `src-a` with the cheaper first tries; levels 9 to 15 use `src-b` |
+| `exact/` | the exact tools (`mkcert.py`, `check16.py`, `symcert2.py`) and `exact/base/` (step A) |
+| `top/` | the cells of step C: `cells/` (definitions and covers), `rec/`, `logs/`, the queue `queue15.sh`, the list `toplist.py`, the cover design (`onion15.py`, `gcover15.py`) and its check (`covercheck15.py`) |
+| `audit/` | the two audit programs and their outputs |
+| `rec/` | `solves.jsonl` (one line per solve: 19,970), `C20/level-L<k>.json`, `states-L<k>.jsonl`, `cands-L<k>.jsonl` (the levels), `starchain.json` (the states of the candidate) |
+| `enum/` | logs: `C20/run.log` (the enumeration), `campaign-C20/campaign.log` (the supervisor), the settings in use `campaign-C20/levels.conf`, the tables of gains |
+| `cert/` | logs and lists of the certificate passes, and the checksums of the certificates |
+| `test/` | tests and tables: `reproduce.sh`, `rc_test.sh`, `confdump.sh`, `band.py`, `first4.py`, `surv4.py` |
+
+### 3.2 The certificates: a release of this repository
+
+The certificate files are too large for the tree (5.37 GB). They are the files of the release
+**`pause-2026-12-06`**: one tar stream in three parts with the certificates and checker reports of all 7,837
+exclusions (`cert/theta-1_5/D<degree>/<points>/<key>.cert.json.gz`, `.report.json`) and of the 35 cells
+(`top/cert/`). In the folder `camp/` of a clone:
+
+    gh release download pause-2026-12-06 --repo lukasliehr/Thomson-15-Points --dir ../release
+    (cd ../release && sha256sum -c SHA256SUMS)
+    cat ../release/n15-certificates-2026-12-06.tar.part-* | tar -xf -
+    sha256sum --quiet -c cert/MANIFEST-certificates-2026-12-06.sha256 && echo "all 15,779 files as packed"
+
+(The repository is private: `gh` and `git` need a login that may read it. If the server has none, clone and download
+on a machine that has, and copy the folder over with `rsync`. An assistant never types a password or a token: the
+person logs in.) The parts may be deleted after unpacking.
+
+### 3.3 What is not here
+
+* **The solver's solutions of the excluding solves** (`camp/sol`, 2.7 GB on the first machine). A solution is needed
+  only until the certificate of its solve is written, and every solve on record has its certificate. New solves write
+  new solutions; `camp/sol` starts empty on a new machine.
+* **The owner's computation for 16 points (`N16/`)**, whose route and programs this one copies. The documents here
+  refer to it in a few places (`N16/PROOF-STATUS.md`: the statements and how they combine; `N16/STRATEGY.md`; its two
+  reviews). The programs needed are here as copies; the documents are not. Ask the owner if you need them (Section 7,
+  item 6).
+* **The Lean proofs for 11 and 13 points** that `LOCAL15.md` follows.
+* The bulk data of the first study on the first machine (not needed), compiled caches, process files.
+
+---
+
+## 4. Setting up a machine
+
+**What it needs.** Linux on x86-64 with `bash`, `taskset`, `flock`, `setsid`, GNU `time` (`/usr/bin/time`), `python3`
+(3.8 or later; standard library only) and `git`. For the budget: the first machine gave the campaign 16 physical
+cores (32 hardware threads) and 60 GiB; the time to the end is close to proportional to the cores, and from level 11
+on to the memory as well. **At least 40 GiB** are needed (a solve of degree 6 with 14 or 15 labelled points takes
+10.9 GB, a cell 11 GB). **Disk:** my estimate is 100 to 150 GiB for the certificates and solutions of the levels 10
+to 12 (a certificate of degree 6 took 1.1 MB at 9 points and grows with the number of points; not measured beyond);
+the supervisor stops the run below 40 GiB free.
+
+1. **Get the files.** Clone the repository anywhere (below: `ROOT`), then unpack the release in `ROOT/camp`
+   (Section 3.2).
+2. **Build the interpreter:** `env/README.md` (`bash env/setup_env.sh PREFIX`, or `pip` with `env/requirements.txt`).
+   This recipe was written for the hand-over and has not been run.
+3. **Say what the machine is:** `cp camp/run/site.sh.example camp/run/site.sh` and set `CPUSET`, `NTHREADS`,
+   `BUDGET_GIB`, `PY` (the file explains each). Everything else is reckoned from these: the pool and the caps of the
+   levels (`run/levels.conf`), the limits of the queue of the cells, the figure at which the supervisor ends the run.
+   `run/site.sh` is not in git.
+4. **Check, in this order** (from `ROOT/camp`; each must end as shown before the next):
+
+   | command | must end with | time on the first machine |
+   |---|---|---|
+   | `bash run/sitecheck.sh` | `SITE CHECK PASSED` (read its `note` lines) | seconds |
+   | `PYTHON=<PY> bash exact/base/check_base.sh` | `RESULT: THE BASE CHECKS PASSED` | under a minute |
+   | `python3 run/certcount.py` | `EVERY EXCLUSION ON RECORD HAS ITS REPORT` (7,837) | seconds |
+   | `(cd top && python3 -B toplist.py status)` | `35 CERTIFIED, 253 pending`; seven lines `COVER VERIFIED` | under a minute |
+   | `bash test/reproduce.sh` | `REPRODUCED` (14 recorded solves solved again; on the first machine the bounds came out identical to the last digit; another machine may differ in the last digits) | 5 minutes |
+   | `RECHECK=1 bash run/certshards.sh 24`, then, when the processes have ended, `grep -h "done (certall" cert/shard-*-of-24.log` and `python3 run/certcount.py` | every line `0 NOT certified`; no file `cert/FAILED.txt`. **This checks all 7,837 certificates again with the exact checker on this machine** (take fewer processes on a smaller machine) | minutes (Section 8) |
+   | `bash test/rc_test.sh run/campaign.sh enum/campaign-C20` and `bash test/confdump.sh` | the settings of the levels as they come out here; compare with `run/levels.conf` | seconds |
+
+5. **Look at the settings of the levels before the start** (`bash test/confdump.sh`). On a machine of another shape
+   than the first, `BIG` (threads of a solve by its size) and the number of cells beside the enumeration need a
+   decision: `run/levels.conf` says how they were chosen. A change of `run/levels.conf` must be copied to
+   `enum/campaign-C20/levels.conf` (the copy that counts), followed by `rc_test.sh` and `confdump.sh`.
+
+---
+
+## 5. Starting again, looking, stopping
+
+From `ROOT/camp` on the server (over ssh: `ssh -n -f SERVER 'cd ROOT/camp && …'`, otherwise ssh waits for the job):
+
+    setsid nohup nice -n 19 bash run/campaign.sh C20 10 15 > /dev/null 2>&1 < /dev/null &          # the enumeration
+    (cd top && setsid nohup bash queue15.sh 2 > /dev/null 2>&1 < /dev/null &)                     # the cells, two at a time
+
+**What the first minutes look like.** The supervisor writes "level 10: starting with … processes, cap … GB" to
+`enum/campaign-C20/campaign.log`. The enumeration (`enum/C20/run.log`) reads the records ("read … solves …", "level
+k: … kept states read from file" for k = 1 to 9), forms the candidates of level 10 again and takes every solve that
+is on record from the record; then it goes on with the solves of degree 4 that are missing (about 7,100 patterns)
+and after them the solves of degree 6. A status line appears every two minutes. Section 8 shows these lines from a
+trial start.
+
+**To look** (one screen): `bash run/status.sh`; the cells: `cd top && python3 -B toplist.py status`. From your own
+machine: `ssh -o BatchMode=yes SERVER 'bash ROOT/camp/run/status.sh'`; and
+`N15_SERVER=SERVER N15_REMOTE=ROOT/camp bash camp/run/watch.sh 8` in the background returns when a level has ended,
+an alarm or a hold file has appeared, a certificate or a cell has failed, a queue or the supervisor has ended, or
+after 8 hours.
+
+**Normal:** no file `ALARM`, `ALARM-SRC` or `HOLD` in `enum/campaign-C20/`; the status line less than a minute old;
+no file `cert/FAILED.txt`; the campaign holds less than `BUDGET_GIB`; `toplist.py` lists no cell as NOT EXCLUDED.
+**What to do on each event** is the table "Events and what to do" of `camp/STATE.md`.
+
+**To pause cleanly** (what was done on 6 December): `touch top/QSTOP` (no new cell; the running ones finish),
+`touch enum/C20/STOP` (the enumeration finishes its running solves and ends, the supervisor with it); when nothing
+runs any more, `bash run/certshards.sh K` for the certificates that are missing, then `python3 run/certcount.py`.
+To continue: the two commands above (the supervisor passes over the levels that are done).
+
+**Stops that are built in.** `MAXKEPT[10]=6600`: if level 10 keeps more than twice the 3,300 states I expect, the
+supervisor writes `HOLD` and starts nothing; reckon the cost of level 11 again before removing the file. An audit
+that is not clean, or a level without a state of the candidate, also writes `HOLD` and `ALARM`.
+
+---
+
+## 6. Running it
+
+* **After every level** the supervisor starts `run/hook-level.sh` (table of gains, the two audits, the certificates of
+  the new exclusions) and the next level by itself. Then: read `enum/campaign-C20/gain-L<k>.txt` and
+  `python3 test/band.py rec/solves.jsonl <k>`; move the limits of the next levels in `levels.conf` if they are in the
+  wrong place (the rule is in `levels.conf` and in `camp/STATE.md`: `--tau-lo` where degree 6 excludes about one
+  pattern in fifteen; `--first6` where the first try succeeds more often than its cost, a quarter of a solve); note
+  the row in `camp/STATE.md`; redo the estimate of the time to the end.
+* **Judge limits from a whole level.** The queue of a level is not in random order: the first hundred solves of
+  degree 6 of level 9 looked much better than the whole level did.
+* **The cells run beside the enumeration only while its cap leaves the room** (two at a time at levels 9 and 10 on
+  the first machine; none from level 11 on, where the enumeration takes the whole budget). After the enumeration:
+  `RESERVED_GB=0 bash queue15.sh 4` (as many at a time as the budget holds at 11 GB each).
+* **Records with the status `NumericalError`** are normal (the solver stopped short of its tolerance; the decision is
+  taken from the corrected bound; an exclusion among them counts only with its certificate). A record whose status
+  begins with `ERROR` would be a failure; there is none so far.
+* **Keep `camp/STATE.md` current** and commit the small records with it (`camp/rec`, `camp/enum/**/*.log`,
+  `camp/audit/out`, `camp/cert/*.log`, `camp/cert/certall.jsonl`, `camp/top/cells`, `camp/top/rec`,
+  `camp/top/logs`). The certificates stay on the machine; `bash run/packcerts.sh OUTDIR` packs them for a release.
+
+**The time to the end, as reckoned for the first machine** (16 cores, 60 GiB; an estimate, redo it after every
+level; the inputs are in `camp/STATE.md`, "Time to the end"):
+
+| | on the first machine | rests on |
+|---|---|---|
+| level 10, rest of degree 4 | about 3.5 hours | measured: 58 s a solve under load, 7.5 s a first try |
+| level 10, degree 6 | 40 to 62 hours | 6,000 to 9,200 patterns (the lower figure is the part solved so far scaled to the level, which is not a random sample); 380 s a solve under load is an assumption, not measured |
+| level 11 | 4 to 5 days | the plan's counts times 1.4 to 1.9; 650 s a solve assumed |
+| level 12 | 1.5 to 2 days | as above; 860 s a solve with two threads assumed |
+| levels 13 to 15 | up to a day | few patterns; 10.9 GB a solve at 14 and 15 points |
+| the cells that are left, covers and cells of further graphs, assembly | 2 to 4 days | 2.4 cells an hour with two at a time |
+
+Together about two weeks of that machine from the pause; three weeks or more if the excess over the forecast grows
+at 10 and 11 points, as it did in the computation for 16 points.
+
+---
+
+## 7. What is left until there is a complete proof
+
+1. **Step B:** level 10 from where it stopped, then levels 11 to 15, each with clean audits and with every exclusion
+   certified. The list `F₁₅` is then the set of graphs of the kept states of level 15 with every point closed.
+2. **Step C, the 253 pending cells** (145 of the candidate's cell, 108 of the six saddle graphs). A cell that is
+   NOT EXCLUDED is cut in two (table of events in `camp/STATE.md`).
+3. **Step C, further graphs.** Every graph of `F₁₅` other than the candidate's and the six saddle graphs needs a
+   cover (`top/gcover15.py`, `s1/NOTES.md` M17) and its cells. The study found 24 graphs about `E* + 0.009`; two of
+   them were tried and were excluded whole by one certificate each. How many graphs level 15 leaves is not known.
+4. **The final accounts:** `python3 run/certcount.py` ends with exit status 0; `toplist.py status` shows every cell
+   certified and every cover verified for every graph of `F₁₅`; the audits of all levels are clean; the base checks
+   pass; one pass with `RECHECK=1` checks every certificate again with the final checker.
+5. **The written proof.** There is no text yet that states the theorem and derives it from the six statements for
+   15 points with a pointer to the certificates of each: why a minimizer has a chain that the enumeration follows
+   (including the choice of the first point with the fewest neighbours), why keeping and excluding are monotone, why
+   the covers cover, how (IN) and (LOC) close the inner box. `PLAN.md`, Section 1, has the statements; the model is
+   the owner's `N16/PROOF-STATUS.md`.
+6. **Review.** Nothing was read by a person. The programs are copies of the programs for 16 points, parts of which
+   a second session reviewed there; what is new for 15 points was not reviewed by anyone: the three changed
+   constants, the first tries of `src-b`, the covers (`onion15.py`, `gcover15.py`), the base (`exact/base`), and the
+   scripts of this campaign.
+7. **(LOC)** needs a reader, or a Lean version (the proof for 13 points has one). Whether to do that is the owner's
+   decision; it is not part of this plan.
+
+**Risks** (`PLAN.md`, Section 5, and what the campaign has shown since): the families at 11 and 12 labelled points
+are a forecast, and level 9 came out 1.46 times its forecast; a cell that does not close; graphs in `F₁₅` whose cells
+need large covers. Before the campaign I put the chance that the plan ends in a complete computer-assisted proof at
+about 70 % (`PLAN.md`, Section 0); that is a judgement, not a measurement.
+
+---
+
+## 8. What was tested for this hand-over
+
+* The scripts were made independent of the first machine on 6 December (the campaign folder is found from the
+  location of `run/env.sh`; the machine's figures are in `run/site.sh`; pool and caps are reckoned from them). For
+  the first machine the settings of every level come out exactly as before (`test/confdump.sh` before and after: no
+  difference), and `run/sitecheck.sh` passes there.
+* A fresh clone of this repository with the release unpacked was put through Section 4 on the first machine, and
+  level 10 was started in it for a few minutes and stopped again. What came out is in `camp/STATE.md`, Section
+  "The hand-over of 6 December".
+* **Not tested:** building the interpreter from `env/` (the trial used the interpreter of the first machine); any
+  machine other than the first; a budget other than 32 threads and 60 GiB.
+
+---
+
+## 9. Rules that the first run kept, and why
+
+* **The budget is a hard limit.** Everything that computes is started through `taskset -c $CPUSET` and nice 19
+  (`run/in.sh`, `run/enumx.sh`, the scripts of `top/`); the supervisor ends the enumeration's master at `BUDGET_GIB`.
+  Start nothing of the campaign outside the CPU set, and ask the person who owns the machine before using more.
+* **Processes are ended by process number only**, and only those the campaign started; never by a pattern of names.
+* **`src-a` and `src-b` are pinned.** A change needs new checksums (`enum/campaign-C20/src-*.sha256`) and a reason
+  written down; the supervisor refuses to start otherwise (`ALARM-SRC`).
+* **`levels.conf` is read into the supervisor's shell.** Use no name in it that the supervisor uses (the file says
+  which; names there begin with `CONF_`); after any change run `test/rc_test.sh`. A loop variable `L` in that file
+  ended the supervisor once (`camp/STATE.md`, "The stop of 22:35").
+* **A file that a running script may be reading is replaced, not edited in place** (write a new file and rename it,
+  or `rsync`).
+* **Say only what was checked.** A number from a solver is floating point; "proved", "certified" and "verified" are
+  reserved for what the exact programs print.

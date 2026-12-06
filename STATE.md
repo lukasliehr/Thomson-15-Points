@@ -1,5 +1,8 @@
 # STATE — strategy for N = 15 on S² (Coulomb)
 
+> **This is the state file of the FIRST STUDY (27 November 2026), which is closed.** The state of the proof
+> computation is `camp/STATE.md`; the hand-over is `HANDOFF.md`.
+
 > **5 December 2026: read `PLAN.md` first.** A feasibility study within 8 cores and 20 GB (folder `s1/`, notes
 > `s1/NOTES.md`) replaced the estimates of `STRATEGY.md` by measurements: the programs of the N = 16 route run for 15
 > points with three constants changed; the contact threshold is 1/5; complete levels of the chain enumeration up to 7
