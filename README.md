@@ -5,11 +5,13 @@ points is, up to congruence, the only minimizer of the Coulomb energy on the uni
 6 December 2026, about a third of the way, to be continued on another machine. Nothing here is a proof yet.**
 
 **Start with [`HANDOFF.md`](HANDOFF.md):** what exists, how to set up a machine, how to start again, what is left.
+It is also the whole brief for an assistant: give your Claude agent that file and a description of your server,
+nothing more.
 
 | | |
 |---|---|
 | [`HANDOFF.md`](HANDOFF.md) | the hand-over |
-| [`PROMPT-FOR-COLLEAGUE.md`](PROMPT-FOR-COLLEAGUE.md) | a prompt for the assistant of whoever continues, with a block for their server |
+| [`PROMPT-FOR-COLLEAGUE.md`](PROMPT-FOR-COLLEAGUE.md) | the few lines to give an assistant together with `HANDOFF.md`: the description of the server |
 | [`camp/`](camp/) | the campaign: programs, records, logs; its state is [`camp/STATE.md`](camp/STATE.md) |
 | [`PLAN-FAST.md`](PLAN-FAST.md), [`PLAN.md`](PLAN.md) | the plan that is carried out; the route, the statements and the risks |
 | [`s1/`](s1/) | the study behind the plans ([`s1/NOTES.md`](s1/NOTES.md)) and the programs that design the covers |

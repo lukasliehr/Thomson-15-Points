@@ -5,6 +5,9 @@ repository, for whoever continues it (a person, or an assistant working for one)
 file says what exists, how to put it on another machine, how to start it again, and what is left until there is a
 complete computer-assisted proof. Times are those of the clock of the first machine (CET).*
 
+**If you are an assistant and were handed this file together with a description of a server, Section 0 is your
+brief:** what the person wants from you, in which order, and the rules. Nothing else is needed.
+
 **Three things to know before anything else.**
 
 1. **Nothing here is a proof yet.** The aim is a computer-assisted proof that the known configuration of 15 points
@@ -19,6 +22,70 @@ complete computer-assisted proof. Times are those of the clock of the first mach
    `camp/README.md` (files, budget, the two source folders); `PLAN-FAST.md` (the plan that is being carried out);
    `PLAN.md` (the route, the statements, the risks); `s1/NOTES.md` (the measurements behind both plans). Do not start
    anything on a machine before Section 4 is done.
+
+---
+
+## 0. For the assistant who continues: your brief
+
+*The person you work for gave you this file and a description of their server. That is the whole request: what
+follows is what they want from you. (For the person: a description of the server in a few lines is enough;
+`PROMPT-FOR-COLLEAGUE.md` has the lines to fill in.)*
+
+**The task.** Continue the computation on that server from where it was paused, to its end (Section 7), and keep
+the person informed. Everything is in the repository `https://github.com/lukasliehr/Thomson-15-Points` (private);
+its release `pause-2026-12-06` holds the certificates made so far (Section 3.2).
+
+**What you need to know about the server.** Take it from the person's description. Where a line is missing, do what
+the last column says; never assume a budget.
+
+| | what you need to know | if the description does not say |
+|---|---|---|
+| how to reach it | an ssh name, or that you are running on it | ask |
+| the folder to work in | the repository is cloned there; touch nothing outside it | ask |
+| the CPUs the computation may use | a list of CPUs, or "all of them" | ask; do not take the whole machine on a guess |
+| the memory it may use | at least 40 GiB are needed (Section 4) | ask |
+| the free disk | 150 GiB or more are recommended (Section 4) | measure it (`df`) and say what you found |
+| other users, other work on it | | take the machine as shared: leave everything else alone |
+| a GitHub login on the server | whether `git` and `gh` can read the private repository there | try it; without a login, clone and download where there is one and copy the folder over (Section 3.2) |
+| downloading software | the interpreter needs micromamba and packages of conda-forge (`env/README.md`) | ask before you download |
+| starting by yourself | whether you may start the computation once every check has passed | do not start: report after the checks and wait for the word |
+
+**In this order:**
+
+1. Get the repository and read this file to its end, then `camp/STATE.md` and `camp/README.md`, before you start
+   anything on the server. Tell the person in a few sentences what the state is and what you are going to do.
+2. Set up the server as Section 4 says: the files and the release, the interpreter, the file `camp/run/site.sh` with
+   the CPUs and the memory you were given, then every check of the table of Section 4, in its order. Do not go on
+   while a check fails; say what failed.
+3. Look at what the settings of the levels come to on this server (`bash test/confdump.sh`) and say so if its shape
+   differs from the first machine (16 cores, 60 GiB) in a way that needs a decision: Section 4, item 5, and the
+   comments of `camp/run/levels.conf` say which.
+4. Start the computation as Section 5 says (the supervisor from level 10, and the queue of the cells), if you may,
+   and confirm from the logs that it took up the records where they stopped.
+5. Keep it running to the end as Sections 6 and 7 say: after every level look at the tables and the audits, handle
+   events by the table "Events and what to do" of `camp/STATE.md`, keep `camp/STATE.md` current, and commit the small
+   records. The computation runs for weeks without you: look when something happens (`camp/run/watch.sh` tells you)
+   and when the person asks for the state.
+
+**Rules** (Section 9 has the reasons):
+
+* The CPUs and the memory you were given are a hard limit. Everything goes through the scripts of the campaign, which
+  keep it. Ask before using more, and before anything that touches other work on the server.
+* Never type a password, a token or a passphrase. If a login is missing (ssh, GitHub), say what the person has to do,
+  and wait.
+* Run commands on the server without a terminal (`ssh -o BatchMode=yes SERVER '…'`), and start long jobs detached
+  exactly as Section 5 shows, or ssh hangs.
+* End processes only by their process number, and only processes that this computation started.
+* Do not change the programs in `camp/src-a` and `camp/src-b` (the supervisor refuses to start if they change). Other
+  changes to programs or settings: say what and why, test them as Section 9 says, and write them into
+  `camp/STATE.md`.
+* Ask before: removing a `HOLD` file, anything that deletes records or certificates, publishing anything.
+* Say only what was checked. Numbers from the solver are floating point and prove nothing; "certified", "verified"
+  and "proved" are for what the exact checkers print. Nothing here has been reviewed by a person, and the computation
+  is not finished: do not call it a proof.
+
+**When you report,** be brief: what is running, what finished since the last time, anything that failed, and your
+estimate of the time to the end with what it rests on.
 
 ---
 
@@ -108,7 +175,7 @@ of `F₁₅` beyond the seven known ones; step D. The local step (LOC) has no re
 
 ```
 HANDOFF.md           this file
-PROMPT-FOR-COLLEAGUE.md   a prompt for the assistant of whoever continues, with a block for their server
+PROMPT-FOR-COLLEAGUE.md   the few lines to give an assistant together with this file: the description of the server
 PLAN.md              the route, the statements, the measurements, the risks (5 December 2026)
 PLAN-FAST.md         the plan in four steps that the campaign carries out
 camp/                THE CAMPAIGN: programs, records, logs (Section 3.1)
