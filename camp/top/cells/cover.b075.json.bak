@@ -1,0 +1,1894 @@
+{
+ "theta": "1/5",
+ "top": "4/5",
+ "shells": [
+  0.075,
+  0.1,
+  0.15,
+  0.2,
+  0.3
+ ],
+ "eps": 0.03,
+ "boxes": [
+  "k15-hull-b075",
+  "k15-hull-b100",
+  "k15-hull-b150",
+  "k15-hull-b200",
+  "k15-hull-b300",
+  "k15-K"
+ ],
+ "near": "k15-near-b075-e030",
+ "inner": "k15-inner-i6-star-th+200-b075-c0100",
+ "cells": [
+  {
+   "name": "k15-in-p0_1-lo",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "lo",
+   "least": 0.0018264
+  },
+  {
+   "name": "k15-in-p0_4-hi",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.001854
+  },
+  {
+   "name": "k15-in-p0_5-hi",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    0,
+    5
+   ],
+   "side": "hi",
+   "least": 0.0016124
+  },
+  {
+   "name": "k15-in-p0_6-lo",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    0,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0018281
+  },
+  {
+   "name": "k15-in-p1_3-lo",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0011599
+  },
+  {
+   "name": "k15-in-p1_7-hi",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0103761
+  },
+  {
+   "name": "k15-in-p1_10-lo",
+   "kind": "in",
+   "stab": 2,
+   "orbit": 6,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "lo",
+   "least": 0.0009763
+  },
+  {
+   "name": "k15-in-p1_11-lo",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    1,
+    11
+   ],
+   "side": "lo",
+   "least": 0.0078699
+  },
+  {
+   "name": "k15-in-p1_13-hi",
+   "kind": "in",
+   "stab": 1,
+   "orbit": 12,
+   "pair": [
+    1,
+    13
+   ],
+   "side": "hi",
+   "least": 0.0015918
+  },
+  {
+   "name": "k15-in-p1_14-hi",
+   "kind": "in",
+   "stab": 2,
+   "orbit": 6,
+   "pair": [
+    1,
+    14
+   ],
+   "side": "hi",
+   "least": 0.0012968
+  },
+  {
+   "name": "k15-in-p3_4-hi",
+   "kind": "in",
+   "stab": 2,
+   "orbit": 6,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0018264
+  },
+  {
+   "name": "k15-in-p3_11-lo",
+   "kind": "in",
+   "stab": 2,
+   "orbit": 6,
+   "pair": [
+    3,
+    11
+   ],
+   "side": "lo",
+   "least": 0.0018264
+  },
+  {
+   "name": "k15-torn-p1_10-q5_9",
+   "kind": "torn",
+   "stab": 4,
+   "orbit": 3,
+   "p": [
+    1,
+    10
+   ],
+   "q": [
+    5,
+    9
+   ],
+   "least": 0.004173
+  },
+  {
+   "name": "k15-torn-p1_10-q2_5",
+   "kind": "torn",
+   "stab": 1,
+   "orbit": 12,
+   "p": [
+    1,
+    10
+   ],
+   "q": [
+    2,
+    5
+   ],
+   "least": 0.0034649
+  },
+  {
+   "name": "k15-torn-p1_10-q1_14",
+   "kind": "torn",
+   "stab": 2,
+   "orbit": 6,
+   "p": [
+    1,
+    10
+   ],
+   "q": [
+    1,
+    14
+   ],
+   "least": 0.0041992
+  },
+  {
+   "name": "k15-torn-p5_9-q1_10",
+   "kind": "torn",
+   "stab": 4,
+   "orbit": 3,
+   "p": [
+    5,
+    9
+   ],
+   "q": [
+    1,
+    10
+   ],
+   "least": 0.0039767
+  },
+  {
+   "name": "k15-torn-p5_9-q2_5",
+   "kind": "torn",
+   "stab": 2,
+   "orbit": 6,
+   "p": [
+    5,
+    9
+   ],
+   "q": [
+    2,
+    5
+   ],
+   "least": 0.0042443
+  },
+  {
+   "name": "k15-slab-b075_100-p0_1-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "lo",
+   "least": 0.0007851
+  },
+  {
+   "name": "k15-slab-b075_100-p0_1-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "hi",
+   "least": 0.0051791
+  },
+  {
+   "name": "k15-slab-b075_100-p0_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "lo",
+   "least": null
+  },
+  {
+   "name": "k15-slab-b075_100-p0_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0130707
+  },
+  {
+   "name": "k15-slab-b075_100-p0_3-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0046622
+  },
+  {
+   "name": "k15-slab-b075_100-p0_3-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "hi",
+   "least": 0.0088635
+  },
+  {
+   "name": "k15-slab-b075_100-p0_4-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0015457
+  },
+  {
+   "name": "k15-slab-b075_100-p0_4-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0035136
+  },
+  {
+   "name": "k15-slab-b075_100-p0_8-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "lo",
+   "least": 0.0011604
+  },
+  {
+   "name": "k15-slab-b075_100-p0_8-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "hi",
+   "least": 0.0018097
+  },
+  {
+   "name": "k15-slab-b075_100-p1_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "lo",
+   "least": 0.0015579
+  },
+  {
+   "name": "k15-slab-b075_100-p1_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0020108
+  },
+  {
+   "name": "k15-slab-b075_100-p1_3-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0027054
+  },
+  {
+   "name": "k15-slab-b075_100-p1_3-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "hi",
+   "least": 0.00069
+  },
+  {
+   "name": "k15-slab-b075_100-p1_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0014188
+  },
+  {
+   "name": "k15-slab-b075_100-p1_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0012395
+  },
+  {
+   "name": "k15-slab-b075_100-p1_5-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "lo",
+   "least": 0.0126594
+  },
+  {
+   "name": "k15-slab-b075_100-p1_5-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "hi",
+   "least": 0.0227171
+  },
+  {
+   "name": "k15-slab-b075_100-p1_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0068694
+  },
+  {
+   "name": "k15-slab-b075_100-p1_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0030798
+  },
+  {
+   "name": "k15-slab-b075_100-p1_7-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0067153
+  },
+  {
+   "name": "k15-slab-b075_100-p1_7-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 1,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "hi",
+   "least": 0.011612
+  },
+  {
+   "name": "k15-slab-b075_100-p1_10-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "lo",
+   "least": 0.0021321
+  },
+  {
+   "name": "k15-slab-b075_100-p1_10-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "hi",
+   "least": 0.0016066
+  },
+  {
+   "name": "k15-slab-b075_100-p3_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "lo",
+   "least": null
+  },
+  {
+   "name": "k15-slab-b075_100-p3_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0011921
+  },
+  {
+   "name": "k15-slab-b075_100-p3_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0019946
+  },
+  {
+   "name": "k15-slab-b075_100-p3_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 1,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0042409
+  },
+  {
+   "name": "k15-slab-b075_100-p3_7-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0028923
+  },
+  {
+   "name": "k15-slab-b075_100-p3_7-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 1,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0034188
+  },
+  {
+   "name": "k15-slab-b100_150-p0_1-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "lo",
+   "least": 0.0011754
+  },
+  {
+   "name": "k15-slab-b100_150-p0_1-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "hi",
+   "least": 0.0095005
+  },
+  {
+   "name": "k15-slab-b100_150-p0_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0177839
+  },
+  {
+   "name": "k15-slab-b100_150-p0_3-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0069272
+  },
+  {
+   "name": "k15-slab-b100_150-p0_3-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "hi",
+   "least": 0.0173391
+  },
+  {
+   "name": "k15-slab-b100_150-p0_4-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0021614
+  },
+  {
+   "name": "k15-slab-b100_150-p0_4-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0058945
+  },
+  {
+   "name": "k15-slab-b100_150-p0_8-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "lo",
+   "least": 0.0015902
+  },
+  {
+   "name": "k15-slab-b100_150-p0_8-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "hi",
+   "least": 0.0027337
+  },
+  {
+   "name": "k15-slab-b100_150-p1_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "lo",
+   "least": 0.0021188
+  },
+  {
+   "name": "k15-slab-b100_150-p1_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0031561
+  },
+  {
+   "name": "k15-slab-b100_150-p1_3-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0047171
+  },
+  {
+   "name": "k15-slab-b100_150-p1_3-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "hi",
+   "least": 0.0010673
+  },
+  {
+   "name": "k15-slab-b100_150-p1_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0021532
+  },
+  {
+   "name": "k15-slab-b100_150-p1_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0018441
+  },
+  {
+   "name": "k15-slab-b100_150-p1_5-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "lo",
+   "least": 0.0198314
+  },
+  {
+   "name": "k15-slab-b100_150-p1_5-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "hi",
+   "least": 0.0444539
+  },
+  {
+   "name": "k15-slab-b100_150-p1_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "lo",
+   "least": 0.013972
+  },
+  {
+   "name": "k15-slab-b100_150-p1_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0046233
+  },
+  {
+   "name": "k15-slab-b100_150-p1_7-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0099274
+  },
+  {
+   "name": "k15-slab-b100_150-p1_7-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 2,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0216287
+  },
+  {
+   "name": "k15-slab-b100_150-p1_10-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "lo",
+   "least": 0.003448
+  },
+  {
+   "name": "k15-slab-b100_150-p1_10-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "hi",
+   "least": 0.0023808
+  },
+  {
+   "name": "k15-slab-b100_150-p3_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0015902
+  },
+  {
+   "name": "k15-slab-b100_150-p3_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0026329
+  },
+  {
+   "name": "k15-slab-b100_150-p3_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 2,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "hi",
+   "least": 0.007727
+  },
+  {
+   "name": "k15-slab-b100_150-p3_7-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0045314
+  },
+  {
+   "name": "k15-slab-b100_150-p3_7-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 2,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "hi",
+   "least": 0.006172
+  },
+  {
+   "name": "k15-slab-b150_200-p0_1-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "lo",
+   "least": 0.0017437
+  },
+  {
+   "name": "k15-slab-b150_200-p0_1-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "hi",
+   "least": 0.0297672
+  },
+  {
+   "name": "k15-slab-b150_200-p0_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "hi",
+   "least": 0.035473
+  },
+  {
+   "name": "k15-slab-b150_200-p0_3-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0126409
+  },
+  {
+   "name": "k15-slab-b150_200-p0_3-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "hi",
+   "least": 0.0479594
+  },
+  {
+   "name": "k15-slab-b150_200-p0_4-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0039011
+  },
+  {
+   "name": "k15-slab-b150_200-p0_4-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0114906
+  },
+  {
+   "name": "k15-slab-b150_200-p0_8-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 3,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "lo",
+   "least": 0.0026038
+  },
+  {
+   "name": "k15-slab-b150_200-p0_8-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 3,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "hi",
+   "least": 0.005324
+  },
+  {
+   "name": "k15-slab-b150_200-p1_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "lo",
+   "least": 0.0042561
+  },
+  {
+   "name": "k15-slab-b150_200-p1_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0060507
+  },
+  {
+   "name": "k15-slab-b150_200-p1_3-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0095789
+  },
+  {
+   "name": "k15-slab-b150_200-p1_3-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "hi",
+   "least": 0.0016807
+  },
+  {
+   "name": "k15-slab-b150_200-p1_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0044848
+  },
+  {
+   "name": "k15-slab-b150_200-p1_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0027461
+  },
+  {
+   "name": "k15-slab-b150_200-p1_5-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 3,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "lo",
+   "least": 0.038287
+  },
+  {
+   "name": "k15-slab-b150_200-p1_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0853269
+  },
+  {
+   "name": "k15-slab-b150_200-p1_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0086528
+  },
+  {
+   "name": "k15-slab-b150_200-p1_7-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0187706
+  },
+  {
+   "name": "k15-slab-b150_200-p1_7-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 3,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0635916
+  },
+  {
+   "name": "k15-slab-b150_200-p1_10-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "lo",
+   "least": 0.0092675
+  },
+  {
+   "name": "k15-slab-b150_200-p1_10-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "hi",
+   "least": 0.0050141
+  },
+  {
+   "name": "k15-slab-b150_200-p3_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0023448
+  },
+  {
+   "name": "k15-slab-b150_200-p3_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0045009
+  },
+  {
+   "name": "k15-slab-b150_200-p3_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 3,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0235528
+  },
+  {
+   "name": "k15-slab-b150_200-p3_7-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 3,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0087827
+  },
+  {
+   "name": "k15-slab-b150_200-p3_7-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 3,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0135884
+  },
+  {
+   "name": "k15-slab-b200_300-p0_1-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 4,
+   "pair": [
+    0,
+    1
+   ],
+   "side": "hi",
+   "least": 0.072783
+  },
+  {
+   "name": "k15-slab-b200_300-p0_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0496565
+  },
+  {
+   "name": "k15-slab-b200_300-p0_3-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0198896
+  },
+  {
+   "name": "k15-slab-b200_300-p0_3-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "hi",
+   "least": 0.1056822
+  },
+  {
+   "name": "k15-slab-b200_300-p0_4-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 4,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0083114
+  },
+  {
+   "name": "k15-slab-b200_300-p0_4-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 4,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0200296
+  },
+  {
+   "name": "k15-slab-b200_300-p0_8-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 4,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "lo",
+   "least": 0.0145029
+  },
+  {
+   "name": "k15-slab-b200_300-p0_8-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 4,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "hi",
+   "least": 0.0109884
+  },
+  {
+   "name": "k15-slab-b200_300-p1_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "lo",
+   "least": 0.0108191
+  },
+  {
+   "name": "k15-slab-b200_300-p1_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0109177
+  },
+  {
+   "name": "k15-slab-b200_300-p1_3-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 4,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0179059
+  },
+  {
+   "name": "k15-slab-b200_300-p1_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0109256
+  },
+  {
+   "name": "k15-slab-b200_300-p1_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0051838
+  },
+  {
+   "name": "k15-slab-b200_300-p1_5-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 4,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "lo",
+   "least": 0.0641387
+  },
+  {
+   "name": "k15-slab-b200_300-p1_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0150856
+  },
+  {
+   "name": "k15-slab-b200_300-p1_7-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 4,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0323508
+  },
+  {
+   "name": "k15-slab-b200_300-p1_10-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "lo",
+   "least": 0.0220237
+  },
+  {
+   "name": "k15-slab-b200_300-p1_10-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "hi",
+   "least": 0.011885
+  },
+  {
+   "name": "k15-slab-b200_300-p3_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0147153
+  },
+  {
+   "name": "k15-slab-b200_300-p3_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "lo",
+   "least": 0.008527
+  },
+  {
+   "name": "k15-slab-b200_300-p3_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 4,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0601919
+  },
+  {
+   "name": "k15-slab-b200_300-p3_7-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 4,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0159774
+  },
+  {
+   "name": "k15-slab-b200_300-p3_7-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 4,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0245291
+  },
+  {
+   "name": "k15-slab-b300_K-p0_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    0,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0999194
+  },
+  {
+   "name": "k15-slab-b300_K-p0_3-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    0,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0360369
+  },
+  {
+   "name": "k15-slab-b300_K-p0_4-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 5,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0289322
+  },
+  {
+   "name": "k15-slab-b300_K-p0_4-hi",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 5,
+   "pair": [
+    0,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0433959
+  },
+  {
+   "name": "k15-slab-b300_K-p0_8-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 5,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "lo",
+   "least": 0.0716954
+  },
+  {
+   "name": "k15-slab-b300_K-p0_8-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 5,
+   "pair": [
+    0,
+    8
+   ],
+   "side": "hi",
+   "least": 0.0325501
+  },
+  {
+   "name": "k15-slab-b300_K-p1_2-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "lo",
+   "least": 0.0371374
+  },
+  {
+   "name": "k15-slab-b300_K-p1_2-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    2
+   ],
+   "side": "hi",
+   "least": 0.0247975
+  },
+  {
+   "name": "k15-slab-b300_K-p1_3-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 5,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0450877
+  },
+  {
+   "name": "k15-slab-b300_K-p1_4-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "lo",
+   "least": 0.0356582
+  },
+  {
+   "name": "k15-slab-b300_K-p1_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0136678
+  },
+  {
+   "name": "k15-slab-b300_K-p1_5-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 5,
+   "pair": [
+    1,
+    5
+   ],
+   "side": "lo",
+   "least": 0.1338308
+  },
+  {
+   "name": "k15-slab-b300_K-p1_6-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0447358
+  },
+  {
+   "name": "k15-slab-b300_K-p1_7-lo",
+   "kind": "slab",
+   "stab": 1,
+   "orbit": 12,
+   "shell": 5,
+   "pair": [
+    1,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0660195
+  },
+  {
+   "name": "k15-slab-b300_K-p1_10-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    1,
+    10
+   ],
+   "side": "hi",
+   "least": 0.0372257
+  },
+  {
+   "name": "k15-slab-b300_K-p3_4-hi",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    3,
+    4
+   ],
+   "side": "hi",
+   "least": 0.0893617
+  },
+  {
+   "name": "k15-slab-b300_K-p3_6-lo",
+   "kind": "slab",
+   "stab": 2,
+   "orbit": 6,
+   "shell": 5,
+   "pair": [
+    3,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0201055
+  },
+  {
+   "name": "k15-slab-b300_K-p3_7-lo",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 5,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "lo",
+   "least": 0.0391471
+  },
+  {
+   "name": "k15-slab-b300_K-p3_7-hi",
+   "kind": "slab",
+   "stab": 4,
+   "orbit": 3,
+   "shell": 5,
+   "pair": [
+    3,
+    7
+   ],
+   "side": "hi",
+   "least": 0.0587897
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+22:35:10 start flip/flip-k10-08
+22:39:56 done  flip_ubar/flip-k10-08: flip-k10-08: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 29 it, build 4.38 s, solve 281.71 s, 1924 MB] bound-ref +nan safe +nan primal +nan idres 3.2e-08 loss_stat 0.0e+00
+22:39:56 start flip/flip-k10-01
+22:44:38 done  flip_ubar/flip-k10-01: flip-k10-01: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 28 it, build 4.37 s, solve 277.26 s, 1924 MB] bound-ref +nan safe +nan primal +nan idres 1.9e-08 loss_stat 0.0e+00
+22:44:38 start flip/flip-k10-06
+22:49:20 done  flip_ubar/flip-k10-06: flip-k10-06: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 27 it, build 4.12 s, solve 276.8 s, 1924 MB] bound-ref +nan safe +nan primal +nan idres 5.4e-08 loss_stat 0.0e+00
+22:49:20 lane finished

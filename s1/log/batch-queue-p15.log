@@ -1,0 +1,8 @@
+12-05 13:03:51 start: 3 jobs without a record, at most 2 at a time and 15.0 GB; running now: ['s6-c002-box-h050', 's6-c002-box-h150']
+12-05 13:06:32 run s6-c109-007 expected 8.5 GB; running 2, expected sum 12.2 GB, held 3.7 GB
+12-05 13:07:56 run s6-c002-box-h200 expected 4.0 GB; running 2, expected sum 12.5 GB, held 5.8 GB
+12-05 13:12:21 done s6-c002-box-h200
+12-05 13:19:01 done s6-c109-007
+12-05 13:19:01 run y6-shell-th+200-b100-b150-094p expected 14.5 GB; running 1, expected sum 14.5 GB, held 0.0 GB
+12-05 13:44:39 done y6-shell-th+200-b100-b150-094p
+12-05 13:44:39 batch finished

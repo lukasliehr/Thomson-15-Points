@@ -1,0 +1,215 @@
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+ARPACK error -1: No convergence (241 iterations, 0/1 eigenvectors converged)
+{
+ "kind": "n11p-typed-bound",
+ "name": "sub07r01-0_2_3_6_8_9_11_13-th+020-top800-D6",
+ "N": 15,
+ "D": 6,
+ "class_sizes": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  8
+ ],
+ "pair_bounds": {
+  "0,1": [
+   "-1",
+   "1/5"
+  ],
+  "0,2": [
+   "1/5",
+   "4/5"
+  ],
+  "0,3": [
+   "1/5",
+   "4/5"
+  ],
+  "0,4": [
+   "-1",
+   "1/5"
+  ],
+  "0,5": [
+   "1/5",
+   "4/5"
+  ],
+  "0,6": [
+   "-1",
+   "1/5"
+  ],
+  "1,2": [
+   "-1",
+   "1/5"
+  ],
+  "1,3": [
+   "1/5",
+   "4/5"
+  ],
+  "1,4": [
+   "-1",
+   "1/5"
+  ],
+  "1,5": [
+   "-1",
+   "1/5"
+  ],
+  "1,6": [
+   "-1",
+   "1/5"
+  ],
+  "2,3": [
+   "-1",
+   "1/5"
+  ],
+  "2,4": [
+   "-1",
+   "1/5"
+  ],
+  "2,5": [
+   "1/5",
+   "4/5"
+  ],
+  "2,6": [
+   "-1",
+   "1/5"
+  ],
+  "3,4": [
+   "-1",
+   "1/5"
+  ],
+  "3,5": [
+   "-1",
+   "1/5"
+  ],
+  "3,6": [
+   "-1",
+   "1/5"
+  ],
+  "4,5": [
+   "-1",
+   "1/5"
+  ],
+  "4,6": [
+   "-1",
+   "1/5"
+  ],
+  "5,6": [
+   "1/5",
+   "4/5"
+  ],
+  "0,7": [
+   "-1",
+   "4/5"
+  ],
+  "1,7": [
+   "-1",
+   "4/5"
+  ],
+  "2,7": [
+   "-1",
+   "4/5"
+  ],
+  "3,7": [
+   "-1",
+   "4/5"
+  ],
+  "4,7": [
+   "-1",
+   "4/5"
+  ],
+  "5,7": [
+   "-1",
+   "4/5"
+  ],
+  "6,7": [
+   "-1",
+   "4/5"
+  ],
+  "7,7": [
+   "-1",
+   "4/5"
+  ]
+ },
+ "stat": null,
+ "ubar": null,
+ "stab": null,
+ "lin_cuts": 0,
+ "pair_extra": false,
+ "meta": {
+  "kind": "rnd",
+  "theta": 0.2,
+  "top": 0.8,
+  "free": [
+   0,
+   2,
+   3,
+   6,
+   8,
+   9,
+   11,
+   13
+  ],
+  "labelled": [
+   1,
+   4,
+   5,
+   7,
+   10,
+   12,
+   14
+  ],
+  "edges": 6
+ },
+ "status": "pdFEAS",
+ "iterations": 37,
+ "bound": 79.68682209489798,
+ "reference": 80.67024411429391,
+ "minus_ref": -0.9834220193959311,
+ "safe_minus_ref": -0.9834220216144587,
+ "primal_minus_ref": -0.9834213159454066,
+ "dual_obj": 79.68682209489798,
+ "identity_residual_max": 1.682518274009892e-11,
+ "min_eig_gram": 6.572558372856326e-14,
+ "min_scalar": 0.0,
+ "loss_identity": 2.218510843314202e-09,
+ "loss_link": 8.665087334588711e-15,
+ "loss_eig": 0.0,
+ "loss_minorant": 0.0,
+ "loss_stat": 0.0,
+ "minor_residual_l1_max": 2.358402351819106e-11,
+ "multiplier_sup": null,
+ "stat_penalty": 0.0,
+ "bound_safe": 79.68682209267945,
+ "violation_max": -3.497058198576042e-11,
+ "lagrangian": 79.68682209496524,
+ "primal_obj": 79.6868227983485,
+ "sdpa_primal_obj": -0.3549132369746262,
+ "sdpa_dual_obj": -0.35491394042518287,
+ "sdpa_primal_error": 1.6824930337833166e-11,
+ "sdpa_dual_error": null,
+ "equations_after_elimination": 4591,
+ "zsplit_max": 0.0,
+ "solver": "sdpa (sdpap), double precision",
+ "build_s": 0.54,
+ "solve_s": 31.54,
+ "equations": 5985,
+ "free_variables": 1394,
+ "psd_scalar": 41940,
+ "psd_blocks": 602,
+ "psd_orders": [
+  25,
+  24,
+  22,
+  22,
+  22,
+  22
+ ],
+ "factor_entries": 77577,
+ "threads": 1,
+ "tolerance": 1e-09,
+ "maxrss_mb": 380.4,
+ "date_utc": "2026-12-05T10:13:32Z"
+}

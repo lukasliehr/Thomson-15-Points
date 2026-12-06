@@ -1,0 +1,57 @@
+{
+ "name": "7.0000011.392e34302734",
+ "config": "cfg/pat-7_0000011_392e34302734-th1_5-D4.json",
+ "overrides": [],
+ "out": "certs/pat-7_0000011_392e34302734-th1_5-D4.cert.json.gz",
+ "status": "Solved@1e-08",
+ "float_bound": 80.68763506724841,
+ "reference": 80.67024411429391,
+ "float_bound_minus_reference": 0.017390952954499994,
+ "residual_max_solver": 7.0221016440844e-08,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 7.022101653798851e-08,
+   "residual_l1": 9.313119105558184e-06,
+   "objective": 80.68763506724841,
+   "step_s": 0.36,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 1,
+   "residual_max": 2.4727798473654087e-10,
+   "residual_l1": 2.500093053070901e-09,
+   "objective": 80.6876043384339,
+   "step_s": 0.36,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 2,
+   "residual_max": 2.0063697427174384e-12,
+   "residual_l1": 2.4700798011525984e-11,
+   "objective": 80.68760433282404,
+   "step_s": 0.36,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 3,
+   "residual_max": 5.551115123125783e-16,
+   "residual_l1": 1.7948904534982447e-14,
+   "objective": 80.68760433277342
+  }
+ ],
+ "bits": 60,
+ "integers": 27992,
+ "file_bytes": 226811,
+ "equations": 3139,
+ "psd_blocks": 606,
+ "psd_scalars": 15230,
+ "seconds": {
+  "build_and_solve": 2.97,
+  "solve": 2.62,
+  "refine": 1.1,
+  "round_and_write": 0.04
+ },
+ "maxrss_mb": 414.7,
+ "date_utc": "2026-12-05T11:39:42Z"
+}

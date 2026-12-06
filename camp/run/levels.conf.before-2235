@@ -1,0 +1,77 @@
+# Settings of the complete enumeration for 15 points at the contact threshold 1/5 (run C20).  The copy that counts
+# is enum/campaign-C20/levels.conf on the server: run/campaign.sh reads it before every start of a level.
+# bash syntax.  A change takes effect at the next start of a level; to apply it to the level that is running:
+#     touch ~/Extrapolation/N15/camp/enum/campaign-C20/RECONF      (the run stops gently and starts again)
+#
+# SOLDIR      the solutions of the excluding solves are kept there (exact certificates are made from them)
+# STARCHAIN   the states of the candidate; after each level the supervisor checks that they are among the kept states
+# COMMON      what every level has in common.
+#             --theta 1/5: the contact threshold that the neighbour cells of the candidate force (s1/NOTES.md, M7).
+#             --tau-lo: a candidate whose bound of degree 4 is below E* + limit is kept without its solve of degree
+#             6; limits by number of labelled points.  Keeping a state is always sound; the limit only decides where
+#             solves are spent.  Measured for 15 points at 8 labelled points (M14): degree 6 excludes 1 of 13
+#             patterns between -0.04 and -0.03, 3 of 9 between -0.03 and -0.025.  A kept state that degree 6 would
+#             have excluded costs about ten times its solve at the next level, so the limits are set where about one
+#             in fifteen would be excluded; they follow the growth of the gain of degree 6 with the number of points
+#             as in the N = 16 run (0.005 a level) and are checked against the solves of each finished level
+#             (run/gain.py) before the next one starts.  From 13 points on every candidate gets its solve (none): a
+#             graph kept at level 15 without it would cost its whole cover at the top.
+SOLDIR=$HOME/Extrapolation/N15/camp/sol
+STARCHAIN=rec/starchain.json
+#             5 December, 21:07, from the solves of level 8 so far (304 patterns, run/gain.py): degree 6 excludes
+#             11 % of the patterns between -0.04 and -0.035, 19 % between -0.035 and -0.03, 53 % between -0.03 and
+#             -0.025; its gain grows by about 0.005 a level.  Limits from level 9 on lowered by 0.005 (they were
+#             9:-0.04, 10:-0.045, 11:-0.05, 12:-0.06); level 8 ran with -0.04.
+COMMON="--theta 1/5 --root-mindeg --D2 6 --tau-lo 8:-0.04,9:-0.045,10:-0.05,11:-0.055,12:-0.065,13:none --tau-hi -0.02 --mincap 7 --postcap 8"
+
+# Per level:
+#   PROCS    size of the pool, and the number of cores that the running solves may use together.  The campaign has
+#            32 hardware threads (run/env.sh); 30 for the enumeration leaves two for the certificates and the audit.
+#   MEM      cap of the estimated memory of the running solves, in GB (the budget of the campaign is 60 GiB; the
+#            supervisor ends the master at that figure).  Memory of a solve of degree 6 (GB): 8 points 0.9, 9: 1.4,
+#            10: 2.3, 11: 3.3, 12: 5.1.
+#   TPC      tasks per worker process (1: every solve gets a fresh process)
+#   BIG      threads of a solve by its estimated memory, "GB:threads,..." (1: one thread for every solve)
+#   SRC      the source folder (default src-a: the unchanged programs of the N = 16 run with the three constants of
+#            15 points; src-b: the same with the cheaper first tries of PLAN-FAST.md, 2.2)
+#   MAXKEPT  if the level keeps more states than this, the file HOLD is written (nothing more starts)
+#   EXTRA    further arguments of enum16run.py for this level only
+PROCS[1]=30; MEM[1]=40; TPC[1]=20
+PROCS[2]=30; MEM[2]=40; TPC[2]=20
+PROCS[3]=30; MEM[3]=40; TPC[3]=20
+PROCS[4]=30; MEM[4]=40; TPC[4]=20
+PROCS[5]=30; MEM[5]=40; TPC[5]=20
+PROCS[6]=30; MEM[6]=40; TPC[6]=20
+PROCS[7]=30; MEM[7]=40; TPC[7]=20
+PROCS[8]=30; MEM[8]=40; TPC[8]=20          # 30 solves of 0.9 GB: cores limit
+PROCS[9]=30; MEM[9]=34; TPC[9]=1           # 24 solves of 1.4 GB and two cells of the top (see level 10)
+MAXKEPT[9]=3760                            # twice the forecast of 1,880 (PLAN-FAST.md, Section 0)
+# Levels 10 to 15.  From 11 labelled points on memory, not cores, limits the number of solves (3.3, 5.1, 6.9, 10.9,
+# 10.9 GB at 11 to 15 points), so the larger solves get more threads.  Level 10 leaves room for one cell of the top
+# (11 GB; top/queue15.sh reckons the cap plus 2 GB for the enumeration and stays within 58); from level 11 on the
+# enumeration has the whole budget and the cells wait.
+# NOTE for src-a: its memory table is that of 16 points and reckons 8.9 GB for a solve of degree 6 with 14 labelled
+# points, where 15 points need 10.9 GB.  With SRC[14]=src-a the cap of level 14 must be 42, not 52.  (The caps stay 8 GB below the 60 GiB at which the
+# supervisor ends the master: the master itself, the certificate pass and the audit need 2 to 4 GB.)
+BIGT=4.5:2,6.5:3,8.5:4,10.5:5
+# 5 December, 21:35: the first cell without a group took 81 minutes beside the enumeration (9,750 CPU-seconds,
+# 10.9 GB).  One cell at a time would leave about a hundred such cells for the end, when only memory limits and half
+# of the cores stand idle.  At levels 9 and 10 memory is free (1.4 and 2.3 GB a core against 3.7 GB a core for a
+# cell), so two cells run there: cap 34 (the queue reckons the cap plus 2 GB and two cells of 11 GB within 58).
+PROCS[10]=30; MEM[10]=34; TPC[10]=1; BIG[10]=1         # 14 solves of 2.3 GB, one thread each, and two cells of the top
+PROCS[11]=30; MEM[11]=52; TPC[11]=1; BIG[11]=$BIGT     # 15 solves of 3.3 GB, one thread each
+PROCS[12]=30; MEM[12]=52; TPC[12]=1; BIG[12]=$BIGT     # 10 solves of 5.1 GB, two threads each
+PROCS[13]=30; MEM[13]=52; TPC[13]=1; BIG[13]=$BIGT     # 7 solves of 6.9 GB, three threads each
+PROCS[14]=30; MEM[14]=52; TPC[14]=1; BIG[14]=$BIGT     # 4 solves of 10.9 GB, five threads each (with src-a: 42, see above)
+PROCS[15]=30; MEM[15]=52; TPC[15]=1; BIG[15]=$BIGT     # 4 solves of 10.9 GB, five threads each
+
+# The cheaper first tries (src-b; PLAN-FAST.md 2.2), from level 9 on.  In use since the tests of camp/STATE.md, Section
+# "Tests of src-b", passed (5 December, 20:50).
+#   --first6      a solve of degree 6 of a pattern with n labelled points whose bound of degree 4 is not below
+#                 E* + limit(n) is first tried with degree 6 on the triples of ONE closed point only (a quarter of the
+#                 time).  Limits: where the try excluded about three of four patterns on the sample of level 8
+#                 (test/pick8.jsonl) and on the study's sample with 10 points; to be moved after each level by the
+#                 table of run/gain.py (column "first try").
+#   --first4-from a solve of degree 4 of a pattern with at least 10 labelled points is first tried with degree 2.
+FIRST="--first6 8:-0.015,9:-0.0175,10:-0.02,11:-0.0225,12:-0.025 --first4-from 10"
+for L in 9 10 11 12 13 14 15; do SRC[$L]=src-b; EXTRA[$L]=$FIRST; done

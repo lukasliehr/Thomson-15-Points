@@ -1,0 +1,2 @@
+g005-box: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.672091387167; max |residual| 4.559e-08
+written /home/lukas/Extrapolation/N15/camp/top/cert/g005-box.cert.json.gz: 578920 integers, 4562479 bytes; build+solve 32.2 s, refine 0.2 s, write 0.9 s, peak 565 MB

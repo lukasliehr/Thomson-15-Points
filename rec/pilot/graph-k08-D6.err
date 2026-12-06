@@ -1,0 +1,24 @@
+graph-k08-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [clarabel Solved@1e-09, 27 it, build 1.59 s, solve 63.87 s, 813 MB] bound-ref +nan safe +nan primal +nan idres 9.6e-09 loss_stat 0.0e+00
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/ref/n11/tbx.py cfg/pilot/graph-k08-D6.json"
+	User time (seconds): 65.16
+	System time (seconds): 0.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 832680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 592604
+	Voluntary context switches: 2
+	Involuntary context switches: 153
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

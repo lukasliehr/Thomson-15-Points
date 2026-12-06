@@ -1,0 +1,2 @@
+12-05 12:58:30 start: 79 jobs without a record, at most 2 at a time and 15.0 GB; running now: ['s6-c109-042', 's6-star-th+200-b250']
+12-05 12:59:30 run s6-c002-box-h100 expected 4.0 GB; running 2, expected sum 12.5 GB, held 7.8 GB

@@ -1,0 +1,65 @@
+22:46:54 start cand/cand-k08-00
+22:48:42 done  cand_lp/cand-k08-00: cand-k08-00: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 41 it, build 1.59 s, solve 106.28 s, 913 MB] bound-E* +0.215550 primal +0.215550 lp cost 0.5632 cols [] viol 3.8e-05
+22:48:42 start cand/cand-k08-01
+22:50:26 done  cand_lp/cand-k08-01: cand-k08-01: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 42 it, build 1.69 s, solve 101.54 s, 914 MB] bound-E* -0.030959 primal -0.030958 lp cost 0.6773 cols [] viol 3.0e-05
+22:50:26 start cand/cand-k08-02
+22:52:15 done  cand_lp/cand-k08-02: cand-k08-02: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 44 it, build 1.62 s, solve 107.02 s, 913 MB] bound-E* +0.062912 primal +0.062912 lp cost 0.6199 cols [] viol 3.5e-05
+22:52:15 start cand/cand-k08-03
+22:54:10 done  cand_lp/cand-k08-03: cand-k08-03: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 45 it, build 1.66 s, solve 113.71 s, 913 MB] bound-E* -0.026357 primal -0.026357 lp cost 0.6650 cols [] viol 2.1e-05
+22:54:10 start cand/cand-k08-04
+22:56:06 done  cand_lp/cand-k08-04: cand-k08-04: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 45 it, build 1.6 s, solve 113.7 s, 914 MB] bound-E* +0.062910 primal +0.062910 lp cost 0.6199 cols [] viol 3.5e-05
+22:56:06 start cand/cand-k08-05
+22:56:59 done  cand_lp/cand-k08-05: cand-k08-05: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [NumericalError, 21 it, build 1.54 s, solve 51.22 s, 914 MB] bound-E* +155643.175705 primal +10.063071 lp cost 15977603.6742 cols [] viol 0.0e+00
+22:56:59 start cand/cand-k08-06
+22:58:45 done  cand_lp/cand-k08-06: cand-k08-06: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [NumericalError, 39 it, build 1.67 s, solve 103.5 s, 914 MB] bound-E* -0.078967 primal -0.078966 lp cost 0.7967 cols [] viol 2.7e-05
+22:58:45 start cand/cand-k08-07
+23:00:55 done  cand_lp/cand-k08-07: cand-k08-07: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [AlmostSolved, 45 it, build 1.45 s, solve 128.59 s, 913 MB] bound-E* -0.044526 primal -0.044526 lp cost 0.7000 cols [] viol 4.8e-05
+23:00:55 start cand/cand-k08-08
+23:02:48 done  cand_lp/cand-k08-08: cand-k08-08: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [NumericalError, 40 it, build 1.64 s, solve 111.2 s, 914 MB] bound-E* -0.079281 primal -0.079280 lp cost 0.7752 cols [] viol 3.1e-05
+23:02:48 start cand/cand-k08-09
+23:04:54 done  cand_lp/cand-k08-09: cand-k08-09: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 42 it, build 1.56 s, solve 123.61 s, 914 MB] bound-E* +0.050952 primal +0.050952 lp cost 0.6359 cols [] viol 3.5e-05
+23:04:54 start cand/cand-k08-10
+23:06:57 done  cand_lp/cand-k08-10: cand-k08-10: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 42 it, build 1.73 s, solve 121.27 s, 912 MB] bound-E* -0.030958 primal -0.030958 lp cost 0.6773 cols [] viol 3.0e-05
+23:06:57 start cand/cand-k08-11
+23:08:57 done  cand_lp/cand-k08-11: cand-k08-11: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 41 it, build 1.64 s, solve 117.53 s, 913 MB] bound-E* -0.041554 primal -0.041554 lp cost 0.6917 cols [] viol 3.8e-05
+23:08:57 start cand/cand-k08-12
+23:11:14 done  cand_lp/cand-k08-12: cand-k08-12: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 45 it, build 2.11 s, solve 134.43 s, 914 MB] bound-E* -0.074809 primal -0.074809 lp cost 0.7592 cols [] viol 3.0e-05
+23:11:14 start cand/cand-k08-13
+23:13:22 done  cand_lp/cand-k08-13: cand-k08-13: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 43 it, build 1.91 s, solve 126.16 s, 913 MB] bound-E* -0.036056 primal -0.036056 lp cost 0.6858 cols [] viol 1.7e-05
+23:13:22 start cand/cand-k08-14
+23:15:15 done  cand_lp/cand-k08-14: cand-k08-14: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 43 it, build 1.72 s, solve 111.01 s, 914 MB] bound-E* -0.025244 primal -0.025244 lp cost 0.6896 cols [] viol 3.5e-05
+23:15:15 start cand/cand-k08-15
+23:17:30 done  cand_lp/cand-k08-15: cand-k08-15: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 45 it, build 1.87 s, solve 131.98 s, 914 MB] bound-E* -0.074809 primal -0.074809 lp cost 0.7592 cols [] viol 3.0e-05
+23:17:30 start cand/cand-k08-16
+23:19:29 done  cand_lp/cand-k08-16: cand-k08-16: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 41 it, build 1.93 s, solve 117.44 s, 914 MB] bound-E* +0.226576 primal +0.226576 lp cost 0.5485 cols [] viol 2.8e-05
+23:19:29 start cand/cand-k08-17
+23:21:28 done  cand_lp/cand-k08-17: cand-k08-17: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [AlmostSolved, 44 it, build 1.63 s, solve 116.32 s, 914 MB] bound-E* -0.074806 primal -0.074806 lp cost 0.7592 cols [] viol 3.0e-05
+23:21:28 start cand/cand-k08-18
+23:23:17 done  cand_lp/cand-k08-18: cand-k08-18: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [AlmostSolved, 41 it, build 1.74 s, solve 107.63 s, 913 MB] bound-E* -0.076590 primal -0.076590 lp cost 0.7748 cols [] viol 3.7e-05
+23:23:17 start cand/cand-k08-19
+23:25:28 done  cand_lp/cand-k08-19: cand-k08-19: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 44 it, build 1.83 s, solve 128.45 s, 914 MB] bound-E* +0.062912 primal +0.062912 lp cost 0.6199 cols [] viol 3.5e-05
+23:25:28 start cand/cand-k09-00
+23:29:41 done  cand_lp/cand-k09-00: cand-k09-00: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [AlmostSolved, 46 it, build 3.53 s, solve 248.95 s, 1364 MB] bound-E* -0.004444 primal -0.004444 lp cost 0.6569 cols [] viol 3.3e-05
+23:29:41 start cand/cand-k09-01
+23:33:42 done  cand_lp/cand-k09-01: cand-k09-01: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [AlmostSolved, 47 it, build 2.43 s, solve 238.44 s, 1366 MB] bound-E* -0.060401 primal -0.060401 lp cost 0.7062 cols [] viol 2.5e-05
+23:33:42 start cand/cand-k09-02
+23:37:41 done  cand_lp/cand-k09-02: cand-k09-02: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 47 it, build 2.9 s, solve 235.41 s, 1365 MB] bound-E* -0.052081 primal -0.052081 lp cost 0.7034 cols [] viol 2.9e-05
+23:37:41 start cand/cand-k09-03
+23:41:45 done  cand_lp/cand-k09-03: cand-k09-03: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 47 it, build 1.78 s, solve 242.1 s, 1366 MB] bound-E* -0.007877 primal -0.007877 lp cost 0.6703 cols [] viol 3.6e-05
+23:41:45 start cand/cand-k09-04
+23:45:59 done  cand_lp/cand-k09-04: cand-k09-04: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 47 it, build 2.76 s, solve 251.02 s, 1365 MB] bound-E* -0.007877 primal -0.007877 lp cost 0.6703 cols [] viol 3.6e-05
+23:45:59 start cand/cand-k09-05
+23:49:35 done  cand_lp/cand-k09-05: cand-k09-05: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 43 it, build 2.81 s, solve 212.61 s, 1365 MB] bound-E* +0.059527 primal +0.059527 lp cost 0.6107 cols [] viol 3.3e-05
+23:49:35 start cand/cand-k09-06
+23:54:11 done  cand_lp/cand-k09-06: cand-k09-06: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 48 it, build 2.67 s, solve 273.49 s, 1366 MB] bound-E* -0.073976 primal -0.073976 lp cost 0.7533 cols [] viol 2.3e-05
+23:54:11 start cand/cand-k09-07
+23:57:01 done  cand_lp/cand-k09-07: cand-k09-07: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 38 it, build 3.56 s, solve 166.19 s, 1366 MB] bound-E* +0.098094 primal +0.098094 lp cost 0.5964 cols [] viol 2.7e-05
+23:57:01 start cand/cand-k09-08
+00:00:33 done  cand_lp/cand-k09-08: cand-k09-08: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [AlmostSolved, 48 it, build 2.82 s, solve 208.69 s, 1366 MB] bound-E* -0.060405 primal -0.060405 lp cost 0.7061 cols [] viol 2.5e-05
+00:00:33 start cand/cand-k09-09
+00:02:11 done  cand_lp/cand-k09-09: cand-k09-09: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [NumericalError, 21 it, build 1.85 s, solve 95.29 s, 1366 MB] bound-E* +4140.513491 primal +7.767784 lp cost 685580.2649 cols [] viol 0.0e+00
+00:02:11 start cand/cand-k09-10
+00:05:39 done  cand_lp/cand-k09-10: cand-k09-10: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 46 it, build 1.89 s, solve 206.06 s, 1366 MB] bound-E* -0.015997 primal -0.015997 lp cost 0.6593 cols [] viol 3.1e-05
+00:05:39 start cand/cand-k09-11
+00:08:14 done  cand_lp/cand-k09-11: cand-k09-11: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 47 it, build 1.82 s, solve 153.05 s, 1365 MB] bound-E* +0.040765 primal +0.040765 lp cost 0.6201 cols [] viol 3.3e-05
+00:08:14 lane finished

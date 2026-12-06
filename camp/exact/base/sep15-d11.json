@@ -1,0 +1,23 @@
+{
+ "N": 15,
+ "statement": "every configuration of 15 points on the unit sphere with Coulomb energy <= E_upper has all inner products below top",
+ "E_upper": "80670244115/1000000000",
+ "top": "4/5",
+ "u_end": "253/400",
+ "degree": 11,
+ "h": [
+  "942643064765/1099511627776",
+  "647894977659/1099511627776",
+  "99080878277/274877906944",
+  "106483214091/549755813888",
+  "44662617743/549755813888",
+  "3535981495/137438953472",
+  "0",
+  "0",
+  "0",
+  "1238603525/274877906944",
+  "2113973441/1099511627776",
+  "29556473/17179869184"
+ ],
+ "made_by": "sep15.py (floating point LP, scipy highs); checked by sepcheck15.py"
+}

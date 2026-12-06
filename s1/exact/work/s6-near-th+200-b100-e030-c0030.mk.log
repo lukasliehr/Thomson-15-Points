@@ -1,0 +1,4 @@
+symcert.py: block kind zonal is not supported (two-point terms and multipliers do not occur in the inner cells)
+Command exited with non-zero status 1
+create: 11.27 s, 579324 kB
+symcert exit 1

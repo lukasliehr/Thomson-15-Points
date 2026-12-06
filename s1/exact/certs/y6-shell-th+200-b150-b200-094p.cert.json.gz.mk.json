@@ -1,0 +1,26 @@
+{
+ "name": "y6-shell-th+200-b150-b200-094p",
+ "config": "../cfg/shell/y6-shell-th+200-b150-b200-094p.json",
+ "overrides": [],
+ "out": "certs/y6-shell-th+200-b150-b200-094p.cert.json.gz",
+ "status": "loaded",
+ "float_bound": 80.67193363780687,
+ "reference": 80.67024411429391,
+ "float_bound_minus_reference": 0.001689523512965252,
+ "residual_max_solver": 2.6072561342543876e-08,
+ "refine": [],
+ "bits": 60,
+ "integers": 578920,
+ "file_bytes": 4609247,
+ "equations": 41685,
+ "psd_blocks": 3922,
+ "psd_scalars": 306200,
+ "seconds": {
+  "build_and_solve": 10.26,
+  "solve": 0.0,
+  "refine": 0.12,
+  "round_and_write": 0.64
+ },
+ "maxrss_mb": 565.1,
+ "date_utc": "2026-12-05T13:50:39Z"
+}

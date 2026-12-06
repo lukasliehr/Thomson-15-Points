@@ -1,0 +1,17 @@
+# The interpreter of the N = 15 campaign by NAME AND VERSION (conda-forge, linux-64).  The exact list of the first
+# machine, with builds and checksums, is conda-explicit-linux-64.txt; use this file only if that list can no longer
+# be fetched (LOOSE=1 bash env/setup_env.sh).
+name: n15
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - clarabel=0.11.1
+  - numba=0.68.1
+  - llvmlite=0.50.0
+  - gmpy2=2.3.2
+  - mpmath=1.4.1
+  - libopenblas=0.3.34
+  - pip

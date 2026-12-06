@@ -1,0 +1,1 @@
+ending top-d100-e030-outer-094p-D6 (group 3250701) after    2646 s: a slab without shells, expected to fail (addendum of 28 Nov); its memory is needed for a shell slab

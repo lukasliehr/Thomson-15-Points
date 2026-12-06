@@ -1,0 +1,24 @@
+symbox-d100-D6: D=6 classes 15 [AlmostSolved, 38 it, build 26.64 s, solve 422.38 s, 2092 MB] bound-E* +1.798e-05 primal +1.806e-05 idres nan equivariance 8.881784197001252e-15 (eq 13265 of 38955, psd 97050 of 285650)
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbs.py cfg/sym/symbox-d100-D6.json --lp 12"
+	User time (seconds): 443.86
+	System time (seconds): 5.50
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:29.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2142292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3924775
+	Voluntary context switches: 1
+	Involuntary context switches: 586
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

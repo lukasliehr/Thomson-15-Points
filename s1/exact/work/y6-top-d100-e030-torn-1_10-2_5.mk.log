@@ -1,0 +1,2 @@
+y6-top-d100-e030-torn-1_10-2_5: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.673718257037; max |residual| 5.171e-08
+written certs/y6-top-d100-e030-torn-1_10-2_5.cert.json.gz: 578920 integers, 4611019 bytes; build+solve 8.7 s, refine 0.1 s, write 0.6 s, peak 565 MB

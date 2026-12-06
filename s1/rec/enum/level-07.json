@@ -1,0 +1,88 @@
+{
+ "program": "enum15.py level",
+ "level": 7,
+ "theta": 0.2,
+ "top": 0.8,
+ "D": 4,
+ "zonal": 12,
+ "D2": 0,
+ "retry": 0.012,
+ "skip": 0.06,
+ "open_below": 156,
+ "candidates": 1044,
+ "open_by_sample": 0,
+ "solved": 1044,
+ "second_solves": 0,
+ "excluded": 346,
+ "open": 698,
+ "excluded_by_note": {
+  "ok": 208,
+  "inf": 5,
+  "num": 133
+ },
+ "errors": 0,
+ "not_sampled": {
+  "solved": 1044,
+  "excluded": 346
+ },
+ "by_sample_energy": [
+  {
+   "e_from": -1,
+   "e_to": 0.03,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.03,
+   "e_to": 0.06,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.06,
+   "e_to": 0.075,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.075,
+   "e_to": 0.09,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.09,
+   "e_to": 0.105,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.105,
+   "e_to": 0.125,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.125,
+   "e_to": 0.15,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.15,
+   "e_to": 0.2,
+   "solved": 0,
+   "excluded": 0
+  },
+  {
+   "e_from": 0.2,
+   "e_to": 9,
+   "solved": 0,
+   "excluded": 0
+  }
+ ],
+ "cpu_h": 0.82,
+ "mean_solve_s": 2.8,
+ "max_rss_gb": 0.18,
+ "seconds": 985
+}

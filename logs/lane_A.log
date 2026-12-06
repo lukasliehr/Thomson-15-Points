@@ -1,0 +1,4 @@
+21:47:06 start pilot/box-d100-D6
+22:59:55 start saddle/boxS1-d090-D6
+00:26:05 done  saddle/boxS1-d090-D6: boxS1-d090-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [clarabel NumericalError, 36 it, build 26.84 s, solve 5143.16 s, 8648 MB] bound-ref +nan safe +nan primal +nan idres 6.5e-08 loss_stat 0.0e+00
+00:26:05 lane finished

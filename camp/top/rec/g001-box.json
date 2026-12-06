@@ -1,0 +1,30 @@
+{
+ "name": "g001-box",
+ "D": 6,
+ "zonal": 12,
+ "threads": 3,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 41,
+ "minus_ref": 0.001755896612394281,
+ "safe_minus_ref": 0.0017018051041759463,
+ "primal_minus_ref": 0.0017562190602262717,
+ "st": "X",
+ "note": "ok",
+ "build_s": 32.8,
+ "solve_s": 4628.9,
+ "equations": 41685,
+ "psd_scalar": 306200,
+ "maxrss_mb": 10868.9,
+ "wall_s": 4662.0,
+ "meta": {
+  "kind": "gbox",
+  "graph": "35500832068160431971634495833470",
+  "index": 1,
+  "e_cell": 0.001841162838161381,
+  "h": 0.1,
+  "soft": 16
+ },
+ "date": "2026-12-05T22:48:27",
+ "sol": "/home/lukas/Extrapolation/N15/camp/top/sol/g001-box.npz"
+}

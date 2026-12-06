@@ -1,0 +1,27 @@
+12-05 20:03:09 theta 1/5: 552 excluding solves with a kept solution and at most 15 labelled points; 0 records of excluding solves without one
+12-05 20:09:36 200 certified, 0 not, 0 had a report; now at 7 labelled points; 1.9 s each
+12-05 20:21:06 400 certified, 0 not, 0 had a report; now at 7 labelled points; 2.7 s each
+12-05 20:36:30 done (certall): 552 certified in this run, 0 NOT certified, 0 had a report already; of 552
+12-05 22:35:28 theta 1/5: 1902 excluding solves with a kept solution and at most 15 labelled points; 0 records of excluding solves without one
+12-05 22:38:07 200 certified, 0 not, 552 had a report; now at 8 labelled points; 0.8 s each
+12-05 22:41:27 a pass of certall.py is running; level 8 waits for the next one
+12-05 22:42:33 400 certified, 0 not, 552 had a report; now at 8 labelled points; 1.1 s each
+12-05 22:49:58 600 certified, 0 not, 552 had a report; now at 8 labelled points; 1.5 s each
+12-05 23:01:24 800 certified, 0 not, 552 had a report; now at 8 labelled points; 1.9 s each
+12-05 23:12:39 1000 certified, 0 not, 552 had a report; now at 8 labelled points; 2.2 s each
+12-05 23:23:55 1200 certified, 0 not, 552 had a report; now at 8 labelled points; 2.4 s each
+12-05 23:32:21 done (certall): 1350 certified in this run, 0 NOT certified, 552 had a report already; of 1902
+12-06 09:09:18 theta 1/5: 6124 excluding solves with a kept solution and at most 15 labelled points; 0 records of excluding solves without one
+12-06 09:17:39 200 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 09:25:45 400 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 09:33:58 600 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 09:42:09 800 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 09:50:26 1000 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 09:58:29 1200 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 10:06:33 1400 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.5 s each
+12-06 10:14:36 1600 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.4 s each
+12-06 10:26:19 1800 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.6 s each
+12-06 10:44:22 2000 certified, 0 not, 1902 had a report; now at 9 labelled points; 2.9 s each
+12-06 11:02:22 2200 certified, 0 not, 1902 had a report; now at 9 labelled points; 3.1 s each
+12-06 11:10:24 file STOP: ending
+12-06 11:10:24 done (certall): 2330 certified in this run, 0 NOT certified, 1902 had a report already; of 6124

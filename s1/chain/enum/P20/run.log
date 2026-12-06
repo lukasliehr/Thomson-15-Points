@@ -1,0 +1,17 @@
+12-05 12:42:16 enum16run {'work': '/home/lukas/Extrapolation/N15/s1/chain/enum/P20', 'rec': '../rec/P20', 'threads': 4, 'maxlevel': 7, 'D': 4, 'zonal': 12, 'theta': '1/5', 'D2': 0, 'two_from': 1, 'rank2': 3, 'tau_lo': [], 'tau_hi': None, 'trig_from': 7, 'small2_D': 0, 'small2_n': 0, 'small2_all': False, 'mem_gb': 4.0, 'big_threads': [(6.0, 1)], 'big_gb': 6.0, 'margins': [(5, -0.015), (8, -0.025), (9, -0.03)], 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/P20', 'solves': '../rec/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False, 'npoints': 15}
+12-05 12:42:17 read 1621 solves: 607 stored excluded patterns
+12-05 12:42:17 level 1: 0 parents, 0 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 12:42:17 level 1 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 0 solves, 0.0 CPU-h, wall 0.0 s; stored patterns 607
+12-05 12:42:17 level 2: 1 parents, 1 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 12:42:17 level 2 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 0 solves, 0.0 CPU-h, wall 0.0 s; stored patterns 607
+12-05 12:42:17 level 3: 1 parents, 2 extensions, 0 contain a stored pattern, 2 candidate states, 2 candidate patterns
+12-05 12:42:17 level 3 done: kept 2 states / 2 (graph, closed, current) / 2 patterns / 2 graphs; 0 solves, 0.0 CPU-h, wall 0.0 s; stored patterns 607
+12-05 12:42:17 level 4: 2 parents, 8 extensions, 0 contain a stored pattern, 4 candidate states, 4 candidate patterns
+12-05 12:42:17 level 4 done: kept 8 states / 8 (graph, closed, current) / 8 patterns / 4 graphs; 0 solves, 0.0 CPU-h, wall 0.0 s; stored patterns 607
+12-05 12:42:17 level 5: 8 parents, 48 extensions, 8 contain a stored pattern, 17 candidate states, 17 candidate patterns
+12-05 12:42:17 level 5 done: kept 29 states / 29 (graph, closed, current) / 29 patterns / 15 graphs; 0 solves, 0.0 CPU-h, wall 0.0 s; stored patterns 606
+12-05 12:42:17 level 6: 29 parents, 300 extensions, 69 contain a stored pattern, 89 candidate states, 86 candidate patterns
+12-05 12:42:25 level 6 done: kept 142 states / 138 (graph, closed, current) / 135 patterns / 57 graphs; 20 solves, 0.008 CPU-h, wall 8.3 s; stored patterns 604
+12-05 12:42:25 level 7: 142 parents, 2304 extensions, 1466 contain a stored pattern, 372 candidate states, 352 candidate patterns
+12-05 12:44:02 level 7 done: kept 574 states / 544 (graph, closed, current) / 527 patterns / 206 graphs; 124 solves, 0.105 CPU-h, wall 97.0 s; stored patterns 589
+12-05 12:44:02 finished

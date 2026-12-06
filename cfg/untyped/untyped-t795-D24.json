@@ -1,0 +1,18 @@
+{
+ "N": 15,
+ "name": "untyped-t795-D24",
+ "D": 24,
+ "class_sizes": [
+  15
+ ],
+ "pair_bounds": {
+  "0,0": [
+   "-1",
+   "159/200"
+  ]
+ },
+ "box_products": false,
+ "meta": {
+  "Estar": 80.67024411429391
+ }
+}

@@ -1,0 +1,10 @@
+g002: graph 38029789040008956096500574233951: 37 contacts, 4 automorphisms; lowest point of its cell at E* + 0.001842; pairs within 0.003 of the threshold: 4
+   pairs with a slab below 0.0050: 8; softest 0.00413; below 0.005 / 0.006 / 0.0065 / 0.007 / 0.0075: 8 / 12 / 16 / 22 / 30
+   g002-box                           group 4 orbit  1 least 0.0018412
+   g002-slab-p0_5-lo                  group 2 orbit  2 least 0.0045946
+   g002-slab-p0_5-hi                  group 2 orbit  2 least 0.00607
+   g002-slab-p1_3-lo                  group 2 orbit  2 least 0.0048419
+   g002-slab-p1_3-hi                  group 2 orbit  2 least 0.004128
+   g002-slab-p5_6-lo                  group 1 orbit  4 least 0.0058714
+   g002-slab-p5_6-hi                  group 1 orbit  4 least 0.0049683
+g002: 7 cells written (5 with a group of relabellings)

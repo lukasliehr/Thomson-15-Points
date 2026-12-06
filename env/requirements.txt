@@ -1,0 +1,11 @@
+# The same packages for pip (python 3.12 in a virtual environment), if conda-forge is not wanted.  NOT what the first
+# machine ran (its packages came from conda-forge, with OpenBLAS 0.3.34 pthreads): other builds give other
+# floating-point digits.  That is allowed (what is proved is what the exact checker prints), but run the tests of
+# HANDOFF.md, Section 4, before the campaign is started again.
+numpy==2.5.5
+scipy==1.18.1
+clarabel==0.11.1
+numba==0.68.1
+llvmlite==0.50.0
+gmpy2==2.3.2
+mpmath==1.4.1

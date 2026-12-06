@@ -1,0 +1,7 @@
+22:02:41 start state/anc-j02-D6
+22:02:48 done  state/anc-j02-D6: anc-j02-D6: D=6 classes [1, 1, 2, 2, 3, 6] [clarabel Solved@1e-09, 24 it, build 0.55 s, solve 6.76 s, 305 MB] bound-ref +nan safe +nan primal +nan idres 1.6e-08 loss_stat 0.0e+00
+22:02:48 start state/anc-j02-D8
+22:04:23 done  state/anc-j02-D8: anc-j02-D8: D=8 classes [1, 1, 2, 2, 3, 6] [clarabel Solved@1e-09, 28 it, build 1.17 s, solve 92.98 s, 1990 MB] bound-ref +nan safe +nan primal +nan idres 2.6e-08 loss_stat 0.0e+00
+22:04:23 start state/anc-j03-D6
+22:04:58 done  state/anc-j03-D6: anc-j03-D6: D=6 classes [1, 1, 1, 2, 2, 2, 2, 4] [clarabel Solved@1e-09, 25 it, build 1.48 s, solve 33.02 s, 680 MB] bound-ref +nan safe +nan primal +nan idres 1.6e-08 loss_stat 0.0e+00
+22:04:58 start state/anc-j02-D10

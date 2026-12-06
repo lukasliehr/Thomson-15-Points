@@ -1,0 +1,4 @@
+80 of 896 kept states of level 7; 79 different patterns -> ../enum/smp-MC20-L07.txt
+79 solved, 0 were there
+../enum/smp-MC20-L07.txt: 80 sampled states with 7 labelled points, 79 patterns
+   degree 6: 80 states solved (79 patterns), excluded 40 = 50 % (+- 6); kept 40; by seed group (states, excluded): {'0': (80, 40)}; excluded although a configuration within 0.17 was found: 0; status other than Solved: 3; time per solve: median 20 s, largest 23 s; largest memory 0.6 GB

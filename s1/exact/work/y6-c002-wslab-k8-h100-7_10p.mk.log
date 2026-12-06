@@ -1,0 +1,2 @@
+y6-c002-wslab-k8-h100-7_10p: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.673112950803; max |residual| 2.597e-08
+written certs/y6-c002-wslab-k8-h100-7_10p.cert.json.gz: 578920 integers, 4465320 bytes; build+solve 8.6 s, refine 0.1 s, write 0.6 s, peak 565 MB

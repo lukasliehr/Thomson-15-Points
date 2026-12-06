@@ -1,0 +1,8 @@
+7.0000011.392e34302734: model 3139 equations, 606 PSD blocks, 15230 PSD scalars; status Solved@1e-08; float bound 80.687635067248; max |residual| 7.022e-08
+   refine 0: max |residual| 7.022e-08, sum 9.313e-06, objective 80.687635067248
+   refine 1: max |residual| 2.473e-10, sum 2.500e-09, objective 80.687604338434
+   refine 2: max |residual| 2.006e-12, sum 2.470e-11, objective 80.687604332824
+   refine 3: max |residual| 5.551e-16, sum 1.795e-14, objective 80.687604332773
+written certs/pat-7_0000011_392e34302734-th1_5-D4.cert.json.gz: 27992 integers, 226811 bytes; build+solve 3.0 s, refine 1.1 s, write 0.0 s, peak 415 MB
+create: 4.28 s, 424632 kB
+mkcert exit 0

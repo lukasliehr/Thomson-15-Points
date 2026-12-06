@@ -1,0 +1,4 @@
+12-05 20:03:09 hook L7: audit t1 (closure): exit 0, HOLES: 0
+12-05 20:03:09 hook L7: audit t2 not run: audit/configs.json is missing
+run/hook-level.sh: line 50: cert/FAILED.txt: No such file or directory
+run/hook-level.sh: line 53: cert/FAILED.txt: No such file or directory

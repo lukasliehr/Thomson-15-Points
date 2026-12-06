@@ -1,0 +1,9 @@
+1902 excluded patterns on record for theta = 1/5
+Traceback (most recent call last):
+  File "/home/lukas/Extrapolation/N15/camp/audit/t2_chains.py", line 54, in <module>
+    for k4, (n, adj, cl, v, root), jr in rv.load_states(os.path.join(data, run, f"states-L{k:02d}.jsonl")):
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lukas/Extrapolation/N15/camp/audit/rv.py", line 320, in load_states
+    for line in open(path):
+                ^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/C20/states-L09.jsonl'

@@ -1,0 +1,15 @@
+12-05 12:18:20 enum16run {'work': '/home/lukas/Extrapolation/N15/s1/chain/enum/MC30', 'rec': '../rec/MC30', 'threads': 2, 'maxlevel': 7, 'D': 4, 'zonal': 12, 'theta': '3/10', 'D2': 0, 'two_from': 1, 'rank2': 3, 'tau_lo': [], 'tau_hi': None, 'trig_from': 7, 'small2_D': 0, 'small2_n': 0, 'small2_all': False, 'mem_gb': 4.0, 'big_threads': [(6.0, 1)], 'big_gb': 6.0, 'margins': [], 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/MC30', 'solves': '../rec/solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False, 'npoints': 15}
+12-05 12:18:20 read 0 solves: 0 stored excluded patterns
+12-05 12:18:20 level 1: 0 parents, 0 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 12:18:21 level 1 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 2 solves, 0.0 CPU-h, wall 0.4 s; stored patterns 1
+12-05 12:18:21 level 2: 1 parents, 1 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 12:18:22 level 2 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 2 solves, 0.0 CPU-h, wall 0.7 s; stored patterns 2
+12-05 12:18:22 level 3: 1 parents, 2 extensions, 0 contain a stored pattern, 2 candidate states, 2 candidate patterns
+12-05 12:18:22 level 3 done: kept 4 states / 4 (graph, closed, current) / 4 patterns / 2 graphs; 5 solves, 0.0 CPU-h, wall 0.5 s; stored patterns 3
+12-05 12:18:22 level 4: 4 parents, 12 extensions, 0 contain a stored pattern, 8 candidate states, 8 candidate patterns
+12-05 12:18:25 level 4 done: kept 16 states / 16 (graph, closed, current) / 16 patterns / 6 graphs; 17 solves, 0.002 CPU-h, wall 3.1 s; stored patterns 7
+12-05 12:18:25 level 5: 16 parents, 72 extensions, 0 contain a stored pattern, 44 candidate states, 44 candidate patterns
+12-05 12:18:47 level 5 done: kept 65 states / 65 (graph, closed, current) / 64 patterns / 16 graphs; 59 solves, 0.011 CPU-h, wall 22.1 s; stored patterns 22
+12-05 12:18:47 level 6: 65 parents, 468 extensions, 88 contain a stored pattern, 209 candidate states, 203 candidate patterns
+12-05 12:19:47 stopping: file STOP; waiting for 2 running solves
+12-05 12:19:47 stopped (file STOP) with 177 requests queued at level 6; start again to continue

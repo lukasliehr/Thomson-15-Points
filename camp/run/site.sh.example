@@ -1,0 +1,22 @@
+# The settings of THIS machine for the N = 15 campaign (bash; read by run/env.sh).
+# Copy this file to run/site.sh, set the four figures, then run:   bash run/sitecheck.sh
+# run/site.sh is not part of the repository (.gitignore): it belongs to the machine.
+#
+# CPUSET      the CPUs that the campaign may use, as a list for "taskset -c".  Write it exactly as the kernel prints
+#             it (sitecheck.sh tells you): ranges in increasing order, for example 0-31 or 16-31,48-63.  On a shared
+#             machine take whole physical cores, that is both hardware threads of each ("lscpu -e" shows which CPUs
+#             share a core).  If CPUSET is ALL the CPUs of the machine, every process of the machine carries this
+#             affinity list, and the memory guard then counts the memory of the whole machine as the campaign's: that
+#             is safe, and right for a machine that the campaign has to itself.
+# NTHREADS    the number of hardware threads in CPUSET.
+# BUDGET_GIB  the memory that the campaign may hold, in GiB.  At least 40 for the levels 10 to 15 with their settings
+#             (a solve of degree 6 with 14 or 15 labelled points takes 10.9 GB, a cell of the top 11 GB); the first
+#             machine had 60.  Leave room for whatever else runs on the machine: the supervisor ends the enumeration's
+#             master when the campaign holds BUDGET_GIB, and also when less than 4 GiB are available on the machine.
+# PY          the interpreter of the campaign (env/README.md says how to build it).
+#
+# The values below are those of the first machine (half of a server with 64 hardware threads and 125 GiB).
+CPUSET=16-31,48-63
+NTHREADS=32
+BUDGET_GIB=60
+PY=$HOME/N15env/py/bin/python

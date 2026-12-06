@@ -1,0 +1,8 @@
+start g=0.02 2026-12-05T11:09:05+01:00
+{"program": "hered15.py sample", "level": 0.02, "theta": 0.2, "top": 0.8, "chains": 2560, "steps": 200000, "every": 250, "seed": 1, "start_files": [], "acceptance": 0.236705595703125, "recorded": 2050560, "labelled_patterns": 21773, "graphs": 22, "graphs_seen_once": 7, "share_of_most_frequent": 0.9265790808364545, "star_cert": "31385591148828844735606318012760", "seconds": 623.4}
+start g=0.06 2026-12-05T11:19:29+01:00
+{"program": "hered15.py sample", "level": 0.06, "theta": 0.2, "top": 0.8, "chains": 2838, "steps": 200000, "every": 250, "seed": 1, "start_files": ["graphs-g0.02.npz"], "acceptance": 0.23672784178999295, "recorded": 2273238, "labelled_patterns": 365247, "graphs": 84, "graphs_seen_once": 11, "share_of_most_frequent": 0.7326606365017653, "star_cert": "31385591148828844735606318012760", "seconds": 697.7}
+start g=0.12 2026-12-05T11:31:07+01:00
+{"program": "hered15.py sample", "level": 0.12, "theta": 0.2, "top": 0.8, "chains": 3434, "steps": 200000, "every": 250, "seed": 1, "start_files": ["graphs-g0.02.npz", "graphs-g0.06.npz"], "acceptance": 0.23674191322073385, "recorded": 2750634, "labelled_patterns": 1114713, "graphs": 333, "graphs_seen_once": 65, "share_of_most_frequent": 0.5479500362461891, "star_cert": "31385591148828844735606318012760", "seconds": 936.7}
+start g=0.18 2026-12-05T11:46:44+01:00
+stopped by hand 2026-12-05T12:21:26+01:00: the levels 0.18, 0.28, 0.4 were not completed (not needed for the chain forecast)

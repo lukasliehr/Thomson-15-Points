@@ -1,0 +1,40 @@
+--- 5 labelled points: patterns with a solve of degree 4 (not excluded) and one of degree 6
+   bound of degree 4 - E*      patterns  excluded by 6   share   first try: excluded / not    gain of the whole program (min, median, max)
+   [  -inf, -0.0600)         12         0       0.00         0 / 0           -0.0001 +0.0002 +0.0080
+   [-0.060, -0.0500)          4         0       0.00         0 / 0           +0.0065 +0.0117 +0.0125
+   [-0.045, -0.0400)          2         0       0.00         0 / 0           +0.0023 +0.0026 +0.0026
+   [-0.040, -0.0350)          3         0       0.00         0 / 0           -0.0001 +0.0006 +0.0035
+   [-0.035, -0.0300)          2         0       0.00         0 / 0           +0.0124 +0.0214 +0.0214
+   [-0.030, -0.0250)          3         0       0.00         0 / 0           -0.0001 +0.0004 +0.0136
+   [-0.025, -0.0200)          2         0       0.00         0 / 0           +0.0118 +0.0173 +0.0173
+   time of a whole solve of degree 6: 6 s on average (28 solves); first tries: 0.00 CPU-h in tries that excluded, 0.00 CPU-h in tries that did not
+--- 6 labelled points: patterns with a solve of degree 4 (not excluded) and one of degree 6
+   bound of degree 4 - E*      patterns  excluded by 6   share   first try: excluded / not    gain of the whole program (min, median, max)
+   [  -inf, -0.0600)         12         0       0.00         0 / 0           +0.0001 +0.0011 +0.0103
+   [-0.060, -0.0500)          9         0       0.00         0 / 0           +0.0022 +0.0089 +0.0152
+   [-0.050, -0.0450)         11         0       0.00         0 / 0           +0.0060 +0.0093 +0.0295
+   [-0.045, -0.0400)          3         0       0.00         0 / 0           +0.0070 +0.0094 +0.0115
+   [-0.040, -0.0350)         15         0       0.00         0 / 0           +0.0011 +0.0077 +0.0217
+   [-0.035, -0.0300)         10         0       0.00         0 / 0           +0.0013 +0.0116 +0.0241
+   [-0.030, -0.0250)         18         1       0.06         0 / 0           +0.0005 +0.0150 +0.0350
+   [-0.025, -0.0200)         17         4       0.24         0 / 0           -0.0002 +0.0145 +0.0443
+   [-0.020, -0.0150)         11         5       0.45         0 / 0           +0.0018 +0.0182 +0.0240
+   [-0.015, -0.0100)          9         9       1.00         0 / 0           +0.0143 +0.0184 +0.0416
+   [-0.010, -0.0050)          7         6       0.86         0 / 0           +0.0082 +0.0237 +0.0427
+   [-0.005, +0.0001)          3         3       1.00         0 / 0           +0.0147 +0.0211 +0.0330
+   time of a whole solve of degree 6: 19 s on average (125 solves); first tries: 0.00 CPU-h in tries that excluded, 0.00 CPU-h in tries that did not
+--- 7 labelled points: patterns with a solve of degree 4 (not excluded) and one of degree 6
+   bound of degree 4 - E*      patterns  excluded by 6   share   first try: excluded / not    gain of the whole program (min, median, max)
+   [  -inf, -0.0600)         23         0       0.00         0 / 0           +0.0010 +0.0028 +0.0113
+   [-0.060, -0.0500)         18         0       0.00         0 / 0           +0.0020 +0.0074 +0.0259
+   [-0.050, -0.0450)         25         0       0.00         0 / 0           +0.0049 +0.0115 +0.0343
+   [-0.045, -0.0400)         29         0       0.00         0 / 0           +0.0049 +0.0131 +0.0287
+   [-0.040, -0.0350)         38         0       0.00         0 / 0           +0.0051 +0.0145 +0.0375
+   [-0.035, -0.0300)         47         1       0.02         0 / 0           +0.0060 +0.0190 +0.0345
+   [-0.030, -0.0250)         53         4       0.08         0 / 0           +0.0035 +0.0181 +0.0346
+   [-0.025, -0.0200)         84        33       0.39         0 / 0           +0.0020 +0.0210 +0.0580
+   [-0.020, -0.0150)         67        48       0.72         0 / 0           +0.0038 +0.0219 +0.0381
+   [-0.015, -0.0100)         74        64       0.86         0 / 0           +0.0038 +0.0219 +0.0801
+   [-0.010, -0.0050)         45        45       1.00         0 / 0           +0.0092 +0.0241 +0.0374
+   [-0.005, +0.0001)         46        46       1.00         0 / 0           +0.0095 +0.0246 +0.0545
+   time of a whole solve of degree 6: 51 s on average (549 solves); first tries: 0.00 CPU-h in tries that excluded, 0.00 CPU-h in tries that did not

@@ -1,0 +1,40 @@
+{
+ "name": "k15-in-p1_3-lo",
+ "D": 6,
+ "zonal": 12,
+ "threads": 3,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 37,
+ "minus_ref": 0.00073024013892109,
+ "safe_minus_ref": 0.0006834355927196611,
+ "primal_minus_ref": 0.000730583406877372,
+ "st": "X",
+ "note": "ok",
+ "build_s": 35.5,
+ "solve_s": 4797.1,
+ "equations": 41685,
+ "psd_scalar": 306200,
+ "maxrss_mb": 10867.4,
+ "wall_s": 4832.9,
+ "meta": {
+  "kind": "in",
+  "theta": "1/5",
+  "top": "4/5",
+  "shells": [
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "eps": 0.03,
+  "pair": [
+   1,
+   3
+  ],
+  "side": "lo"
+ },
+ "date": "2026-12-06T02:09:08",
+ "sol": "/home/lukas/Extrapolation/N15/camp/top/sol/k15-in-p1_3-lo.npz"
+}

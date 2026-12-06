@@ -1,0 +1,106 @@
+certificate certs/pat-7_0000011_392e34302734-th1_5-D4.cert.json.gz
+  sha256 2eca503ad98d4e43150e24ad683900c699a343d95431440134ad834201387c08
+  name 7.0000011.392e34302734; 15 points in 8 classes [1, 1, 1, 1, 1, 1, 1, 8]; 29 pair types, 64 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with cfg/pat-7_0000011_392e34302734-th1_5-D4.json (7.0000011.392e34302734): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 14b5d9eeeaee9e7aead92822e69afb7a064f4dbbdf21323a8a66c9d0bbdf2223
+  sum of the constants of the triple types      83.116716161656001   (non-constant parts absorbed: 9.911930e-14, largest 7.640184e-16)
+  minus rooted diagonal terms                   0.004509043216863
+  minus two-point terms (trace)                 2.424602785665834
+  minus minorant corrections                    0.000000000000369   (largest eps 4.883301e-15)
+CERTIFIED LOWER BOUND  B >= 80.687604332772937
+  upper 80670244115/1000000000:  upper - B <= -0.017360217772937062  (-1.736022e-02)
+  target 80670244115/1000000000:  B - target >= 0.017360217772937062  (1.736022e-02)   B > target: PROVED
+  time: read 0.0 s, check 0.1 s; peak memory 30 MB
+certificate certs/s6-mid-th+200-b100-e030.cert.json.gz
+  sha256 26c9016a334745384dc0b6deab7277a829c5c398e70e0c554203cb6eeb4ecafa
+  name s6-mid-th+200-b100-e030; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/sym/s6-mid-th+200-b100-e030.json (s6-mid-th+200-b100-e030): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 1bed49bee1ff3e8d98ca8caf1b3af161fdd6a0290ab01a6a06080c4d59e26bb1
+  sum of the constants of the triple types      80.855880149405087   (non-constant parts absorbed: 1.051500e-13, largest 1.027925e-15)
+  minus rooted diagonal terms                   0.000027274734770
+  minus two-point terms (trace)                 0.183785150451020
+  minus minorant corrections                    0.000000000000031   (largest eps 9.859347e-16)
+CERTIFIED LOWER BOUND  B >= 80.672067724219267
+  upper 80670244115/1000000000:  upper - B <= -0.001823609219267996  (-1.823609e-03)
+  target 80670244115/1000000000:  B - target >= 0.001823609219267996  (1.823609e-03)   B > target: PROVED
+  time: read 0.2 s, check 1.0 s; peak memory 77 MB
+certificate certs/y6-shell-th+200-b100-b150-094p.cert.json.gz
+  sha256 1109fc65c1bf57909767b33fe5fb003c69fe26cea6d21b5af71ced797945b9b1
+  name y6-shell-th+200-b100-b150-094p; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/shell/y6-shell-th+200-b100-b150-094p.json (y6-shell-th+200-b100-b150-094p): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 23d19024fca81b99bf30d3731031b8eb4f61c3b22a093deeffb0691ba109ee35
+  sum of the constants of the triple types      80.681387055766712   (non-constant parts absorbed: 2.447365e-05, largest 5.787293e-08)
+  minus rooted diagonal terms                   0.000052445990646
+  minus two-point terms (trace)                 0.010052483530705
+  minus minorant corrections                    0.000005556054138   (largest eps 7.400989e-08)
+CERTIFIED LOWER BOUND  B >= 80.671276570191225
+  upper 80670244115/1000000000:  upper - B <= -0.001032455191225844  (-1.032455e-03)
+  target 80670244115/1000000000:  B - target >= 0.001032455191225844  (1.032455e-03)   B > target: PROVED
+  time: read 0.2 s, check 1.0 s; peak memory 79 MB
+certificate certs/y6-wslab-th+200-b100-b150-5_11p.cert.json.gz
+  sha256 047be55125bb6db0d7f76ff3b1b03022cdb3e2afb8bf82a93558a509c446d3ba
+  name y6-wslab-th+200-b100-b150-5_11p; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/shell/y6-wslab-th+200-b100-b150-5_11p.json (y6-wslab-th+200-b100-b150-5_11p): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 1504395d995708183f89bc27348f78cb46ee164990b90f2ddf01800295677c7d
+  sum of the constants of the triple types      80.675026727529970   (non-constant parts absorbed: 1.259600e-05, largest 2.979397e-08)
+  minus rooted diagonal terms                   0.000104842876829
+  minus two-point terms (trace)                 0.003625680179002
+  minus minorant corrections                    0.000002946502939   (largest eps 4.224390e-08)
+CERTIFIED LOWER BOUND  B >= 80.671293257971202
+  upper 80670244115/1000000000:  upper - B <= -0.001049142971202169  (-1.049143e-03)
+  target 80670244115/1000000000:  B - target >= 0.001049142971202169  (1.049143e-03)   B > target: PROVED
+  time: read 0.2 s, check 1.0 s; peak memory 79 MB
+certificate certs/y6-shell-th+200-b150-b200-094p.cert.json.gz
+  sha256 18cc7089b5e978721e5361c4ceb5a956261d3a1a1b9f9f98be4e305e00711be4
+  name y6-shell-th+200-b150-b200-094p; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/shell/y6-shell-th+200-b150-b200-094p.json (y6-shell-th+200-b150-b200-094p): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 c2f81b7095f370771df6e78ccdffa19c76ba6e74248f8a1094d8b51db9eea9d7
+  sum of the constants of the triple types      80.676857627179219   (non-constant parts absorbed: 1.450088e-05, largest 3.421688e-08)
+  minus rooted diagonal terms                   0.000107735505539
+  minus two-point terms (trace)                 0.004842350942183
+  minus minorant corrections                    0.000003390507739   (largest eps 4.832372e-08)
+CERTIFIED LOWER BOUND  B >= 80.671904150223759
+  upper 80670244115/1000000000:  upper - B <= -0.001660035223759664  (-1.660035e-03)
+  target 80670244115/1000000000:  B - target >= 0.001660035223759664  (1.660035e-03)   B > target: PROVED
+  time: read 0.2 s, check 1.0 s; peak memory 79 MB
+certificate certs/y6-top-d100-e030-torn-1_10-2_5.cert.json.gz
+  sha256 34f93db658284b0fae68dcec3958604b62f3dd4b03b1f8be2735457bd906cc49
+  name y6-top-d100-e030-torn-1_10-2_5; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/y15/y6-top-d100-e030-torn-1_10-2_5.json (y6-top-d100-e030-torn-1_10-2_5): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 ff5996d57ae40ef7ee6e292fbed1a95a07adfdf03eb2780afa1804af40e20db7
+  sum of the constants of the triple types      80.688614092233819   (non-constant parts absorbed: 2.813388e-05, largest 6.748855e-08)
+  minus rooted diagonal terms                   0.000044490452220
+  minus two-point terms (trace)                 0.014902568239799
+  minus minorant corrections                    0.000006386317674   (largest eps 8.468864e-08)
+CERTIFIED LOWER BOUND  B >= 80.673660647224127
+  upper 80670244115/1000000000:  upper - B <= -0.003416532224127545  (-3.416532e-03)
+  target 80670244115/1000000000:  B - target >= 0.003416532224127545  (3.416532e-03)   B > target: PROVED
+  time: read 0.2 s, check 1.0 s; peak memory 79 MB
+certificate certs/i6-star-th+200-b075-c0100.plain.cert.json.gz
+  sha256 d2165faa1c2a3123265091f6bc4b794b5bc7e6bf6ffa4882aee6e1b6da3647d7
+  name i6-star-th+200-b075-c0100; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  the added polynomials are -c (t - tau_ab)^2 with c = 1/100: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with ../cfg/sym/i6-star-th+200-b075-c0100.json (i6-star-th+200-b075-c0100): class sizes and intervals equal; added polynomials differ by at most 8.857e-15 in a coefficient
+  cell file sha256 2527eb8b4a61ec744f8b7c144b13a8a6a225e3919b819904aa09b335ba3685e1
+  sum of the constants of the triple types      80.670253239663846   (non-constant parts absorbed: 1.507846e-14, largest 1.519408e-16)
+  minus rooted diagonal terms                   0.000012117943058
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000061   (largest eps 1.420677e-15)
+CERTIFIED LOWER BOUND  B >= 80.670241121720727
+  upper 80670244115/1000000000:  upper - B <= 0.000002993279272193  (2.993279e-06)
+  target 80670240615/1000000000:  B - target >= 0.000000506720727807  (5.067207e-07)   B > target: PROVED
+  time: read 0.2 s, check 0.9 s; peak memory 75 MB
+RESULT: ALL TARGETS PROVED

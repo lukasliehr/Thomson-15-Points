@@ -1,0 +1,15 @@
+certificate certs/s6-c002-pbox-k8-h100.cert.json.gz
+  sha256 b3a4f65b41edecf86302dab864bb750e828e24451f37104c30b61fefc09f0be4
+  name s6-c002-pbox-k8-h100; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with ../cfg/sym/s6-c002-pbox-k8-h100.json (s6-c002-pbox-k8-h100): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 d46448c11f277fb74eca7529b6d6a6a97ace521a656e060b01195e8903e5d821
+  sum of the constants of the triple types      80.866543691704952   (non-constant parts absorbed: 4.480307e-13, largest 3.850790e-15)
+  minus rooted diagonal terms                   0.001773266538325
+  minus two-point terms (trace)                 0.193444324209907
+  minus minorant corrections                    0.000000000000078   (largest eps 1.756130e-15)
+CERTIFIED LOWER BOUND  B >= 80.671326100956644
+  upper 80670244115/1000000000:  upper - B <= -0.001081985956644445  (-1.081986e-03)
+  target 80670244115/1000000000:  B - target >= 0.001081985956644445  (1.081986e-03)   B > target: PROVED
+  time: read 0.2 s, check 0.9 s; peak memory 78 MB

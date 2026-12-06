@@ -1,0 +1,48 @@
+{
+ "kind": "n16-typed-bound-sym",
+ "program": "symcert2.py",
+ "name": "k15-in-p1_14-hi",
+ "N": 15,
+ "D": 6,
+ "group_order": 2,
+ "status": "AlmostSolved",
+ "iterations": 34,
+ "bound": 80.67119167784304,
+ "bound_dual": 80.67119137545512,
+ "reference": 80.67024411429391,
+ "minus_ref": 0.0009475635491327239,
+ "dual_minus_ref": 0.0009472611612153514,
+ "factored_minus_ref": 0.0009472611612437731,
+ "factored_residual_max": 4.025653932773765e-08,
+ "factored_residual_l1": 2.2227662195854594e-05,
+ "r_prim": 2.608101808908813e-10,
+ "r_dual": 6.6039457131696956e-09,
+ "equations_full": 41685,
+ "equations_reduced": 21014,
+ "psd_blocks_full": 3922,
+ "psd_blocks_kept": 2004,
+ "zonal": 12,
+ "meta": {
+  "kind": "in",
+  "theta": "1/5",
+  "top": "4/5",
+  "shells": [
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "eps": 0.03,
+  "pair": [
+   1,
+   14
+  ],
+  "side": "hi"
+ },
+ "build_s": 124.89,
+ "solve_s": 821.97,
+ "cert": "/home/lukas/Extrapolation/N15/camp/top/cert/k15-in-p1_14-hi.cert.json.gz",
+ "maxrss_mb": 3950.8,
+ "date_utc": "2026-12-06T02:30:54Z"
+}

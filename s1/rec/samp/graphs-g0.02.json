@@ -1,0 +1,19 @@
+{
+ "program": "hered15.py sample",
+ "level": 0.02,
+ "theta": 0.2,
+ "top": 0.8,
+ "chains": 2560,
+ "steps": 200000,
+ "every": 250,
+ "seed": 1,
+ "start_files": [],
+ "acceptance": 0.236705595703125,
+ "recorded": 2050560,
+ "labelled_patterns": 21773,
+ "graphs": 22,
+ "graphs_seen_once": 7,
+ "share_of_most_frequent": 0.9265790808364545,
+ "star_cert": "31385591148828844735606318012760",
+ "seconds": 623.4
+}

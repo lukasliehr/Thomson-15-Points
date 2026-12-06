@@ -1,0 +1,49 @@
+{
+ "kind": "n16-typed-bound-sym",
+ "program": "symcert2.py",
+ "name": "k15-slab-b075_100-p1_4-lo",
+ "N": 15,
+ "D": 6,
+ "group_order": 2,
+ "status": "NumericalError",
+ "iterations": 36,
+ "bound": 80.67158849749065,
+ "bound_dual": 80.67158778580259,
+ "reference": 80.67024411429391,
+ "minus_ref": 0.0013443831967379083,
+ "dual_minus_ref": 0.0013436715086783124,
+ "factored_minus_ref": 0.0013436715086925233,
+ "factored_residual_max": 1.0401234720389119e-07,
+ "factored_residual_l1": 5.958603602065366e-05,
+ "r_prim": 6.856539423958313e-10,
+ "r_dual": 2.1195645047839358e-08,
+ "equations_full": 41685,
+ "equations_reduced": 21710,
+ "psd_blocks_full": 3922,
+ "psd_blocks_kept": 2132,
+ "zonal": 12,
+ "meta": {
+  "kind": "slab",
+  "theta": "1/5",
+  "top": "4/5",
+  "shells": [
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "eps": 0.03,
+  "shell": 1,
+  "pair": [
+   1,
+   4
+  ],
+  "side": "lo"
+ },
+ "build_s": 102.85,
+ "solve_s": 1171.88,
+ "cert": "/home/lukas/Extrapolation/N15/camp/top/cert/k15-slab-b075_100-p1_4-lo.cert.json.gz",
+ "maxrss_mb": 4741.2,
+ "date_utc": "2026-12-06T08:50:24Z"
+}

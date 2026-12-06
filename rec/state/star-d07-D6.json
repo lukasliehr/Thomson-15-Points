@@ -1,0 +1,88 @@
+{
+ "kind": "n11p-typed-bound",
+ "name": "star-d07-D6",
+ "N": 15,
+ "D": 6,
+ "class_sizes": [
+  1,
+  7,
+  7
+ ],
+ "pair_bounds": {
+  "0,1": [
+   "19/100",
+   "159/200"
+  ],
+  "0,2": [
+   "-1",
+   "19/100"
+  ],
+  "1,1": [
+   "-1",
+   "159/200"
+  ],
+  "1,2": [
+   "-1",
+   "159/200"
+  ],
+  "2,2": [
+   "-1",
+   "159/200"
+  ]
+ },
+ "stat": null,
+ "ubar": null,
+ "stab": null,
+ "lin_cuts": 0,
+ "pair_extra": false,
+ "meta": {
+  "Estar": 80.67024411429391,
+  "theta": 0.19,
+  "degree": 7
+ },
+ "status": "Solved@1e-09",
+ "iterations": 19,
+ "bound": 79.86393599781064,
+ "reference": NaN,
+ "minus_ref": NaN,
+ "safe_minus_ref": NaN,
+ "primal_minus_ref": NaN,
+ "dual_obj": 79.86393599781064,
+ "identity_residual_max": 1.1802841307605172e-07,
+ "min_eig_gram": 3.479997535257369e-11,
+ "min_scalar": 0.0,
+ "loss_identity": 0.00014380754799653481,
+ "loss_link": 4.074046872445479e-06,
+ "loss_eig": 0.0,
+ "loss_minorant": 6.534302661176383e-07,
+ "loss_stat": 0.0,
+ "minor_residual_l1_max": 2.7029730935245752e-08,
+ "multiplier_sup": null,
+ "stat_penalty": 0.0,
+ "bound_safe": 79.86378746278551,
+ "violation_max": 7.63332019815266e-09,
+ "lagrangian": 79.86389673951531,
+ "primal_obj": 79.86393597160307,
+ "r_prim": 4.974323244158463e-10,
+ "r_dual": 6.091026933727046e-10,
+ "solver": "clarabel 0.11.1",
+ "build_s": 0.06,
+ "solve_s": 0.5,
+ "equations": 693,
+ "free_variables": 125,
+ "psd_scalar": 4446,
+ "psd_blocks": 78,
+ "psd_orders": [
+  20,
+  20,
+  20,
+  20,
+  20,
+  20
+ ],
+ "factor_entries": 8159,
+ "threads": 1,
+ "tolerance": 1e-09,
+ "maxrss_mb": 95.0,
+ "date_utc": "2026-11-27T20:59:00Z"
+}

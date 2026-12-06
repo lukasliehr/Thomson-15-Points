@@ -1,0 +1,2 @@
+y6-wslab-th+200-b100-b150-5_11p: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.671318916435; max |residual| 2.273e-08
+written certs/y6-wslab-th+200-b100-b150-5_11p.cert.json.gz: 578920 integers, 4580909 bytes; build+solve 10.0 s, refine 0.1 s, write 0.6 s, peak 565 MB

@@ -1,0 +1,24 @@
+flip-k10-01: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 28 it, build 4.37 s, solve 277.26 s, 1924 MB] bound-ref +nan safe +nan primal +nan idres 1.9e-08 loss_stat 0.0e+00
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/ref/n11/tbx.py cfg/flip/flip-k10-01.json --over ubar=11.3638808"
+	User time (seconds): 280.40
+	System time (seconds): 1.62
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:42.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1970428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1508741
+	Voluntary context switches: 1
+	Involuntary context switches: 149
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

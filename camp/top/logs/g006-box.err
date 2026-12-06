@@ -1,0 +1,28 @@
+   group of order 4; 41685 equations in 11108 orbits; 1136 of 3922 PSD blocks; 2573 of 9485 free columns
+g006-box: clarabel 0.11.1 status NumericalError, 38 iterations, 318.7 s; moment side +1.895e-03, certificate side +1.893e-03 (minus reference)
+   refine 0: max |residual| 3.209e-07, sum 9.392e-05, objective 80.672137137315
+   expanded to 3922 PSD blocks (530 with a stabilizer) and 1365 shares
+written /home/lukas/Extrapolation/N15/camp/top/cert/g006-box.cert.json.gz: 578920 integers, 4431239 bytes; build 36.9 s, solve 318.7 s, refine 0.1 s, expand and write 1.1 s, peak 2283 MB; after repair +1.893e-03 (minus reference)
+	Command being timed: "taskset -c 16-31,48-63 nice -n 19 /home/lukas/N16/env/py/bin/python -B symcert2.py /home/lukas/Extrapolation/N15/camp/top/cells/g006-box.json /home/lukas/Extrapolation/N15/camp/top/cert/g006-box.cert.json.gz --refine 0 --threads 2"
+	User time (seconds): 495.91
+	System time (seconds): 12.69
+	Percent of CPU this job got: 142%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:57.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2337856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4033370
+	Voluntary context switches: 1196029
+	Involuntary context switches: 1832307
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

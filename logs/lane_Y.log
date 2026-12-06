@@ -1,0 +1,5 @@
+23:20:35 start sym/symslab-o02-hi
+23:27:30 done  symslab_lp/symslab-o02-hi: symslab-o02-hi: D=6 classes 15 [AlmostSolved, 50 it, build 24.43 s, solve 389.95 s, 2094 MB] bound-E* +1.207e-02 primal +1.207e-02 idres nan equivariance 7.549516567451064e-15 (eq 13265 of 38955, psd 97050 of 285650)
+23:27:30 start sym/symslab-o12-hi
+23:35:11 done  symslab_lp/symslab-o12-hi: symslab-o12-hi: D=6 classes 15 [AlmostSolved, 42 it, build 24.53 s, solve 436.06 s, 2092 MB] bound-E* +6.078e-02 primal +6.078e-02 idres nan equivariance 8.881784197001252e-15 (eq 13265 of 38955, psd 97050 of 285650)
+23:35:11 lane finished

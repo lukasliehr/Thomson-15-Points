@@ -1,0 +1,54 @@
+12-05 20:36:39 enum16run {'work': '/home/lukas/Extrapolation/N15/camp/enum/T5b', 'rec': '../rec/T5b', 'threads': 10, 'maxlevel': 7, 'D': 4, 'zonal': 12, 'theta': '1/5', 'D2': 6, 'two_from': 1, 'rank2': 3, 'tau_lo': [(8.0, -0.04), (9.0, -0.04), (10.0, -0.045), (11.0, -0.05), (12.0, -0.06), (13.0, None)], 'tau_hi': -0.02, 'trig_from': 7, 'small2_D': 0, 'small2_n': 0, 'small2_all': False, 'first6': [(3.0, -1.0)], 'first4_from': 4, 'mem_gb': 8.0, 'big_threads': [(6.0, 1)], 'big_gb': 6.0, 'margins': [], 'solves_read': '', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/T5b', 'solves': '../test/t5-solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False, 'npoints': 15}
+12-05 20:36:39 read 0 solves and 0 of the second degree: 0 stored excluded patterns
+12-05 20:36:39 level 1: 0 parents, 0 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 20:36:40 level 1 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 3 solves, 0.0 CPU-h (degree 6: 1 solves, 0.0 CPU-h), wall 1.2 s; stored patterns 1
+12-05 20:36:40 level 2: 1 parents, 1 extensions, 0 contain a stored pattern, 1 candidate states, 1 candidate patterns
+12-05 20:36:42 level 2 done: kept 1 states / 1 (graph, closed, current) / 1 patterns / 1 graphs; 3 solves, 0.0 CPU-h (degree 6: 1 solves, 0.0 CPU-h), wall 1.3 s; stored patterns 2
+12-05 20:36:42 level 3: 1 parents, 2 extensions, 0 contain a stored pattern, 2 candidate states, 2 candidate patterns
+12-05 20:36:45 level 3 done: kept 2 states / 2 (graph, closed, current) / 2 patterns / 2 graphs; 6 solves, 0.002 CPU-h (degree 6: 2 solves, 0.001 CPU-h), wall 2.9 s; stored patterns 4
+12-05 20:36:45 level 4: 2 parents, 8 extensions, 0 contain a stored pattern, 4 candidate states, 4 candidate patterns
+12-05 20:37:01 level 4 done: kept 7 states / 7 (graph, closed, current) / 7 patterns / 4 graphs; 17 solves, 0.015 CPU-h (degree 6: 8 solves, 0.012 CPU-h), wall 16.2 s; stored patterns 6; first tries {'inc|4|X': 1, 'inc|4|no': 3, 'none|4|X': 1, 'none|4|no': 8}, lost 0.003 CPU-h
+12-05 20:37:01 level 5: 7 parents, 44 extensions, 0 contain a stored pattern, 21 candidate states, 21 candidate patterns
+12-05 20:38:11 level 5 done: kept 29 states / 29 (graph, closed, current) / 29 patterns / 15 graphs; 74 solves, 0.138 CPU-h (degree 6: 28 solves, 0.109 CPU-h), wall 70.4 s; stored patterns 17; first tries {'inc|5|no': 19, 'none|4|no': 4, 'none|5|X': 7, 'none|5|no': 35}, lost 0.034 CPU-h
+12-05 20:38:11 level 6: 29 parents, 300 extensions, 32 contain a stored pattern, 114 candidate states, 111 candidate patterns
+12-05 20:38:39   level 6: kept 0  running 10 (2 GB)  queued {'6': 63, 'D2:6': 38}  solves this session 152  stored 28  first tries X/no 3/46  cpu-h this level 0.07, in all 0.22
+12-05 20:40:39   level 6: kept 19  running 10 (3 GB)  queued {'6': 1, 'D2:6': 66}  solves this session 254  stored 55  first tries X/no 18/133  cpu-h this level 0.39, in all 0.54
+12-05 20:42:39   level 6: kept 46  running 10 (4 GB)  queued {'D2:6': 46}  solves this session 304  stored 62  first tries X/no 20/181  cpu-h this level 0.71, in all 0.86
+12-05 20:44:39   level 6: kept 86  running 10 (4 GB)  queued {'D2:6': 20}  solves this session 355  stored 72  first tries X/no 25/227  cpu-h this level 1.02, in all 1.17
+12-05 20:46:39   level 6: kept 130  running 2 (1 GB)  queued {}  solves this session 405  stored 81  first tries X/no 26/265  cpu-h this level 1.31, in all 1.47
+12-05 20:47:10 level 6 done: kept 131 states / 128 (graph, closed, current) / 125 patterns / 52 graphs; 304 solves, 1.332 CPU-h (degree 6: 128 solves, 1.085 CPU-h), wall 539.2 s; stored patterns 75; first tries {'inc|6|X': 11, 'inc|6|no': 106, 'none|5|no': 10, 'none|6|X': 15, 'none|6|no': 151}, lost 0.363 CPU-h
+12-05 20:47:10 level 7: 131 parents, 2180 extensions, 699 contain a stored pattern, 643 candidate states, 609 candidate patterns
+12-05 20:48:39   level 7: kept 0  running 10 (2 GB)  queued {'7': 555, 'D2:7': 53}  solves this session 512  stored 110  first tries X/no 18/87  cpu-h this level 0.23, in all 1.72
+12-05 20:50:39   level 7: kept 0  running 10 (2 GB)  queued {'7': 458, 'D2:7': 146}  solves this session 646  stored 136  first tries X/no 26/213  cpu-h this level 0.56, in all 2.04
+12-05 20:52:39   level 7: kept 0  running 10 (2 GB)  queued {'7': 334, 'D2:7': 252}  solves this session 777  stored 173  first tries X/no 37/333  cpu-h this level 0.88, in all 2.37
+12-05 20:54:39   level 7: kept 0  running 10 (2 GB)  queued {'7': 203, 'D2:7': 364}  solves this session 911  stored 214  first tries X/no 52/452  cpu-h this level 1.22, in all 2.70
+12-05 20:56:39   level 7: kept 0  running 10 (2 GB)  queued {'7': 31, 'D2:7': 446}  solves this session 1057  stored 269  first tries X/no 75/575  cpu-h this level 1.54, in all 3.03
+12-05 20:58:39   level 7: kept 7  running 10 (6 GB)  queued {'D2:7': 428}  solves this session 1113  stored 291  first tries X/no 83/623  cpu-h this level 1.83, in all 3.32
+12-05 21:00:39   level 7: kept 15  running 10 (6 GB)  queued {'D2:7': 412}  solves this session 1140  stored 303  first tries X/no 92/641  cpu-h this level 2.11, in all 3.60
+12-05 21:02:39   level 7: kept 27  running 10 (6 GB)  queued {'D2:7': 395}  solves this session 1166  stored 313  first tries X/no 96/663  cpu-h this level 2.48, in all 3.97
+12-05 21:04:39   level 7: kept 38  running 10 (6 GB)  queued {'D2:7': 378}  solves this session 1200  stored 329  first tries X/no 105/688  cpu-h this level 2.83, in all 4.32
+12-05 21:06:39   level 7: kept 58  running 10 (6 GB)  queued {'D2:7': 366}  solves this session 1224  stored 335  first tries X/no 108/709  cpu-h this level 3.14, in all 4.62
+12-05 21:08:39   level 7: kept 77  running 10 (6 GB)  queued {'D2:7': 353}  solves this session 1254  stored 344  first tries X/no 114/733  cpu-h this level 3.46, in all 4.95
+12-05 21:10:39   level 7: kept 99  running 10 (5 GB)  queued {'D2:7': 346}  solves this session 1286  stored 353  first tries X/no 119/760  cpu-h this level 3.83, in all 5.31
+12-05 21:12:39   level 7: kept 110  running 10 (6 GB)  queued {'D2:7': 334}  solves this session 1310  stored 361  first tries X/no 123/780  cpu-h this level 4.09, in all 5.58
+12-05 21:14:39   level 7: kept 125  running 10 (6 GB)  queued {'D2:7': 321}  solves this session 1340  stored 367  first tries X/no 125/808  cpu-h this level 4.46, in all 5.95
+12-05 21:16:39   level 7: kept 139  running 10 (6 GB)  queued {'D2:7': 310}  solves this session 1367  stored 372  first tries X/no 127/833  cpu-h this level 4.81, in all 6.30
+12-05 21:18:39   level 7: kept 152  running 10 (6 GB)  queued {'D2:7': 298}  solves this session 1402  stored 382  first tries X/no 131/864  cpu-h this level 5.14, in all 6.63
+12-05 21:20:39   level 7: kept 183  running 10 (6 GB)  queued {'D2:7': 279}  solves this session 1427  stored 388  first tries X/no 134/886  cpu-h this level 5.45, in all 6.94
+12-05 21:22:39   level 7: kept 204  running 10 (5 GB)  queued {'D2:7': 266}  solves this session 1451  stored 391  first tries X/no 135/909  cpu-h this level 5.79, in all 7.28
+12-05 21:24:39   level 7: kept 218  running 10 (6 GB)  queued {'D2:7': 250}  solves this session 1482  stored 401  first tries X/no 142/933  cpu-h this level 6.12, in all 7.61
+12-05 21:26:39   level 7: kept 232  running 10 (5 GB)  queued {'D2:7': 238}  solves this session 1513  stored 410  first tries X/no 148/958  cpu-h this level 6.47, in all 7.96
+12-05 21:28:39   level 7: kept 250  running 10 (5 GB)  queued {'D2:7': 218}  solves this session 1548  stored 425  first tries X/no 160/981  cpu-h this level 6.82, in all 8.31
+12-05 21:30:39   level 7: kept 261  running 10 (6 GB)  queued {'D2:7': 206}  solves this session 1576  stored 434  first tries X/no 165/1004  cpu-h this level 7.09, in all 8.58
+12-05 21:32:39   level 7: kept 280  running 10 (6 GB)  queued {'D2:7': 188}  solves this session 1608  stored 446  first tries X/no 169/1032  cpu-h this level 7.47, in all 8.96
+12-05 21:34:39   level 7: kept 291  running 10 (6 GB)  queued {'D2:7': 175}  solves this session 1638  stored 456  first tries X/no 174/1057  cpu-h this level 7.78, in all 9.27
+12-05 21:36:39   level 7: kept 310  running 10 (6 GB)  queued {'D2:7': 162}  solves this session 1671  stored 464  first tries X/no 179/1085  cpu-h this level 8.14, in all 9.63
+12-05 21:38:39   level 7: kept 329  running 10 (6 GB)  queued {'D2:7': 143}  solves this session 1700  stored 472  first tries X/no 183/1110  cpu-h this level 8.48, in all 9.97
+12-05 21:40:39   level 7: kept 355  running 10 (6 GB)  queued {'D2:7': 115}  solves this session 1726  stored 484  first tries X/no 187/1132  cpu-h this level 8.77, in all 10.25
+12-05 21:42:39   level 7: kept 387  running 10 (6 GB)  queued {'D2:7': 86}  solves this session 1759  stored 495  first tries X/no 192/1160  cpu-h this level 9.16, in all 10.65
+12-05 21:44:39   level 7: kept 405  running 10 (6 GB)  queued {'D2:7': 71}  solves this session 1787  stored 501  first tries X/no 193/1187  cpu-h this level 9.48, in all 10.97
+12-05 21:46:39   level 7: kept 422  running 10 (6 GB)  queued {'D2:7': 47}  solves this session 1813  stored 511  first tries X/no 199/1207  cpu-h this level 9.80, in all 11.29
+12-05 21:48:39   level 7: kept 455  running 10 (6 GB)  queued {'D2:7': 26}  solves this session 1843  stored 518  first tries X/no 200/1226  cpu-h this level 10.13, in all 11.62
+12-05 21:50:39   level 7: kept 474  running 10 (6 GB)  queued {'D2:7': 2}  solves this session 1878  stored 535  first tries X/no 202/1240  cpu-h this level 10.48, in all 11.96
+12-05 21:52:28 level 7 done: kept 479 states / 453 (graph, closed, current) / 440 patterns / 183 graphs; 1488 solves, 10.649 CPU-h (degree 6: 588 solves, 8.451 CPU-h), wall 3918.0 s; stored patterns 472; first tries {'inc|7|X': 116, 'inc|7|no': 434, 'none|6|no': 61, 'none|7|X': 87, 'none|7|no': 752}, lost 2.558 CPU-h
+12-05 21:52:28 finished

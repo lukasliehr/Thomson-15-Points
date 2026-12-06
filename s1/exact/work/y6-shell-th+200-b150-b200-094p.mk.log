@@ -1,0 +1,2 @@
+y6-shell-th+200-b150-b200-094p: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.671933637807; max |residual| 2.607e-08
+written certs/y6-shell-th+200-b150-b200-094p.cert.json.gz: 578920 integers, 4609247 bytes; build+solve 10.3 s, refine 0.1 s, write 0.6 s, peak 565 MB

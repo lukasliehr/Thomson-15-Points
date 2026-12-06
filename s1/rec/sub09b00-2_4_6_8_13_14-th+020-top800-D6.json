@@ -1,0 +1,289 @@
+Cholesky failed by NUMERICAL ERROR :: line 564 in sdpa_chordal.cpp
+There are some possibilities. :: line 565 in sdpa_chordal.cpp
+1. SDPA terminates due to inaccuracy of numerical error :: line 566 in sdpa_chordal.cpp
+2. The input problem may not have (any) interior-points :: line 567 in sdpa_chordal.cpp
+3. Input matrices are linearly dependent :: line 568 in sdpa_chordal.cpp
+ARPACK error -1: No convergence (281 iterations, 0/1 eigenvectors converged)
+{
+ "kind": "n11p-typed-bound",
+ "name": "sub09b00-2_4_6_8_13_14-th+020-top800-D6",
+ "N": 15,
+ "D": 6,
+ "class_sizes": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  6
+ ],
+ "pair_bounds": {
+  "0,1": [
+   "1/5",
+   "4/5"
+  ],
+  "0,2": [
+   "1/5",
+   "4/5"
+  ],
+  "0,3": [
+   "1/5",
+   "4/5"
+  ],
+  "0,4": [
+   "1/5",
+   "4/5"
+  ],
+  "0,5": [
+   "1/5",
+   "4/5"
+  ],
+  "0,6": [
+   "1/5",
+   "4/5"
+  ],
+  "0,7": [
+   "-1",
+   "1/5"
+  ],
+  "0,8": [
+   "-1",
+   "1/5"
+  ],
+  "1,2": [
+   "-1",
+   "1/5"
+  ],
+  "1,3": [
+   "1/5",
+   "4/5"
+  ],
+  "1,4": [
+   "1/5",
+   "4/5"
+  ],
+  "1,5": [
+   "-1",
+   "1/5"
+  ],
+  "1,6": [
+   "-1",
+   "1/5"
+  ],
+  "1,7": [
+   "1/5",
+   "4/5"
+  ],
+  "1,8": [
+   "1/5",
+   "4/5"
+  ],
+  "2,3": [
+   "1/5",
+   "4/5"
+  ],
+  "2,4": [
+   "-1",
+   "1/5"
+  ],
+  "2,5": [
+   "-1",
+   "1/5"
+  ],
+  "2,6": [
+   "1/5",
+   "4/5"
+  ],
+  "2,7": [
+   "-1",
+   "1/5"
+  ],
+  "2,8": [
+   "-1",
+   "1/5"
+  ],
+  "3,4": [
+   "-1",
+   "1/5"
+  ],
+  "3,5": [
+   "-1",
+   "1/5"
+  ],
+  "3,6": [
+   "-1",
+   "1/5"
+  ],
+  "3,7": [
+   "-1",
+   "1/5"
+  ],
+  "3,8": [
+   "1/5",
+   "4/5"
+  ],
+  "4,5": [
+   "1/5",
+   "4/5"
+  ],
+  "4,6": [
+   "-1",
+   "1/5"
+  ],
+  "4,7": [
+   "1/5",
+   "4/5"
+  ],
+  "4,8": [
+   "-1",
+   "1/5"
+  ],
+  "5,6": [
+   "1/5",
+   "4/5"
+  ],
+  "5,7": [
+   "-1",
+   "1/5"
+  ],
+  "5,8": [
+   "-1",
+   "1/5"
+  ],
+  "6,7": [
+   "-1",
+   "1/5"
+  ],
+  "6,8": [
+   "-1",
+   "1/5"
+  ],
+  "7,8": [
+   "1/5",
+   "4/5"
+  ],
+  "0,9": [
+   "-1",
+   "4/5"
+  ],
+  "1,9": [
+   "-1",
+   "4/5"
+  ],
+  "2,9": [
+   "-1",
+   "4/5"
+  ],
+  "3,9": [
+   "-1",
+   "4/5"
+  ],
+  "4,9": [
+   "-1",
+   "4/5"
+  ],
+  "5,9": [
+   "-1",
+   "4/5"
+  ],
+  "6,9": [
+   "-1",
+   "4/5"
+  ],
+  "7,9": [
+   "-1",
+   "4/5"
+  ],
+  "8,9": [
+   "-1",
+   "4/5"
+  ],
+  "9,9": [
+   "-1",
+   "4/5"
+  ]
+ },
+ "stat": null,
+ "ubar": null,
+ "stab": null,
+ "lin_cuts": 0,
+ "pair_extra": false,
+ "meta": {
+  "kind": "bfs",
+  "theta": 0.2,
+  "top": 0.8,
+  "free": [
+   2,
+   4,
+   6,
+   8,
+   13,
+   14
+  ],
+  "labelled": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   9,
+   10,
+   11,
+   12
+  ],
+  "edges": 17
+ },
+ "status": "pdFEAS",
+ "iterations": 41,
+ "bound": 80.06211658595514,
+ "reference": 80.67024411429391,
+ "minus_ref": -0.6081275283387697,
+ "safe_minus_ref": -0.6081276339802457,
+ "primal_minus_ref": -0.608127142337139,
+ "dual_obj": 80.06211658595514,
+ "identity_residual_max": 6.395397059155705e-10,
+ "min_eig_gram": 2.428053032497435e-14,
+ "min_scalar": 0.0,
+ "loss_identity": 9.259851414952283e-08,
+ "loss_link": 7.006585388920003e-15,
+ "loss_eig": 0.0,
+ "loss_minorant": 1.3042962265785718e-08,
+ "loss_stat": 0.0,
+ "minor_residual_l1_max": 9.892634876509642e-10,
+ "multiplier_sup": null,
+ "stat_penalty": 0.0,
+ "bound_safe": 80.06211648031366,
+ "violation_max": 4.744580284210542e-10,
+ "lagrangian": 80.06211658240935,
+ "primal_obj": 80.06211697195677,
+ "sdpa_primal_obj": 1.9189029126416788,
+ "sdpa_dual_obj": 1.918902526640072,
+ "sdpa_primal_error": 6.395389773317106e-10,
+ "sdpa_dual_error": null,
+ "equations_after_elimination": 9114,
+ "zsplit_max": 0.0,
+ "solver": "sdpa (sdpap), double precision",
+ "build_s": 1.43,
+ "solve_s": 118.82,
+ "equations": 11886,
+ "free_variables": 2772,
+ "psd_scalar": 84302,
+ "psd_blocks": 1172,
+ "psd_orders": [
+  31,
+  30,
+  28,
+  28,
+  28,
+  28
+ ],
+ "factor_entries": 156211,
+ "threads": 1,
+ "tolerance": 1e-09,
+ "maxrss_mb": 928.3,
+ "date_utc": "2026-12-05T10:16:22Z"
+}

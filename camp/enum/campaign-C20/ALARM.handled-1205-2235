@@ -1,0 +1,2 @@
+2026-12-05 22:35:28 hook of level 15: the audit of level 15 (closure) did not end clean (exit 1, holes ?): see audit/out/audit-L15.t1.out; file HOLD written
+2026-12-05 22:35:28 hook of level 15: the audit of level 15 (chains) did not end clean (exit 1, problems ?, false exclusions 0): see audit/out/audit-L15.t2.out; file HOLD written

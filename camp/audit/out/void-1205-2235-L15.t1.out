@@ -1,0 +1,18 @@
+ends of the levels: {1: '2026-12-05T19:38:28', 2: '2026-12-05T19:38:38', 3: '2026-12-05T19:38:48', 4: '2026-12-05T19:39:03', 5: '2026-12-05T19:39:26', 6: '2026-12-05T19:41:47', 7: '2026-12-05T20:02:50', 8: '2026-12-05T22:35:14'}
+5650 solves on record for theta = 1/5 at degree 4 or 6; 1902 excluded patterns; by size [(1, 1), (2, 1), (3, 2), (4, 2), (5, 13), (6, 67), (7, 485), (8, 1331)]
+level 1: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 2: 1 kept states in the file (level file: 1), 1 classes up to isomorphism (0 duplicates), 1 classes without the current point; sample_fraction 1.0 thin None
+level 3: 2 kept states in the file (level file: 2), 2 classes up to isomorphism (0 duplicates), 2 classes without the current point; sample_fraction 1.0 thin None
+level 4: 7 kept states in the file (level file: 7), 7 classes up to isomorphism (0 duplicates), 7 classes without the current point; sample_fraction 1.0 thin None
+level 5: 29 kept states in the file (level file: 29), 29 classes up to isomorphism (0 duplicates), 29 classes without the current point; sample_fraction 1.0 thin None
+level 6: 131 kept states in the file (level file: 131), 131 classes up to isomorphism (0 duplicates), 128 classes without the current point; sample_fraction 1.0 thin None
+level 7: 479 kept states in the file (level file: 479), 479 classes up to isomorphism (0 duplicates), 476 classes without the current point; sample_fraction 1.0 thin None
+level 8: 1358 kept states in the file (level file: 1358), 1358 classes up to isomorphism (0 duplicates), 1350 classes without the current point; sample_fraction 1.0 thin None
+Traceback (most recent call last):
+  File "/home/lukas/Extrapolation/N15/camp/audit/t1_closure.py", line 44, in <module>
+    sts = rv.load_states(os.path.join(data, run, f"states-L{k:02d}.jsonl"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lukas/Extrapolation/N15/camp/audit/rv.py", line 320, in load_states
+    for line in open(path):
+                ^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/C20/states-L09.jsonl'

@@ -1,0 +1,6 @@
+i6-star-b075-c0125: "upper_minus_bound": "0.000128786766231682" after repair -1.288e-04 (minus reference)
+i6-star-b075-c0100: "upper_minus_bound": "0.000002993279272818" after repair -2.993e-06 (minus reference)
+i6-star-b060-c0100: "upper_minus_bound": "0.000000538044065781" after repair -5.373e-07 (minus reference)
+i6-star-b075-c0150: "upper_minus_bound": "0.000365477058308610" after repair -3.655e-04 (minus reference)
+i6-star-b060-c0150: "upper_minus_bound": "0.000147781728399037" after repair -1.478e-04 (minus reference)
+i6-star-b050-c0150: "upper_minus_bound": "0.000065474651215201" after repair -6.547e-05 (minus reference)

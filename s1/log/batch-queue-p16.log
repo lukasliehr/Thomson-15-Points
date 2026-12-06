@@ -1,0 +1,10 @@
+12-05 13:45:34 start: 4 jobs without a record, at most 1 at a time and 15.0 GB; running now: []
+12-05 13:45:34 run y6-wslab-th+200-b100-b150-5_11p expected 12.0 GB; running 1, expected sum 12.0 GB, held 0.0 GB
+12-05 14:18:14 done y6-wslab-th+200-b100-b150-5_11p
+12-05 14:18:14 run y6-shell-th+200-b150-b200-094p expected 12.0 GB; running 1, expected sum 12.0 GB, held 0.0 GB
+12-05 14:50:04 done y6-shell-th+200-b150-b200-094p
+12-05 14:50:04 run y6-top-d100-e030-torn-1_10-2_5 expected 12.0 GB; running 1, expected sum 12.0 GB, held 0.0 GB
+12-05 15:12:31 done y6-top-d100-e030-torn-1_10-2_5
+12-05 15:12:31 run s6-c109-016 expected 8.5 GB; running 1, expected sum 8.5 GB, held 0.0 GB
+12-05 15:25:27 done s6-c109-016
+12-05 15:25:27 batch finished

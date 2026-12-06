@@ -1,0 +1,76 @@
+12-05 20:09:36 queue started (pid 3625692): at most 1 cells at a time, limit 58 GiB
+12-05 20:09:36 started k15-slab-b075_100-p1_3-hi (u, session 3625760); the campaign held 14 GiB; reckoned: enumeration 42 GB, cells 0 GB before it
+12-05 21:19:17 zz-pipetest: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.002837396451682206  (2.837396e-03)   B > target: PROVED
+12-05 21:25:54 g002-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001060944828852868  (1.060945e-03)   B > target: PROVED
+12-05 21:30:45 started g001-box (u, session 3646562); the campaign held 31 GiB; reckoned: enumeration 42 GB, cells 0 GB before it
+12-05 21:30:58 k15-slab-b075_100-p1_3-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000673795400876721  (6.737954e-04)   B > target: PROVED
+12-05 21:33:45 file QSTOP: the queue ends
+12-05 21:33:54 queue started (pid 3647378): at most 2 cells at a time, limit 58 GiB
+12-05 22:39:19 started g003-box (sym, session 3663598); the campaign held 16 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-05 22:48:58 g001-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001698884992684848  (1.698885e-03)   B > target: PROVED
+12-05 22:49:05 started g004-box (sym, session 3667313); the campaign held 15 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-05 23:02:40 g003-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001828944999026201  (1.828945e-03)   B > target: PROVED
+12-05 23:03:21 started g005-box (u, session 3672139); the campaign held 15 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-05 23:08:56 g004-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001614533798962114  (1.614534e-03)   B > target: PROVED
+12-05 23:09:21 started g006-box (sym, session 3674060); the campaign held 21 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-05 23:15:21 g006-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001796270374891863  (1.796270e-03)   B > target: PROVED
+12-05 23:15:22 started k15-in-p1_3-hi (u, session 3675941); the campaign held 21 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 00:20:38 g005-box: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001793720416119860  (1.793720e-03)   B > target: PROVED
+12-06 00:20:43 started k15-in-p0_5-lo (u, session 3695496); the campaign held 35 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 00:29:44 started k15-in-p1_10-lo (sym, session 3698142); the campaign held 45 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 00:30:03 k15-in-p1_3-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000454122460917722  (4.541225e-04)   B > target: PROVED
+12-06 00:32:44 file QSTOP: the queue ends
+12-06 00:32:48 queue started (pid 3699530): at most 2 cells at a time, limit 58 GiB
+12-06 00:48:07 k15-in-p1_10-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000663868733712482  (6.638687e-04)   B > target: PROVED
+12-06 00:48:35 started k15-in-p1_3-lo (u, session 3703540); the campaign held 45 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 01:36:29 k15-in-p0_5-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000516103895852182  (5.161039e-04)   B > target: PROVED
+12-06 01:36:39 started k15-slab-b075_100-p0_1-lo (u, session 3713441); the campaign held 43 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 02:09:43 started k15-in-p1_4-hi (u, session 3721445); the campaign held 45 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 02:09:48 k15-in-p1_3-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000681803549222723  (6.818035e-04)   B > target: PROVED
+12-06 02:58:34 started k15-in-p0_8-lo (sym, session 3735719); the campaign held 44 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 02:58:36 k15-slab-b075_100-p0_1-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000756162064682516  (7.561621e-04)   B > target: PROVED
+12-06 03:14:25 k15-in-p0_8-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000801631417092921  (8.016314e-04)   B > target: PROVED
+12-06 03:15:06 started k15-in-p1_14-hi (sym, session 3741750); the campaign held 42 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 03:29:07 k15-in-p1_4-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000790199295203497  (7.901993e-04)   B > target: PROVED
+12-06 03:29:22 started k15-in-p1_4-lo (u, session 3744662); the campaign held 38 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-06 03:30:56 k15-in-p1_14-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000925126018574397  (9.251260e-04)   B > target: PROVED
+12-06 03:32:22 started k15-in-p0_5-hi (u, session 3745347); the campaign held 42 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 04:36:13 started k15-in-p1_10-hi (sym, session 3759140); the campaign held 40 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 04:36:30 k15-in-p1_4-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000916883107816010  (9.168831e-04)   B > target: PROVED
+12-06 04:43:43 started k15-in-p3_11-hi (sym, session 3761630); the campaign held 36 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-06 04:43:48 k15-in-p0_5-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000952516751915053  (9.525168e-04)   B > target: PROVED
+12-06 04:53:40 k15-in-p1_10-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000968159954280195  (9.681600e-04)   B > target: PROVED
+12-06 04:54:14 started k15-slab-b100_150-p1_3-hi (u, session 3763973); the campaign held 33 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-06 04:59:05 k15-in-p3_11-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.000980815120116254  (9.808151e-04)   B > target: PROVED
+12-06 04:59:29 started k15-in-p0_4-lo (u, session 3833557); the campaign held  GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 06:08:16 k15-in-p0_4-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001063578038140529  (1.063578e-03)   B > target: PROVED
+12-06 06:08:36 started k15-in-p1_2-lo (u, session 3857236); the campaign held 42 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 06:09:51 k15-slab-b100_150-p1_3-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001032542697001286  (1.032543e-03)   B > target: PROVED
+12-06 06:11:36 started k15-in-p1_13-hi (u, session 3857945); the campaign held 41 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 07:20:42 started k15-slab-b075_100-p0_8-lo (sym, session 3871405); the campaign held 38 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 07:20:44 k15-in-p1_2-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001071611007131573  (1.071611e-03)   B > target: PROVED
+12-06 07:23:35 k15-in-p1_13-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001085972003868576  (1.085972e-03)   B > target: PROVED
+12-06 07:23:42 started k15-slab-b100_150-p0_1-lo (u, session 3871959); the campaign held 33 GiB; reckoned: enumeration 36 GB, cells 10 GB before it
+12-06 07:26:51 k15-slab-b075_100-p0_8-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001114377506773266  (1.114378e-03)   B > target: PROVED
+12-06 07:27:27 started k15-in-p0_8-hi (sym, session 3872929); the campaign held 35 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 07:43:00 k15-in-p0_8-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001149353939636936  (1.149354e-03)   B > target: PROVED
+12-06 07:43:14 started k15-slab-b075_100-p3_4-hi (sym, session 3934990); the campaign held 40 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 07:59:27 k15-slab-b075_100-p3_4-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001189005594274187  (1.189006e-03)   B > target: PROVED
+12-06 07:59:45 started k15-slab-b075_100-p1_4-hi (sym, session 3938157); the campaign held 42 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 08:23:01 k15-slab-b075_100-p1_4-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001185337315674162  (1.185337e-03)   B > target: PROVED
+12-06 08:23:02 started k15-in-p1_2-hi (u, session 3942836); the campaign held 42 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 08:36:33 started k15-in-p1_14-lo (sym, session 3952536); the campaign held 38 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 08:36:34 k15-slab-b100_150-p0_1-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001151652293291500  (1.151652e-03)   B > target: PROVED
+12-06 08:51:49 k15-in-p1_14-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001211820258407967  (1.211820e-03)   B > target: PROVED
+12-06 08:52:19 started k15-in-p0_4-hi (u, session 3959820); the campaign held 38 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 09:29:04 k15-in-p1_2-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001276239792849874  (1.276240e-03)   B > target: PROVED
+12-06 09:29:08 started k15-slab-b075_100-p1_4-lo (sym, session 3973535); the campaign held 25 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 09:50:27 k15-slab-b075_100-p1_4-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001284069379408540  (1.284069e-03)   B > target: PROVED
+12-06 09:50:54 started k15-in-p3_6-lo (u, session 3985947); the campaign held 23 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 10:17:52 k15-in-p0_4-hi: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001353724267485774  (1.353724e-03)   B > target: PROVED
+12-06 10:17:57 started k15-slab-b075_100-p0_4-lo (u, session 3993952); the campaign held 26 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 11:05:16 k15-in-p3_6-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001379038391704506  (1.379038e-03)   B > target: PROVED
+12-06 11:05:16 started k15-slab-b075_100-p1_2-lo (sym, session 4007002); the campaign held 23 GiB; reckoned: enumeration 36 GB, cells 11 GB before it
+12-06 11:08:16 file QSTOP: the queue ends
+12-06 11:19:28 k15-slab-b075_100-p1_2-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001529707800503049  (1.529708e-03)   B > target: PROVED
+12-06 11:21:35 k15-slab-b075_100-p0_4-lo: checker exit status 0 (0: the certified bound exceeds E~); target 80670244115/1000000000:  B - target >= 0.001505985528965298  (1.505986e-03)   B > target: PROVED

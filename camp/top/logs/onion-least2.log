@@ -1,0 +1,5 @@
+core k15-hull-b075, near cell k15-near-b075-e030 (group 6), inner box k15-inner-i6-star-b060-c0100 (group 6); shells [0.075, 0.1, 0.15, 0.2, 0.3]
+  in: 42 cells (14 with a group of relabellings; images in all 420); least energies - E*: 0.00048 .. 0.00169 .. 0.01374; without a configuration: 2
+  torn: 5 cells (4 with a group of relabellings; images in all 30); least energies - E*: 0.00346 .. 0.00417 .. 0.00424; without a configuration: 0
+  slab: 127 cells (94 with a group of relabellings; images in all 879); least energies - E*: 0.00069 .. 0.00950 .. 0.13383; without a configuration: 2
+174 cells written to cells

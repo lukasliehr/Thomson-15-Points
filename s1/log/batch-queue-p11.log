@@ -1,0 +1,8 @@
+12-05 12:37:45 start: 89 jobs without a record, at most 2 at a time and 17.5 GB; running now: ['s6-c109-039', 'y4-graph-th+030-top800']
+12-05 12:42:05 run s6-c109-042 expected 7.0 GB; running 2, expected sum 14.8 GB, held 7.8 GB
+12-05 12:43:39 start: 88 jobs without a record, at most 2 at a time and 15.0 GB; running now: ['s6-c109-039', 's6-c109-042']
+12-05 12:44:09 OVER s6-c109-042 the solves hold 15.6 GB: ending it (expected 8.5 GB, holds 7.8 GB)
+12-05 12:44:14 run s6-box-d100-c0030 expected 2.6 GB; running 2, expected sum 10.4 GB, held 7.8 GB
+12-05 12:46:19 OVER s6-box-d100-c0030 the solves hold 15.7 GB: ending it (expected 2.6 GB, holds 7.8 GB)
+12-05 12:46:24 FAILED rc=143 s6-box-d100-c0030
+12-05 12:46:24 run s6-near-th+300-b250-e030 expected 2.6 GB; running 2, expected sum 10.4 GB, held 7.8 GB

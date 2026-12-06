@@ -1,0 +1,11 @@
+   group of order 6; 40425 equations in 6872 orbits; 702 of 3910 PSD blocks; 1635 of 9485 free columns
+i6-star-th+200-b075-c0100: clarabel 0.11.1 status AlmostSolved, 39 iterations, 102.9 s; moment side +4.687e-06, certificate side +4.682e-06 (minus reference)
+   refine 0: max |residual| 1.113e-07, sum 2.018e-05, objective 80.670248796066
+   refine 1: max |residual| 4.590e-10, sum 6.931e-08, objective 80.670241155759
+   refine 2: max |residual| 2.520e-14, sum 1.238e-12, objective 80.670241121722
+   refine 3: max |residual| 1.033e-14, sum 7.329e-14, objective 80.670241121721
+   refine 4: max |residual| 7.883e-15, sum 4.150e-14, objective 80.670241121721
+   refine 5: max |residual| 6.217e-15, sum 3.280e-14, objective 80.670241121721
+   refine 6: max |residual| 4.698e-15, sum 3.254e-14, objective 80.670241121721
+   expanded to 3910 PSD blocks (238 with a stabilizer) and 1365 shares
+written base/in/i6-star-b075-c0100-tol1e-10.cert.json.gz: 551020 integers, 3986716 bytes; build 51.2 s, solve 102.9 s, refine 27.2 s, expand and write 1.1 s, peak 2436 MB; after repair -2.993e-06 (minus reference)

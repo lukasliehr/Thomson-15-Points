@@ -1,0 +1,12 @@
+22:31:17 start flip/flip-k10-00
+22:38:53 done  flip_plain/flip-k10-00: flip-k10-00: D=6 lp=0 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 43 it, build 4.84 s, solve 451.0 s, 1982 MB] bound-E* -0.433407 primal -0.433407 lp cost 0.0000 cols [] viol 1.3e-05
+22:38:53 start flip/flip-k10-01
+22:46:33 done  flip_plain/flip-k10-01: flip-k10-01: D=6 lp=0 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 43 it, build 4.47 s, solve 455.07 s, 1983 MB] bound-E* -0.445258 primal -0.445258 lp cost 0.0000 cols [] viol 1.3e-05
+22:46:33 start flip/flip-k10-02
+22:50:24 start flip/flip-k10-08
+22:57:35 done  flip_plain/flip-k10-08: flip-k10-08: D=6 lp=0 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 40 it, build 3.82 s, solve 426.36 s, 1982 MB] bound-E* -0.430648 primal -0.430648 lp cost 0.0000 cols [] viol 1.4e-05
+22:57:35 start flip/flip-k10-09
+23:06:02 done  flip_plain/flip-k10-09: flip-k10-09: D=6 lp=0 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 42 it, build 4.13 s, solve 502.96 s, 1982 MB] bound-E* -0.344161 primal -0.344161 lp cost 0.0000 cols [] viol 1.3e-05
+23:06:02 start flip/flip-k10-11
+23:13:31 done  flip_plain/flip-k10-11: flip-k10-11: D=6 lp=0 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 39 it, build 6.72 s, solve 441.53 s, 1983 MB] bound-E* +0.089674 primal +0.089674 lp cost 0.0000 cols [] viol 1.1e-05
+23:13:31 lane finished

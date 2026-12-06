@@ -1,0 +1,17 @@
+22:45:49 start sym/symbox-d150-D6
+22:51:37 done  sym/symbox-d150-D6: symbox-d150-D6: D=6 classes 15 [Solved, 37 it, build 25.42 s, solve 322.12 s, 1995 MB] bound-E* -1.122e-05 primal -1.122e-05 idres 3.6e-09 equivariance 9.103828801926284e-15 (eq 13755 of 40425, psd 99010 of 291530)
+22:51:37 start sym/symS2-d075-D6
+22:57:05 done  sym/symS2-d075-D6: symS2-d075-D6: D=6 classes 15 [AlmostSolved, 33 it, build 25.24 s, solve 303.08 s, 1980 MB] bound-E* +1.103e-03 primal +1.103e-03 idres 4.9e-08 equivariance 7.327471962526033e-15 (eq 13755 of 40425, psd 99010 of 291530)
+22:57:05 start sym/symcell-D6
+23:02:28 done  sym/symcell-D6: symcell-D6: D=6 classes 15 [Solved, 30 it, build 26.13 s, solve 295.68 s, 1994 MB] bound-E* -3.911e-02 primal -3.911e-02 idres 2.1e-09 equivariance 7.549516567451064e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:02:28 start sym/symbox-d200-D6
+23:07:28 done  sym/symbox-d200-D6: symbox-d200-D6: D=6 classes 15 [Solved, 31 it, build 37.18 s, solve 262.24 s, 1995 MB] bound-E* -3.102e-03 primal -3.102e-03 idres 8.2e-09 equivariance 7.549516567451064e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:07:28 start sym/symS2-d100-D6
+23:13:23 done  sym/symS2-d100-D6: symS2-d100-D6: D=6 classes 15 [AlmostSolved, 34 it, build 29.98 s, solve 324.82 s, 1996 MB] bound-E* +5.996e-04 primal +5.996e-04 idres 2.4e-08 equivariance 9.103828801926284e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:13:23 start sym/symbox-d050-D6
+23:19:07 done  sym/symbox-d050-D6: symbox-d050-D6: D=6 classes 15 [AlmostSolved, 32 it, build 25.71 s, solve 317.97 s, 1990 MB] bound-E* +1.934e-05 primal +1.935e-05 idres 6.1e-08 equivariance 8.881784197001252e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:19:07 start sym/symS2-d050-D6
+23:25:04 done  sym/symS2-d050-D6: symS2-d050-D6: D=6 classes 15 [AlmostSolved, 33 it, build 27.65 s, solve 329.25 s, 1987 MB] bound-E* +1.563e-03 primal +1.563e-03 idres 4.2e-08 equivariance 7.327471962526033e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:25:04 start sym/symS2-d125-D6
+23:30:38 done  sym/symS2-d125-D6: symS2-d125-D6: D=6 classes 15 [NumericalError, 33 it, build 33.21 s, solve 299.83 s, 1995 MB] bound-E* +2.205e-04 primal +2.205e-04 idres 1.2e-07 equivariance 9.103828801926284e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:30:38 lane finished

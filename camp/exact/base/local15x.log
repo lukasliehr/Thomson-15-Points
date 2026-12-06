@@ -1,0 +1,7 @@
+refined: gradient 3.5218e-70 energy 80.6702441142939007956656148000121305093043885
+(a)-(d): {'eps': '1/2^60', 'gamma': 1.1179667622334431e-17, 'Ra_f': 8.3369140625, 'Rb_f': 12.625, 'Rc_f': 24.455078125, 'nu_f': 8.673617379884035e-19, 't_largest': 0.6530918657258673}
+(e): least eigenvalue of Q + 16384 pi (floating point) 0.087220; kappa = 355/4096 = 0.086670: positive definite (True, 45)
+(f): least eigenvalue of sum L^2 + 64 pi (floating point) 4.950783; sigma2 = 1261/256 = 4.925781: positive definite (True, 45)
+(g): flattening norm of the cubic form (floating point) 7.094379; c3 = 57/8 = 7.125000: positive definite (True, 45)
+(h): sum (t0 - tau)^2 = 7.991e-24, largest difference 4.428e-13
+ALL CHECKS PASSED (16.8 s); written local15.json

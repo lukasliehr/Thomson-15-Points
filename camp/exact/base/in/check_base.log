@@ -1,0 +1,15 @@
+certificate in/i6-star-b060-c0100.cert.json.gz
+  sha256 c1cfea80220e760ab0efec8cce236ab15c487124666f555ca827fda11f92fbac
+  name i6-star-b060-c0100; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: fractions.Fraction; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  the added polynomials are -c (t - tau_ab)^2 with c = 1/100: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with in/i6-star-b060-c0100.json (i6-star-b060-c0100): class sizes and intervals equal; added polynomials differ by at most 8.857e-15 in a coefficient
+  cell file sha256 500b35d3bc53aa7a9f3845bb88d320c5dd2cdedd15d1fc55d2a30a658c1388c6
+  sum of the constants of the triple types      80.670248289865173   (non-constant parts absorbed: 1.344733e-14, largest 1.542240e-16)
+  minus rooted diagonal terms                   0.000004712909200
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000040   (largest eps 1.313107e-15)
+CERTIFIED LOWER BOUND  B >= 80.670243576955934
+  upper 80670244115/1000000000:  upper - B <= 0.000000538044065781  (5.380441e-07)
+  target 80670242615/1000000000:  B - target >= 0.000000961955934219  (9.619559e-07)   B > target: PROVED
+  time: read 0.3 s, check 3.5 s; peak memory 68 MB

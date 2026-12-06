@@ -1,0 +1,142 @@
+[
+ {
+  "delta": 0.05,
+  "c": 0.0025,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.05,
+  "c": 0.005,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.05,
+  "c": 0.0075,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.05,
+  "c": 0.01,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.05,
+  "c": 0.015,
+  "min_minus_Estar": -3.551175629468162e-05
+ },
+ {
+  "delta": 0.05,
+  "c": 0.02,
+  "min_minus_Estar": -0.00020818551280399333
+ },
+ {
+  "delta": 0.05,
+  "c": 0.03,
+  "min_minus_Estar": -0.0006146628202685633
+ },
+ {
+  "delta": 0.075,
+  "c": 0.0025,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.075,
+  "c": 0.005,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.075,
+  "c": 0.0075,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.075,
+  "c": 0.01,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.075,
+  "c": 0.015,
+  "min_minus_Estar": -0.0002630881279088726
+ },
+ {
+  "delta": 0.075,
+  "c": 0.02,
+  "min_minus_Estar": -0.0007142505069737126
+ },
+ {
+  "delta": 0.075,
+  "c": 0.03,
+  "min_minus_Estar": -0.0016334683558056895
+ },
+ {
+  "delta": 0.1,
+  "c": 0.0025,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.1,
+  "c": 0.005,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.1,
+  "c": 0.0075,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.1,
+  "c": 0.01,
+  "min_minus_Estar": -6.346089098485663e-05
+ },
+ {
+  "delta": 0.1,
+  "c": 0.015,
+  "min_minus_Estar": -0.0008717869006602541
+ },
+ {
+  "delta": 0.1,
+  "c": 0.02,
+  "min_minus_Estar": -0.0016897285379968707
+ },
+ {
+  "delta": 0.1,
+  "c": 0.03,
+  "min_minus_Estar": -0.0033563169950951988
+ },
+ {
+  "delta": 0.15,
+  "c": 0.0025,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.15,
+  "c": 0.005,
+  "min_minus_Estar": 0.0
+ },
+ {
+  "delta": 0.15,
+  "c": 0.0075,
+  "min_minus_Estar": -0.0007926292795019663
+ },
+ {
+  "delta": 0.15,
+  "c": 0.01,
+  "min_minus_Estar": -0.0017330294376165511
+ },
+ {
+  "delta": 0.15,
+  "c": 0.015,
+  "min_minus_Estar": -0.0036302169921924587
+ },
+ {
+  "delta": 0.15,
+  "c": 0.02,
+  "min_minus_Estar": -0.005550106392448129
+ },
+ {
+  "delta": 0.15,
+  "c": 0.03,
+  "min_minus_Estar": -0.009462388064719107
+ }
+]

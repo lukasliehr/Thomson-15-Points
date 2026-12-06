@@ -1,0 +1,28 @@
+shell b100-b150: 198 slabs; least energies: min 0.001067; below 0.001/0.002/0.005/0.01/0.02: 0/39/111/150/183; no configuration found: 0
+    y6-shell-th+200-b100-b150-094p pair [5, 11] (+0.0109) e 0.001067
+    y6-shell-th+200-b100-b150-095p pair [11, 14] (-0.1829) e 0.001067
+    y6-shell-th+200-b100-b150-096p pair [1, 3] (+0.0109) e 0.001067
+    y6-shell-th+200-b100-b150-099p pair [2, 13] (+0.0109) e 0.001067
+    y6-shell-th+200-b100-b150-101p pair [4, 14] (+0.0109) e 0.001067
+    y6-shell-th+200-b100-b150-102p pair [6, 9] (+0.0109) e 0.001067
+shell b150-b200: 195 slabs; least energies: min 0.001681; below 0.001/0.002/0.005/0.01/0.02: 0/24/69/98/144; no configuration found: 6
+    y6-shell-th+200-b150-b200-094p pair [2, 6] (-0.1829) e 0.001681
+    y6-shell-th+200-b150-b200-095p pair [4, 10] (-0.1829) e 0.001681
+    y6-shell-th+200-b150-b200-096p pair [5, 7] (-0.1829) e 0.001681
+    y6-shell-th+200-b150-b200-093p pair [1, 3] (+0.0109) e 0.001681
+    y6-shell-th+200-b150-b200-103p pair [7, 10] (+0.0109) e 0.001681
+    y6-shell-th+200-b150-b200-098p pair [1, 13] (-0.1829) e 0.001681
+shell b200-b300: 153 slabs; least energies: min 0.005184; below 0.001/0.002/0.005/0.01/0.02: 0/0/0/24/87; no configuration found: 0
+    y6-shell-th+200-b200-b300-100p pair [2, 7] (-0.1767) e 0.005184
+    y6-shell-th+200-b200-b300-099p pair [1, 4] (-0.1767) e 0.005184
+    y6-shell-th+200-b200-b300-101p pair [3, 14] (-0.1767) e 0.005184
+    y6-shell-th+200-b200-b300-102p pair [5, 6] (-0.1767) e 0.005184
+    y6-shell-th+200-b200-b300-103p pair [9, 11] (-0.1767) e 0.005184
+    y6-shell-th+200-b200-b300-104p pair [10, 13] (-0.1767) e 0.005184
+shell b300-K: 123 slabs; least energies: min 0.013668; below 0.001/0.002/0.005/0.01/0.02: 0/0/0/0/6; no configuration found: 0
+    y6-shell-th+200-b300-K-099p pair [2, 7] (-0.1767) e 0.013668
+    y6-shell-th+200-b300-K-100p pair [3, 14] (-0.1767) e 0.013668
+    y6-shell-th+200-b300-K-103p pair [5, 6] (-0.1767) e 0.013668
+    y6-shell-th+200-b300-K-104p pair [9, 11] (-0.1767) e 0.013668
+    y6-shell-th+200-b300-K-101p pair [1, 4] (-0.1767) e 0.013668
+    y6-shell-th+200-b300-K-102p pair [10, 13] (-0.1767) e 0.013668

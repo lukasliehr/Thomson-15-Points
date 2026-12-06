@@ -1,0 +1,15 @@
+certificate /home/lukas/Extrapolation/N15/camp/top/cert/k15-slab-b075_100-p1_3-hi.cert.json.gz
+  sha256 d23dd3d707f92e1442ebc4c92fa8983809819e2e586b5bf6ee23e32832d0beb0
+  name k15-slab-b075_100-p1_3-hi; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with /home/lukas/Extrapolation/N15/camp/top/cells/k15-slab-b075_100-p1_3-hi.json (k15-slab-b075_100-p1_3-hi): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 2c352edc927d0a4110d32eb7b7e8a5dc400a71dba367cee6aa01fba08449ac0c
+  sum of the constants of the triple types      80.682185348599603   (non-constant parts absorbed: 1.155615e-05, largest 3.037659e-08)
+  minus rooted diagonal terms                   0.000041976583561
+  minus two-point terms (trace)                 0.011222776037608
+  minus minorant corrections                    0.000002685577560   (largest eps 4.080168e-08)
+CERTIFIED LOWER BOUND  B >= 80.670917910400876
+  upper 80670244115/1000000000:  upper - B <= -0.000673795400876721  (-6.737954e-04)
+  target 80670244115/1000000000:  B - target >= 0.000673795400876721  (6.737954e-04)   B > target: PROVED
+  time: read 0.4 s, check 1.8 s; peak memory 79 MB

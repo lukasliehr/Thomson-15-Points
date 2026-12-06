@@ -1,0 +1,18 @@
+22:31:17 start flip/flip-k10-00
+22:39:28 done  flip_lp/flip-k10-00: flip-k10-00: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 47 it, build 4.35 s, solve 486.85 s, 2095 MB] bound-E* -0.032103 primal -0.032103 lp cost 0.0000 cols [1.0] viol 9.2e-08
+22:39:28 start flip/flip-k10-01
+22:47:21 done  flip_lp/flip-k10-01: flip-k10-01: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [AlmostSolved, 43 it, build 4.96 s, solve 467.31 s, 2096 MB] bound-E* -0.032102 primal -0.032102 lp cost 0.0000 cols [0.9999] viol 1.1e-07
+22:47:21 start flip/flip-k10-02
+22:50:24 start flip/flip-k10-08
+22:59:07 done  flip_lponly/flip-k10-08: flip-k10-08: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 46 it, build 3.95 s, solve 518.55 s, 2091 MB] bound-E* -0.042823 primal -0.042823 lp cost 0.6772 cols [] viol 2.3e-05
+22:59:07 start flip/flip-k10-03
+23:09:30 done  flip_lponly/flip-k10-03: flip-k10-03: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 49 it, build 4.87 s, solve 617.78 s, 2093 MB] bound-E* +0.008375 primal +0.008375 lp cost 0.6323 cols [] viol 2.8e-05
+23:09:30 start flip/flip-k10-09
+23:18:47 done  flip_lponly/flip-k10-09: flip-k10-09: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 46 it, build 5.72 s, solve 550.52 s, 2092 MB] bound-E* +0.008320 primal +0.008320 lp cost 0.6381 cols [] viol 2.8e-05
+23:18:47 start flip/flip-k10-06
+23:28:30 done  flip_lponly/flip-k10-06: flip-k10-06: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [AlmostSolved, 50 it, build 4.87 s, solve 578.3 s, 2092 MB] bound-E* -0.044476 primal -0.044476 lp cost 0.6736 cols [] viol 2.1e-05
+23:28:30 start flip/flip-k10-11
+23:35:34 done  flip_lponly/flip-k10-11: flip-k10-11: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [Solved, 39 it, build 4.0 s, solve 419.29 s, 2092 MB] bound-E* +0.317752 primal +0.317752 lp cost 0.3102 cols [] viol 1.8e-05
+23:35:34 start flip/flip-k10-01
+23:44:52 done  flip_lponly/flip-k10-01: flip-k10-01: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [AlmostSolved, 49 it, build 4.09 s, solve 553.55 s, 2093 MB] bound-E* -0.062853 primal -0.062853 lp cost 0.6914 cols [] viol 1.5e-05
+23:44:52 lane finished

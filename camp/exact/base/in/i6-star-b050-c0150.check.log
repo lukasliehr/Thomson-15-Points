@@ -1,0 +1,14 @@
+certificate base/in/i6-star-b050-c0150.cert.json.gz
+  sha256 d5cdee06caad0ec0588ac7bce7a04cf18f9de32668f850dc080b204b56ce47b2
+  name i6-star-b050-c0150; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  the added polynomials are -c (t - tau_ab)^2 with c = 3/200: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with base/in/i6-star-b050-c0150.json (i6-star-b050-c0150): class sizes and intervals equal; added polynomials differ by at most 1.329e-14 in a coefficient
+  cell file sha256 7209247d4255c3e7fcd6c97038e6cbee6ea32ad49934a10f2a515a29704085ef
+  sum of the constants of the triple types      80.670181464839848   (non-constant parts absorbed: 1.333420e-14, largest 1.620047e-16)
+  minus rooted diagonal terms                   0.000002824491020
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000000000000045   (largest eps 1.095102e-15)
+CERTIFIED LOWER BOUND  B >= 80.670178640348784
+  upper 80670244115/1000000000:  upper - B <= 0.000065474651215201  (6.547465e-05)
+  time: read 0.4 s, check 1.7 s; peak memory 75 MB

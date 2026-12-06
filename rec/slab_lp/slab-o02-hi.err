@@ -1,0 +1,24 @@
+slab-o02-hi: D=6 lp=12 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [Solved, 46 it, build 27.71 s, solve 5525.41 s, 9242 MB] bound-E* -0.009813 primal -0.009813 lp cost 0.0684 cols [] viol 5.8e-07
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbl.py cfg/slab/slab-o02-hi.json --lp 12 --grid 400 --maxgb 6"
+	User time (seconds): 5545.58
+	System time (seconds): 7.73
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:32:33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9463856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6042015
+	Voluntary context switches: 1
+	Involuntary context switches: 4651
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

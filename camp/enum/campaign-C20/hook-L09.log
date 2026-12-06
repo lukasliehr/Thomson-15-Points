@@ -1,0 +1,4 @@
+12-06 09:05:09 hook L9: audit t1 (closure): exit 0, HOLES: 0
+12-06 09:09:18 hook L9: audit t2 (chains of the test configurations): exit 0, PROBLEMS: 0, lines with FALSE-EXCLUSION: 0
+run/hook-level.sh: line 50: cert/FAILED.txt: No such file or directory
+run/hook-level.sh: line 53: cert/FAILED.txt: No such file or directory

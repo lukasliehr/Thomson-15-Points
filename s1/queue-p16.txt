@@ -1,0 +1,5 @@
+# queue p16 (5 Dec 13:50): more cells without symmetry of the top, one at a time (11 GB each)
+cfg/shell y6-wslab-th+200-b100-b150-5_11p 12.0 86400 --threads 3 --save sol/y6-wslab-th+200-b100-b150-5_11p.npz runner=run_yt.sh
+cfg/shell y6-shell-th+200-b150-b200-094p 12.0 86400 --threads 3 --save sol/y6-shell-th+200-b150-b200-094p.npz runner=run_yt.sh
+cfg/y15 y6-top-d100-e030-torn-1_10-2_5 12.0 86400 --threads 3 --save sol/y6-top-d100-e030-torn-1_10-2_5.npz runner=run_yt.sh
+cfg/sym s6-c109-016 8.5 86400 runner=run_s.sh

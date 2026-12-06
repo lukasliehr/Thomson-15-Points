@@ -1,0 +1,15 @@
+level 7: 1044 candidates from 156 open graphs on 6 vertices (0 s)
+level 7: 0 open by a sampled configuration below E* + 0.06; 1044 to solve at degree 4 (0 on record)
+   314 solves, 301 s
+   637 solves, 602 s
+   955 solves, 903 s
+{"program": "enum15.py level", "level": 7, "theta": 0.2, "top": 0.8, "D": 4, "zonal": 12, "D2": 0, "retry": 0.012, "skip": 0.06, "open_below": 156, "candidates": 1044, "open_by_sample": 0, "solved": 1044, "second_solves": 0, "excluded": 346, "open": 698, "excluded_by_note": {"ok": 208, "inf": 5, "num": 133}, "errors": 0, "not_sampled": {"solved": 1044, "excluded": 346}, "cpu_h": 0.82, "mean_solve_s": 2.8, "max_rss_gb": 0.18, "seconds": 985}
+   sample energy in (-1, 0.03]: solved 0, excluded 0
+   sample energy in (0.03, 0.06]: solved 0, excluded 0
+   sample energy in (0.06, 0.075]: solved 0, excluded 0
+   sample energy in (0.075, 0.09]: solved 0, excluded 0
+   sample energy in (0.09, 0.105]: solved 0, excluded 0
+   sample energy in (0.105, 0.125]: solved 0, excluded 0
+   sample energy in (0.125, 0.15]: solved 0, excluded 0
+   sample energy in (0.15, 0.2]: solved 0, excluded 0
+   sample energy in (0.2, 9]: solved 0, excluded 0

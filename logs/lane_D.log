@@ -1,0 +1,42 @@
+21:58:56 start state/star-d05-D6
+21:58:57 done  state/star-d05-D6: star-d05-D6: D=6 classes [1, 5, 9] [clarabel Solved@1e-09, 19 it, build 0.07 s, solve 0.81 s, 95 MB] bound-ref +nan safe +nan primal +nan idres 1.1e-07 loss_stat 0.0e+00
+21:58:57 start state/star-d06-D6
+21:58:58 done  state/star-d06-D6: star-d06-D6: D=6 classes [1, 6, 8] [clarabel Solved@1e-09, 18 it, build 0.06 s, solve 0.7 s, 96 MB] bound-ref +nan safe +nan primal +nan idres 1.2e-07 loss_stat 0.0e+00
+21:58:58 start state/star-d04-D6
+21:58:59 done  state/star-d04-D6: star-d04-D6: D=6 classes [1, 4, 10] [clarabel Solved@1e-09, 18 it, build 0.06 s, solve 0.7 s, 96 MB] bound-ref +nan safe +nan primal +nan idres 1.1e-07 loss_stat 0.0e+00
+21:58:59 start state/star-d07-D6
+21:59:00 done  state/star-d07-D6: star-d07-D6: D=6 classes [1, 7, 7] [clarabel Solved@1e-09, 19 it, build 0.06 s, solve 0.5 s, 95 MB] bound-ref +nan safe +nan primal +nan idres 1.2e-07 loss_stat 0.0e+00
+21:59:00 start state/star-d03-D6
+21:59:00 done  state/star-d03-D6: star-d03-D6: D=6 classes [1, 3, 11] [clarabel Solved@1e-09, 20 it, build 0.04 s, solve 0.52 s, 96 MB] bound-ref +nan safe +nan primal +nan idres 7.2e-08 loss_stat 0.0e+00
+21:59:00 start state/star-d08-D6
+21:59:01 done  state/star-d08-D6: star-d08-D6: D=6 classes [1, 8, 6] [clarabel Solved@1e-09, 21 it, build 0.04 s, solve 0.52 s, 96 MB] bound-ref +nan safe +nan primal +nan idres 3.9e-08 loss_stat 0.0e+00
+21:59:01 start state/star-d05-D8
+21:59:09 done  state/star-d05-D8: star-d05-D8: D=8 classes [1, 5, 9] [clarabel Solved@1e-09, 22 it, build 0.09 s, solve 7.19 s, 359 MB] bound-ref +nan safe +nan primal +nan idres 1.9e-07 loss_stat 0.0e+00
+21:59:09 start state/star-d06-D8
+21:59:20 done  state/star-d06-D8: star-d06-D8: D=8 classes [1, 6, 8] [clarabel Solved@1e-09, 21 it, build 0.12 s, solve 10.45 s, 359 MB] bound-ref +nan safe +nan primal +nan idres 7.2e-08 loss_stat 0.0e+00
+21:59:20 start state/star-d04-D8
+21:59:32 done  state/star-d04-D8: star-d04-D8: D=8 classes [1, 4, 10] [clarabel Solved@1e-09, 23 it, build 0.13 s, solve 12.25 s, 359 MB] bound-ref +nan safe +nan primal +nan idres 1.2e-07 loss_stat 0.0e+00
+21:59:32 start state/star-d07-D8
+21:59:43 done  state/star-d07-D8: star-d07-D8: D=8 classes [1, 7, 7] [clarabel Solved@1e-09, 22 it, build 0.12 s, solve 10.52 s, 359 MB] bound-ref +nan safe +nan primal +nan idres 9.4e-08 loss_stat 0.0e+00
+21:59:43 start state/star-d03-D8
+21:59:55 done  state/star-d03-D8: star-d03-D8: D=8 classes [1, 3, 11] [clarabel Solved@1e-09, 24 it, build 0.13 s, solve 11.67 s, 360 MB] bound-ref +nan safe +nan primal +nan idres 1.2e-07 loss_stat 0.0e+00
+21:59:55 start state/star-d08-D8
+22:00:06 done  state/star-d08-D8: star-d08-D8: D=8 classes [1, 8, 6] [clarabel Solved@1e-09, 21 it, build 0.13 s, solve 10.66 s, 359 MB] bound-ref +nan safe +nan primal +nan idres 9.5e-08 loss_stat 0.0e+00
+22:00:06 start state/sat-k07-t795-D6
+22:00:34 done  state/sat-k07-t795-D6: sat-k07-t795-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 8] [clarabel Solved@1e-08, 26 it, build 0.93 s, solve 26.1 s, 516 MB] bound-ref +nan safe +nan primal +nan idres 5.1e-08 loss_stat 0.0e+00
+22:00:34 start state/sat-k08-t795-D6
+22:01:32 done  state/sat-k08-t795-D6: sat-k08-t795-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [clarabel Solved@1e-08, 26 it, build 1.68 s, solve 56.18 s, 813 MB] bound-ref +nan safe +nan primal +nan idres 5.3e-08 loss_stat 0.0e+00
+22:01:32 start state/sat-k09-t795-D6
+22:03:39 done  state/sat-k09-t795-D6: sat-k09-t795-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [clarabel Solved@1e-08, 27 it, build 2.42 s, solve 124.45 s, 1247 MB] bound-ref +nan safe +nan primal +nan idres 6.0e-08 loss_stat 0.0e+00
+22:03:39 start state/sat-k10-t795-D6
+22:06:56 done  state/sat-k10-t795-D6: sat-k10-t795-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 28 it, build 3.45 s, solve 192.65 s, 1883 MB] bound-ref +nan safe +nan primal +nan idres 5.0e-08 loss_stat 0.0e+00
+22:06:56 start state/sat-k07-t670-D6
+22:07:16 done  state/sat-k07-t670-D6: sat-k07-t670-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 8] [clarabel Solved@1e-09, 25 it, build 0.67 s, solve 18.89 s, 516 MB] bound-ref +nan safe +nan primal +nan idres 6.5e-09 loss_stat 0.0e+00
+22:07:16 start state/sat-k09-t670-D6
+22:09:24 done  state/sat-k09-t670-D6: sat-k09-t670-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [clarabel Solved@1e-09, 28 it, build 2.5 s, solve 125.83 s, 1247 MB] bound-ref +nan safe +nan primal +nan idres 3.0e-09 loss_stat 0.0e+00
+22:09:24 start state/sat-k10-t670-D6
+22:13:26 done  state/sat-k10-t670-D6: sat-k10-t670-D6: D=6 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5] [clarabel Solved@1e-08, 30 it, build 4.48 s, solve 236.34 s, 1882 MB] bound-ref +nan safe +nan primal +nan idres 1.7e-08 loss_stat 0.0e+00
+22:13:26 start state/uns-k10-t670-D6
+22:15:48 start state/sat-k09-t795-D6
+22:18:28 done  state_lp8/sat-k09-t795-D6: sat-k09-t795-D6: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 6] [Solved, 40 it, build 2.53 s, solve 156.88 s, 1370 MB] bound-E* -0.032104 primal -0.032104 lp cost 0.0000 cols [1.0] viol 9.2e-08
+22:18:28 start state/sat-k10-t795-D6

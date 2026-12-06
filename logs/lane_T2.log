@@ -1,0 +1,9 @@
+22:54:31 start sym/symbox-d100-c00750-D6
+23:00:38 done  sym/symbox-d100-c00750-D6: symbox-d100-c00750-D6: D=6 classes 15 [Solved, 37 it, build 25.2 s, solve 341.77 s, 1996 MB] bound-E* -1.823e-05 primal -1.823e-05 idres 2.3e-08 equivariance 8.881784197001252e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:00:38 start sym/symbox-d075-c01000-D6
+23:07:33 done  sym/symbox-d075-c01000-D6: symbox-d075-c01000-D6: D=6 classes 15 [AlmostSolved, 39 it, build 34.58 s, solve 379.32 s, 1980 MB] bound-E* +3.286e-06 primal +3.289e-06 idres 4.4e-08 equivariance 8.881784197001252e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:07:33 start sym/symbox-d050-c01000-D6
+23:13:32 done  sym/symbox-d050-c01000-D6: symbox-d050-c01000-D6: D=6 classes 15 [Solved, 36 it, build 24.43 s, solve 334.11 s, 1989 MB] bound-E* +3.196e-06 primal +3.198e-06 idres 2.5e-08 equivariance 8.881784197001252e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:13:32 start sym/symbox-d075-D6
+23:19:14 done  sym/symbox-d075-D6: symbox-d075-D6: D=6 classes 15 [Solved, 33 it, build 28.88 s, solve 313.58 s, 1980 MB] bound-E* +4.258e-06 primal +4.261e-06 idres 1.3e-08 equivariance 8.881784197001252e-15 (eq 13755 of 40425, psd 99010 of 291530)
+23:19:14 lane finished

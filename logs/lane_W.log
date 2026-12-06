@@ -1,0 +1,5 @@
+23:03:34 start sym/symcell-D6
+23:12:34 done  sym_lp/symcell-D6: symcell-D6: D=6 classes 15 [AlmostSolved, 49 it, build 34.04 s, solve 505.21 s, 2094 MB] bound-E* -2.914e-02 primal -2.914e-02 idres nan equivariance 7.549516567451064e-15 (eq 13265 of 38955, psd 97050 of 285650)
+23:12:34 start sym/symbox-d100-D6
+23:20:03 done  sym_lp/symbox-d100-D6: symbox-d100-D6: D=6 classes 15 [AlmostSolved, 38 it, build 26.64 s, solve 422.38 s, 2092 MB] bound-E* +1.798e-05 primal +1.806e-05 idres nan equivariance 8.881784197001252e-15 (eq 13265 of 38955, psd 97050 of 285650)
+23:20:03 lane finished

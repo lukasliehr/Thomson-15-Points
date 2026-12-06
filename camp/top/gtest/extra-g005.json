@@ -1,0 +1,216 @@
+{
+ "graph": "g005-W",
+ "index": 5,
+ "cert": "38070532176020014808478144740367",
+ "e_cell": 0.0018570798563501967,
+ "automorphisms": 1,
+ "h": 0.1,
+ "soft_cut": 0.005,
+ "soft_pairs": [
+  [
+   1,
+   12
+  ],
+  [
+   2,
+   13
+  ],
+  [
+   3,
+   14
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   12,
+   14
+  ]
+ ],
+ "cells": [
+  {
+   "name": "g005-box",
+   "kind": "gbox",
+   "stab": 1,
+   "orbit": 1,
+   "least": 0.0018571
+  },
+  {
+   "name": "g005-slab-p1_12-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    1,
+    12
+   ],
+   "side": "lo",
+   "least": 0.0045831
+  },
+  {
+   "name": "g005-slab-p1_12-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    1,
+    12
+   ],
+   "side": "hi",
+   "least": 0.0060879
+  },
+  {
+   "name": "g005-slab-p2_13-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    2,
+    13
+   ],
+   "side": "lo",
+   "least": 0.004923
+  },
+  {
+   "name": "g005-slab-p2_13-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    2,
+    13
+   ],
+   "side": "hi",
+   "least": 0.0041461
+  },
+  {
+   "name": "g005-slab-p3_14-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    3,
+    14
+   ],
+   "side": "lo",
+   "least": 0.0060095
+  },
+  {
+   "name": "g005-slab-p3_14-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    3,
+    14
+   ],
+   "side": "hi",
+   "least": 0.0042632
+  },
+  {
+   "name": "g005-slab-p5_10-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    5,
+    10
+   ],
+   "side": "lo",
+   "least": 0.0062381
+  },
+  {
+   "name": "g005-slab-p5_10-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    5,
+    10
+   ],
+   "side": "hi",
+   "least": 0.0046548
+  },
+  {
+   "name": "g005-slab-p5_11-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    5,
+    11
+   ],
+   "side": "lo",
+   "least": 0.0048703
+  },
+  {
+   "name": "g005-slab-p5_11-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    5,
+    11
+   ],
+   "side": "hi",
+   "least": 0.0041289
+  },
+  {
+   "name": "g005-slab-p6_13-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    6,
+    13
+   ],
+   "side": "lo",
+   "least": 0.0047581
+  },
+  {
+   "name": "g005-slab-p6_13-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    6,
+    13
+   ],
+   "side": "hi",
+   "least": 0.0093049
+  },
+  {
+   "name": "g005-slab-p12_14-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    12,
+    14
+   ],
+   "side": "lo",
+   "least": 0.0046053
+  },
+  {
+   "name": "g005-slab-p12_14-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 1,
+   "pair": [
+    12,
+    14
+   ],
+   "side": "hi",
+   "least": 0.0061499
+  }
+ ]
+}

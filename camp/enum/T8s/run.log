@@ -1,0 +1,22 @@
+12-05 20:03:49 enum16run {'work': '/home/lukas/Extrapolation/N15/camp/enum/T8s', 'rec': '../rec/T8s', 'threads': 6, 'maxlevel': 8, 'D': 4, 'zonal': 12, 'theta': '1/5', 'D2': 6, 'two_from': 1, 'rank2': 3, 'tau_lo': [(8.0, -0.04), (9.0, -0.04), (10.0, -0.045), (11.0, -0.05), (12.0, -0.06), (13.0, None)], 'tau_hi': -0.02, 'trig_from': 7, 'small2_D': 0, 'small2_n': 0, 'small2_all': False, 'first6': [(8.0, -1.0)], 'first4_from': 0, 'mem_gb': 8.0, 'big_threads': [(6.0, 1)], 'big_gb': 6.0, 'margins': [], 'solves_read': '../rec/solves.jsonl', 'small_D': 4, 'small_n': 0, 'tol': 1e-08, 'gap': 2, 'gap_big': 3, 'gap_from': 10, 'mincap': 7, 'minlevel': 99, 'postcap': 8, 'sample': {8: 0.12}, 'tasks_per_child': 20, 'log_every': 120.0, 'redo_from': 99, 'root_mindeg': True, 'base': 0, 'thin': {}, 'salt': '', 'base_rec': '../rec/T8s', 'solves': '../test/t8s-solves.jsonl', 'cpu_cap': 1000000000.0, 'dry': False, 'stub': False, 'npoints': 15}
+12-05 20:03:49 read 1215 solves and 776 of the second degree: 555 stored excluded patterns
+12-05 20:03:49 level 1: 1 kept states read from file
+12-05 20:03:49 level 2: 1 kept states read from file
+12-05 20:03:49 level 3: 2 kept states read from file
+12-05 20:03:49 level 4: 7 kept states read from file
+12-05 20:03:49 level 5: 29 kept states read from file
+12-05 20:03:49 level 6: 131 kept states read from file
+12-05 20:03:49 level 7: 479 kept states read from file
+12-05 20:03:51 level 8: 479 parents, 12384 extensions, 8425 contain a stored pattern, 2145 candidate states, 221 candidate patterns (sample 0.12)
+12-05 20:05:49   level 8: kept 7  running 6 (2 GB)  queued {'8': 163, 'D2:8': 40}  solves this session 55  stored 567  first tries X/no 0/0  cpu-h this level 0.19, in all 11.46
+12-05 20:07:49   level 8: kept 21  running 6 (2 GB)  queued {'8': 116, 'D2:8': 68}  solves this session 110  stored 582  first tries X/no 0/0  cpu-h this level 0.39, in all 11.66
+12-05 20:09:49   level 8: kept 33  running 6 (2 GB)  queued {'8': 69, 'D2:8': 93}  solves this session 164  stored 598  first tries X/no 0/0  cpu-h this level 0.58, in all 11.85
+12-05 20:11:49   level 8: kept 48  running 6 (2 GB)  queued {'8': 18, 'D2:8': 131}  solves this session 220  stored 604  first tries X/no 0/0  cpu-h this level 0.78, in all 12.05
+12-05 20:13:49   level 8: kept 50  running 6 (5 GB)  queued {'D2:8': 137}  solves this session 245  stored 615  first tries X/no 1/0  cpu-h this level 0.87, in all 12.14
+12-05 20:15:49   level 8: kept 53  running 6 (5 GB)  queued {'D2:8': 131}  solves this session 251  stored 619  first tries X/no 1/6  cpu-h this level 1.10, in all 12.37
+12-05 20:17:49   level 8: kept 57  running 6 (5 GB)  queued {'D2:8': 125}  solves this session 257  stored 622  first tries X/no 1/12  cpu-h this level 1.32, in all 12.59
+12-05 20:19:49   level 8: kept 63  running 6 (5 GB)  queued {'D2:8': 120}  solves this session 263  stored 623  first tries X/no 1/17  cpu-h this level 1.52, in all 12.79
+12-05 20:21:49   level 8: kept 64  running 6 (5 GB)  queued {'D2:8': 115}  solves this session 268  stored 627  first tries X/no 2/21  cpu-h this level 1.67, in all 12.94
+12-05 20:23:29 stopping: file STOP; waiting for 6 running solves
+12-05 20:23:49   level 8: kept 68  running 4 (4 GB)  queued {'8': 1, 'D2:8': 114}  solves this session 275  stored 628  first tries X/no 2/26  cpu-h this level 1.87, in all 13.14
+12-05 20:25:07 stopped (file STOP) with 117 requests queued at level 8; start again to continue

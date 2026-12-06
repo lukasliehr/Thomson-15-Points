@@ -1,0 +1,24 @@
+symS2-d100-D6: D=6 classes 15 [AlmostSolved, 34 it, build 29.98 s, solve 324.82 s, 1996 MB] bound-E* +5.996e-04 primal +5.996e-04 idres 2.4e-08 equivariance 9.103828801926284e-15 (eq 13755 of 40425, psd 99010 of 291530)
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbs.py cfg/sym/symS2-d100-D6.json"
+	User time (seconds): 349.47
+	System time (seconds): 5.76
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:55.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2043408
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3888767
+	Voluntary context switches: 1
+	Involuntary context switches: 283
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,124 @@
+{
+ "graph": "g002-W",
+ "index": 2,
+ "cert": "38029789040008956096500574233951",
+ "e_cell": 0.0018415455583777884,
+ "automorphisms": 4,
+ "h": 0.1,
+ "soft_cut": 0.005,
+ "soft_pairs": [
+  [
+   0,
+   5
+  ],
+  [
+   0,
+   9
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   9,
+   11
+  ]
+ ],
+ "cells": [
+  {
+   "name": "g002-box",
+   "kind": "gbox",
+   "stab": 4,
+   "orbit": 1,
+   "least": 0.0018412
+  },
+  {
+   "name": "g002-slab-p0_5-lo",
+   "kind": "gslab",
+   "stab": 2,
+   "orbit": 2,
+   "pair": [
+    0,
+    5
+   ],
+   "side": "lo",
+   "least": 0.0045946
+  },
+  {
+   "name": "g002-slab-p0_5-hi",
+   "kind": "gslab",
+   "stab": 2,
+   "orbit": 2,
+   "pair": [
+    0,
+    5
+   ],
+   "side": "hi",
+   "least": 0.00607
+  },
+  {
+   "name": "g002-slab-p1_3-lo",
+   "kind": "gslab",
+   "stab": 2,
+   "orbit": 2,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "lo",
+   "least": 0.0048419
+  },
+  {
+   "name": "g002-slab-p1_3-hi",
+   "kind": "gslab",
+   "stab": 2,
+   "orbit": 2,
+   "pair": [
+    1,
+    3
+   ],
+   "side": "hi",
+   "least": 0.004128
+  },
+  {
+   "name": "g002-slab-p5_6-lo",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 4,
+   "pair": [
+    5,
+    6
+   ],
+   "side": "lo",
+   "least": 0.0058714
+  },
+  {
+   "name": "g002-slab-p5_6-hi",
+   "kind": "gslab",
+   "stab": 1,
+   "orbit": 4,
+   "pair": [
+    5,
+    6
+   ],
+   "side": "hi",
+   "least": 0.0049683
+  }
+ ]
+}

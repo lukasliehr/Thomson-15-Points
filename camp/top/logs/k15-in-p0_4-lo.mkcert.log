@@ -1,0 +1,2 @@
+k15-in-p0_4-lo: model 41685 equations, 3922 PSD blocks, 306200 PSD scalars; status loaded; float bound 80.671326182663; max |residual| 1.663e-08
+written /home/lukas/Extrapolation/N15/camp/top/cert/k15-in-p0_4-lo.cert.json.gz: 578920 integers, 4582351 bytes; build+solve 18.2 s, refine 0.1 s, write 0.7 s, peak 565 MB

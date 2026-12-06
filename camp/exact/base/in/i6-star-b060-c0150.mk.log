@@ -1,0 +1,11 @@
+   group of order 6; 40425 equations in 6872 orbits; 702 of 3910 PSD blocks; 1635 of 9485 free columns
+i6-star-b060-c0150: clarabel 0.11.1 status NumericalError, 33 iterations, 90.5 s; moment side -1.193e-04, certificate side -1.193e-04 (minus reference)
+   refine 0: max |residual| 3.881e-07, sum 7.033e-05, objective 80.670124831236
+   refine 1: max |residual| 1.091e-08, sum 1.622e-06, objective 80.670097162178
+   refine 2: max |residual| 2.680e-11, sum 7.759e-10, objective 80.670096333560
+   refine 3: max |residual| 8.826e-15, sum 5.876e-14, objective 80.670096333272
+   refine 4: max |residual| 7.272e-15, sum 3.424e-14, objective 80.670096333272
+   refine 5: max |residual| 5.246e-15, sum 2.764e-14, objective 80.670096333272
+   refine 6: max |residual| 4.074e-15, sum 2.647e-14, objective 80.670096333272
+   expanded to 3910 PSD blocks (238 with a stabilizer) and 1365 shares
+written base/in/i6-star-b060-c0150.cert.json.gz: 551020 integers, 3984218 bytes; build 55.6 s, solve 90.5 s, refine 27.4 s, expand and write 1.2 s, peak 2436 MB; after repair -1.478e-04 (minus reference)

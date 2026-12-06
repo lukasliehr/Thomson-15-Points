@@ -1,0 +1,9 @@
+   group of order 4; 41685 equations in 11108 orbits; 1136 of 3922 PSD blocks; 2573 of 9485 free columns
+s6-c002-pbox-k8-h100: clarabel 0.11.1 status NumericalError, 35 iterations, 197.5 s; moment side +1.095e-03, certificate side +1.094e-03 (minus reference)
+   refine 0: max |residual| 1.092e-07, sum 3.225e-05, objective 80.671338144275
+   refine 1: max |residual| 2.752e-10, sum 1.306e-08, objective 80.671326105560
+   refine 2: max |residual| 8.369e-14, sum 1.576e-12, objective 80.671326100957
+   refine 3: max |residual| 2.665e-15, sum 8.465e-14, objective 80.671326100957
+   refine 4: max |residual| 1.110e-15, sum 5.737e-14, objective 80.671326100957
+   expanded to 3922 PSD blocks (530 with a stabilizer) and 1365 shares
+written certs/s6-c002-pbox-k8-h100.cert.json.gz: 578920 integers, 4250072 bytes; build 16.0 s, solve 197.5 s, refine 26.9 s, expand and write 0.7 s, peak 3834 MB; after repair +1.082e-03 (minus reference)

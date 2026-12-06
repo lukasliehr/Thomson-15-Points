@@ -1,0 +1,24 @@
+cand-k08-02: D=6 lp=24 classes [1, 1, 1, 1, 1, 1, 1, 1, 7] [Solved, 44 it, build 1.62 s, solve 107.02 s, 913 MB] bound-E* +0.062912 primal +0.062912 lp cost 0.6199 cols [] viol 3.5e-05
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbl.py cfg/cand/cand-k08-02.json --lp 24 --grid 600"
+	User time (seconds): 108.18
+	System time (seconds): 0.66
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:48.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 935152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 628535
+	Voluntary context switches: 1
+	Involuntary context switches: 164
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

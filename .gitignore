@@ -1,0 +1,23 @@
+# ---- what belongs to a machine, or is made again by the programs
+camp/run/site.sh
+camp/enum/numba/
+s1/chain/numba/
+camp/audit/data/
+__pycache__/
+*.pyc
+*.pid
+*.lock
+*.part
+camp/enum/*/STOP
+camp/top/QSTOP
+camp/cert/STOP
+camp/bak-*/
+
+# ---- large data
+# The exact certificates (camp/cert/theta-*/ and camp/top/cert/) travel as files of a release of this repository:
+# HANDOFF.md, Section 3.  Their checksums are in camp/cert/MANIFEST-*.sha256.
+camp/cert/theta-*/
+camp/top/cert/
+# The solver's solutions of the excluding solves: needed only until the certificate of a solve is written.
+camp/sol/
+camp/top/sol/

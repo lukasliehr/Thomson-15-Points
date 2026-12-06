@@ -1,0 +1,87 @@
+{
+ "name": "i6-near-th+200-b100-e030-c0030",
+ "config": "../cfg/sym/i6-near-th+200-b100-e030-c0030.json",
+ "out": "certs/i6-near-th+200-b100-e030-c0030.plain.cert.json.gz",
+ "solver": "clarabel 0.11.1",
+ "status": "NumericalError",
+ "iterations": 36,
+ "reference": 80.67024411429391,
+ "moment_side_minus_reference": 6.065499889018611e-06,
+ "certificate_side_minus_reference": 6.053449169485248e-06,
+ "r_prim": 1.6156903960256943e-09,
+ "r_dual": 1.0830233548429618e-08,
+ "refine": [
+  {
+   "iteration": 0,
+   "residual_max": 2.4609419096988105e-07,
+   "residual_l1": 4.491457398836176e-05,
+   "objective": 80.67025016774306,
+   "step_s": 2.56,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 1,
+   "residual_max": 1.1867468445800203e-09,
+   "residual_l1": 1.4294226331166295e-07,
+   "objective": 80.67023402673011,
+   "step_s": 2.47,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 2,
+   "residual_max": 2.6750715442829193e-14,
+   "residual_l1": 8.585956707086021e-13,
+   "objective": 80.67023392946234,
+   "step_s": 2.47,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 3,
+   "residual_max": 4.3298697960381105e-15,
+   "residual_l1": 4.847058268568498e-14,
+   "objective": 80.6702339294618,
+   "step_s": 2.47,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 4,
+   "residual_max": 6.217248937900877e-15,
+   "residual_l1": 3.366415836206225e-14,
+   "objective": 80.6702339294618,
+   "step_s": 2.44,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 5,
+   "residual_max": 2.6367796834847468e-15,
+   "residual_l1": 2.429812299127157e-14,
+   "objective": 80.6702339294618,
+   "step_s": 2.41,
+   "ridge": 1e-12
+  },
+  {
+   "iteration": 6,
+   "residual_max": 1.7208456881689926e-15,
+   "residual_l1": 2.117669886691842e-14,
+   "objective": 80.6702339294618
+  }
+ ],
+ "after_repair_minus_reference": -1.0184832106574504e-05,
+ "sharp": false,
+ "group_order": 6,
+ "equations_full": 40425,
+ "equations_reduced": 6872,
+ "psd_blocks_full": 3910,
+ "psd_blocks_kept": 702,
+ "bits": 60,
+ "integers": 551020,
+ "file_bytes": 4055664,
+ "seconds": {
+  "build_and_reduce": 15.49,
+  "solve": 0.0,
+  "refine": 14.86,
+  "expand_round_write": 0.62
+ },
+ "maxrss_mb": 2436.4,
+ "date_utc": "2026-12-05T11:30:52Z"
+}

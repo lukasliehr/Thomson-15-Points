@@ -1,0 +1,9 @@
+   group of order 12; 41685 equations in 4052 orbits; 462 of 3922 PSD blocks; 957 of 9485 free columns
+s6-mid-th+200-b100-e030: clarabel 0.11.1 status NumericalError, 30 iterations, 38.4 s; moment side +1.837e-03, certificate side +1.835e-03 (minus reference)
+   refine 0: max |residual| 2.704e-07, sum 2.871e-05, objective 80.672079381235
+   refine 1: max |residual| 1.293e-09, sum 3.449e-08, objective 80.672067743341
+   refine 2: max |residual| 1.044e-10, sum 9.610e-10, objective 80.672067724351
+   refine 3: max |residual| 1.694e-13, sum 1.283e-12, objective 80.672067724220
+   refine 4: max |residual| 1.132e-14, sum 5.905e-14, objective 80.672067724219
+   expanded to 3922 PSD blocks (1138 with a stabilizer) and 1365 shares
+written certs/s6-mid-th+200-b100-e030.cert.json.gz: 578920 integers, 4055408 bytes; build 10.0 s, solve 38.4 s, refine 3.0 s, expand and write 0.7 s, peak 1064 MB; after repair +1.824e-03 (minus reference)

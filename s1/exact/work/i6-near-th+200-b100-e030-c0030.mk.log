@@ -1,0 +1,15 @@
+   group of order 6; 40425 equations in 6872 orbits; 702 of 3910 PSD blocks; 1635 of 9485 free columns
+i6-near-th+200-b100-e030-c0030: clarabel 0.11.1 status NumericalError, 36 iterations, 48.4 s; moment side +6.065e-06, certificate side +6.053e-06 (minus reference)
+   sharp: centre of the penalty as a configuration, largest error of its Gram matrix 7.22e-16; its energy minus the reference +0.000e+00
+   sharp: 704 vectors in 695 of 702 blocks
+   refine 0: max |residual| 9.216e-05, sum 1.247e-02, objective 80.670250426765
+   refine 1: max |residual| 4.514e-06, sum 1.047e-03, objective 80.670243802120
+   refine 2: max |residual| 4.006e-06, sum 5.068e-04, objective 80.670243823691
+   refine 3: max |residual| 3.652e-06, sum 5.587e-04, objective 80.670243885367
+   refine 4: max |residual| 4.425e-06, sum 4.178e-04, objective 80.670243867003
+   refine 5: max |residual| 1.463e-05, sum 1.279e-03, objective 80.670243354942
+   refine 6: max |residual| 5.694e-06, sum 4.643e-04, objective 80.670243831437
+   expanded to 3910 PSD blocks (238 with a stabilizer) and 1365 shares
+written certs/i6-near-th+200-b100-e030-c0030.cert.json.gz: 549550 integers, 3962700 bytes; build 14.7 s, solve 48.4 s, refine 15.0 s, expand and write 0.6 s, peak 2437 MB; after repair -2.829e-07 (minus reference)
+create: 78.98 s, 2495456 kB
+symcert exit 0

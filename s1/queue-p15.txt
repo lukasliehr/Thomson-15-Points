@@ -1,0 +1,4 @@
+# queue p15 (5 Dec 13:05): one neighbour cell at 0.0087, the last saddle box, then the shell slab
+cfg/sym s6-c109-007 8.5 86400 runner=run_s.sh
+cfg/sym s6-c002-box-h200 4.0 86400 runner=run_s.sh
+cfg/shell y6-shell-th+200-b100-b150-094p 14.5 86400 --threads 3 --save sol/y6-shell-th+200-b100-b150-094p.npz runner=run_yt.sh

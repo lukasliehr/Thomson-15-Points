@@ -1,0 +1,6 @@
+# queue p14 (5 Dec 13:00): only the saddle-cell boxes and the shell slab, so that the slab starts when the batch is empty
+cfg/sym s6-c002-box-h100 4.0 86400 runner=run_s.sh
+cfg/sym s6-c002-box-h050 4.0 86400 runner=run_s.sh
+cfg/sym s6-c002-box-h150 4.0 86400 runner=run_s.sh
+cfg/sym s6-c002-box-h200 4.0 86400 runner=run_s.sh
+cfg/shell y6-shell-th+200-b100-b150-094p 14.5 86400 --threads 3 --save sol/y6-shell-th+200-b100-b150-094p.npz runner=run_yt.sh

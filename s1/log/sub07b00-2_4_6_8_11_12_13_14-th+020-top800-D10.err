@@ -1,0 +1,3 @@
+/home/lukas/Lean4CAP-n11-parallel1/sdp/tbx.py:546: RuntimeWarning: Python recalculation of primal and/or dual feasibility error failed due to numerical issues in eigenvalue computation. SDPA for Python is only able to report the feasibility errors computed by the backend solver.
+  x, y, info, tinfo, sinfo = sdpap.solve(A, sp.csc_matrix(el["rhs"]).T, sp.csc_matrix(c).T, K, Jc, opt)
+sub07b00-2_4_6_8_11_12_13_14-th+020-top800-D10: D=10 classes [1, 1, 1, 1, 1, 1, 1, 8] [sdpa dFEAS, 63 it, build 5.43 s, solve 1364.3 s, 3713 MB] bound-ref -7.037e-02 safe -7.037e-02 primal -7.036e-02 idres 9.4e-08 loss_stat 0.0e+00

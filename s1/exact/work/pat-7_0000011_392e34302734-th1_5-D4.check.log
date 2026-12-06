@@ -1,0 +1,17 @@
+certificate certs/pat-7_0000011_392e34302734-th1_5-D4.cert.json.gz
+  sha256 2eca503ad98d4e43150e24ad683900c699a343d95431440134ad834201387c08
+  name 7.0000011.392e34302734; 15 points in 8 classes [1, 1, 1, 1, 1, 1, 1, 8]; 29 pair types, 64 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with cfg/pat-7_0000011_392e34302734-th1_5-D4.json (7.0000011.392e34302734): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 14b5d9eeeaee9e7aead92822e69afb7a064f4dbbdf21323a8a66c9d0bbdf2223
+  sum of the constants of the triple types      83.116716161656001   (non-constant parts absorbed: 9.911930e-14, largest 7.640184e-16)
+  minus rooted diagonal terms                   0.004509043216863
+  minus two-point terms (trace)                 2.424602785665834
+  minus minorant corrections                    0.000000000000369   (largest eps 4.883301e-15)
+CERTIFIED LOWER BOUND  B >= 80.687604332772937
+  upper 80670244115/1000000000:  upper - B <= -0.017360217772937062  (-1.736022e-02)
+  target 80670244115/1000000000:  B - target >= 0.017360217772937062  (1.736022e-02)   B > target: PROVED
+  time: read 0.0 s, check 0.1 s; peak memory 30 MB
+check: 0.12 s, 30208 kB
+check16 exit 0

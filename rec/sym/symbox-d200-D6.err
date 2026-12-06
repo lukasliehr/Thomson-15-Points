@@ -1,0 +1,24 @@
+symbox-d200-D6: D=6 classes 15 [Solved, 31 it, build 37.18 s, solve 262.24 s, 1995 MB] bound-E* -3.102e-03 primal -3.102e-03 idres 8.2e-09 equivariance 7.549516567451064e-15 (eq 13755 of 40425, psd 99010 of 291530)
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbs.py cfg/sym/symbox-d200-D6.json"
+	User time (seconds): 293.46
+	System time (seconds): 6.44
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:59.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2042744
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3894710
+	Voluntary context switches: 1
+	Involuntary context switches: 177
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

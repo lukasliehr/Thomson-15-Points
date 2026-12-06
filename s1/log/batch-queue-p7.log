@@ -1,0 +1,31 @@
+12-05 12:12:58 start: 107 jobs without a record, at most 3 at a time and 17.0 GB; running now: ['top-d100-e030-outer-094p-D6', 'y6-sub11b00-2_4_8_14-th+020-top800', 'y6-sub11r01-3_6_11_13-th+020-top800']
+12-05 12:13:18 run s6-graph-th+020-top800 expected 4.0 GB; running 3, expected sum 13.2 GB, held 9.0 GB
+12-05 12:13:42 run s6-graph-th+030-top800 expected 4.0 GB; running 3, expected sum 13.5 GB, held 6.9 GB
+12-05 12:14:16 done s6-graph-th+020-top800
+12-05 12:14:16 run s6-near-th+200-b150-e030 expected 4.0 GB; running 3, expected sum 13.5 GB, held 6.9 GB
+12-05 12:14:40 done s6-graph-th+030-top800
+12-05 12:14:40 run s6-hull-th+200-b150 expected 4.0 GB; running 3, expected sum 13.8 GB, held 7.9 GB
+12-05 12:15:34 done s6-hull-th+200-b150
+12-05 12:15:34 run s6-near-th+200-b200-e030 expected 4.0 GB; running 3, expected sum 13.9 GB, held 8.0 GB
+12-05 12:15:38 done s6-near-th+200-b150-e030
+12-05 12:15:38 run s6-hull-th+200-b200 expected 4.0 GB; running 3, expected sum 13.9 GB, held 6.1 GB
+12-05 12:16:32 done s6-hull-th+200-b200
+12-05 12:16:32 run s6-graph-th+035-top800 expected 4.0 GB; running 3, expected sum 12.6 GB, held 6.6 GB
+12-05 12:16:56 done s6-near-th+200-b200-e030
+12-05 12:16:56 run s6-graph-th+025-top800 expected 4.0 GB; running 3, expected sum 13.9 GB, held 7.4 GB
+12-05 12:17:31 done s6-graph-th+035-top800
+12-05 12:17:31 run s6-near-th+200-b100-e030 expected 4.0 GB; running 3, expected sum 13.9 GB, held 7.3 GB
+12-05 12:17:55 done s6-graph-th+025-top800
+12-05 12:17:55 run s6-hull-th+200-b100 expected 4.0 GB; running 3, expected sum 13.5 GB, held 7.5 GB
+12-05 12:18:59 done s6-near-th+200-b100-e030
+12-05 12:18:59 done s6-hull-th+200-b100
+12-05 12:18:59 run s6-near-th+200-b250-e030 expected 4.0 GB; running 2, expected sum 9.9 GB, held 5.9 GB
+12-05 12:19:03 run s6-hull-th+200-b250 expected 4.0 GB; running 3, expected sum 13.9 GB, held 6.1 GB
+12-05 12:20:07 done s6-hull-th+200-b250
+12-05 12:20:07 run s6-near-th+200-b300-e030 expected 4.0 GB; running 3, expected sum 13.8 GB, held 7.9 GB
+12-05 12:20:21 done s6-near-th+200-b250-e030
+12-05 12:20:21 run s6-hull-th+200-b300 expected 4.0 GB; running 3, expected sum 13.9 GB, held 7.8 GB
+12-05 12:21:15 done s6-hull-th+200-b300
+12-05 12:21:15 run s6-box-d100-c0030 expected 4.0 GB; running 3, expected sum 13.5 GB, held 7.6 GB
+12-05 12:21:39 done s6-near-th+200-b300-e030
+12-05 12:21:39 run s6-near-th+300-b150-e030 expected 4.0 GB; running 3, expected sum 13.9 GB, held 9.9 GB

@@ -1,0 +1,40 @@
+{
+ "name": "k15-in-p1_2-hi",
+ "D": 6,
+ "zonal": 12,
+ "threads": 3,
+ "tol": 1e-08,
+ "status": "NumericalError",
+ "iterations": 38,
+ "minus_ref": 0.0013327593534881998,
+ "safe_minus_ref": 0.0012782259553461017,
+ "primal_minus_ref": 0.0013331632466559995,
+ "st": "X",
+ "note": "num",
+ "build_s": 25.3,
+ "solve_s": 3904.3,
+ "equations": 41685,
+ "psd_scalar": 306200,
+ "maxrss_mb": 10522.2,
+ "wall_s": 3929.9,
+ "meta": {
+  "kind": "in",
+  "theta": "1/5",
+  "top": "4/5",
+  "shells": [
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "eps": 0.03,
+  "pair": [
+   1,
+   2
+  ],
+  "side": "hi"
+ },
+ "date": "2026-12-06T09:28:32",
+ "sol": "/home/lukas/Extrapolation/N15/camp/top/sol/k15-in-p1_2-hi.npz"
+}

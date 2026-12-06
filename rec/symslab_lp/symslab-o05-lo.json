@@ -1,0 +1,64 @@
+{
+ "kind": "n15-typed-bound-sym-lp",
+ "name": "symslab-o05-lo",
+ "N": 15,
+ "D": 6,
+ "lpdeg": 12,
+ "class_sizes": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "meta": {
+  "Estar": 80.67024411429391,
+  "delta": 0.1,
+  "orbit": 5,
+  "side": "lo",
+  "c3_orbit": [
+   [
+    0,
+    5
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    12,
+    14
+   ]
+  ]
+ },
+ "penalty_c": null,
+ "status": "AlmostSolved",
+ "iterations": 40,
+ "bound": 80.6851929951949,
+ "primal_obj": 80.68519307525452,
+ "bound_safe": 80.6851929951949,
+ "identity_residual_max": NaN,
+ "lp_cost": 2.662947861570071e-05,
+ "equivariance_error": 7.549516567451064e-15,
+ "equations": 13265,
+ "free_variables": 3165,
+ "psd_scalar": 97050,
+ "equations_full": 38955,
+ "psd_scalar_full": 285650,
+ "build_s": 20.11,
+ "solve_s": 346.49,
+ "threads": 1,
+ "tolerance": 1e-09,
+ "maxrss_mb": 2091.5,
+ "date_utc": "2026-11-27T22:33:15Z"
+}

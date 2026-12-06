@@ -1,0 +1,76 @@
+12-05 11:17:03 start: 57 jobs without a record, at most 7 at a time and 19.0 GB; running now: ['sub07b00-2_4_6_8_11_12_13_14-th+020-top800-D8', 'sub07r01-0_2_3_6_8_9_11_13-th+020-top800-D8', 'sub10b00-2_4_8_13_14-th+020-top800-D6', 'sub11b00-2_4_8_14-th+020-top800-D8', 'sub13b00-2_14-th+020-top800-D6']
+12-05 11:17:03 run y4-sub10b00-2_4_8_13_14-th+020-top800 expected 0.9 GB; running 6, expected sum 18.5 GB, held 16.0 GB
+12-05 11:17:07 run y4-sub08b00-2_4_6_8_12_13_14-th+020-top800 expected 0.5 GB; running 7, expected sum 19.0 GB, held 16.6 GB
+12-05 11:17:21 done y4-sub08b00-2_4_6_8_12_13_14-th+020-top800
+12-05 11:17:21 run y4-sub08r01-0_2_3_6_9_11_13-th+020-top800 expected 0.5 GB; running 7, expected sum 19.0 GB, held 16.0 GB
+12-05 11:17:35 done y4-sub10b00-2_4_8_13_14-th+020-top800
+12-05 11:17:35 done y4-sub08r01-0_2_3_6_9_11_13-th+020-top800
+12-05 11:17:35 run y4-sub10r01-2_3_6_11_13-th+020-top800 expected 0.9 GB; running 6, expected sum 18.5 GB, held 15.3 GB
+12-05 11:17:39 run y4-sub07b00-2_4_6_8_11_12_13_14-th+020-top800 expected 0.4 GB; running 7, expected sum 18.9 GB, held 16.1 GB
+12-05 11:17:43 done y4-sub07b00-2_4_6_8_11_12_13_14-th+020-top800
+12-05 11:17:43 run y4-sub07r01-0_2_3_6_8_9_11_13-th+020-top800 expected 0.4 GB; running 7, expected sum 18.9 GB, held 15.3 GB
+12-05 11:17:47 done y4-sub07r01-0_2_3_6_8_9_11_13-th+020-top800
+12-05 11:18:07 done y4-sub10r01-2_3_6_11_13-th+020-top800
+12-05 11:18:07 run y4-sub09b00-2_4_6_8_13_14-th+020-top800 expected 0.7 GB; running 6, expected sum 18.3 GB, held 15.2 GB
+12-05 11:18:21 done y4-sub09b00-2_4_6_8_13_14-th+020-top800
+12-05 11:18:21 run y4-sub12b00-2_8_14-th+020-top800 expected 1.6 GB; running 5, expected sum 17.6 GB, held 14.2 GB
+12-05 11:18:25 run y4-sub09r01-2_3_6_9_11_13-th+020-top800 expected 0.7 GB; running 6, expected sum 18.3 GB, held 15.0 GB
+12-05 11:18:39 done y4-sub09r01-2_3_6_9_11_13-th+020-top800
+12-05 11:18:39 run y4-sub11b00-2_4_8_14-th+020-top800 expected 1.2 GB; running 5, expected sum 17.4 GB, held 14.4 GB
+12-05 11:18:43 run y6-sub07b00-2_4_6_8_11_12_13_14-th+020-top800 expected 0.8 GB; running 6, expected sum 18.2 GB, held 15.2 GB
+12-05 11:18:47 run y6-sub07r01-0_2_3_6_8_9_11_13-th+020-top800 expected 0.8 GB; running 7, expected sum 19.0 GB, held 15.9 GB
+12-05 11:19:11 done y6-sub07b00-2_4_6_8_11_12_13_14-th+020-top800
+12-05 11:19:21 done y6-sub07r01-0_2_3_6_8_9_11_13-th+020-top800
+12-05 11:19:21 run y4-sub11r01-3_6_11_13-th+020-top800 expected 1.2 GB; running 6, expected sum 18.6 GB, held 14.2 GB
+12-05 11:19:45 done y4-sub11b00-2_4_8_14-th+020-top800
+12-05 11:19:45 run y6-sub08b00-2_4_6_8_12_13_14-th+020-top800 expected 1.2 GB; running 6, expected sum 18.6 GB, held 15.3 GB
+12-05 11:19:52 start: 44 jobs without a record, at most 6 at a time and 19.0 GB; running now: ['sub07r01-0_2_3_6_8_9_11_13-th+020-top800-D8', 'sub11b00-2_4_8_14-th+020-top800-D8', 'sub13b00-2_14-th+020-top800-D6', 'y4-sub11r01-3_6_11_13-th+020-top800', 'y4-sub12b00-2_8_14-th+020-top800', 'y6-sub08b00-2_4_6_8_12_13_14-th+020-top800']
+12-05 11:20:22 run y4-sub13b00-2_14-th+020-top800 expected 2.2 GB; running 4, expected sum 16.6 GB, held 12.0 GB
+12-05 11:20:26 run y6-sub08r01-0_2_3_6_9_11_13-th+020-top800 expected 1.2 GB; running 5, expected sum 17.8 GB, held 14.4 GB
+12-05 11:20:40 run y4-sub12r01-3_6_11-th+020-top800 expected 1.6 GB; running 5, expected sum 18.2 GB, held 14.8 GB
+12-05 11:21:35 done y6-sub08r01-0_2_3_6_9_11_13-th+020-top800
+12-05 11:21:35 run y6-sub09b00-2_4_6_8_13_14-th+020-top800 expected 1.6 GB; running 5, expected sum 18.6 GB, held 14.1 GB
+12-05 11:22:39 done y4-sub12r01-3_6_11-th+020-top800
+12-05 11:22:39 run y6-sub09r01-2_3_6_9_11_13-th+020-top800 expected 1.6 GB; running 5, expected sum 18.6 GB, held 14.7 GB
+12-05 11:23:33 done y6-sub09b00-2_4_6_8_13_14-th+020-top800
+12-05 11:23:33 run sub10r01-2_3_6_11_13-th+020-top800-D6 expected 1.6 GB; running 5, expected sum 18.6 GB, held 14.7 GB
+12-05 11:24:07 done y4-sub13b00-2_14-th+020-top800
+12-05 11:24:07 run y4-sub13r01-3_6-th+020-top800 expected 2.2 GB; running 5, expected sum 18.6 GB, held 15.1 GB
+12-05 11:24:41 done y6-sub09r01-2_3_6_9_11_13-th+020-top800
+12-05 11:27:21 done sub10r01-2_3_6_11_13-th+020-top800-D6
+12-05 11:27:21 run sub08b00-2_4_6_8_12_13_14-th+020-top800-D8 expected 2.3 GB; running 4, expected sum 17.7 GB, held 13.4 GB
+12-05 11:27:55 done y4-sub13r01-3_6-th+020-top800
+12-05 11:27:55 run sub08r01-0_2_3_6_9_11_13-th+020-top800-D8 expected 2.3 GB; running 4, expected sum 17.8 GB, held 13.0 GB
+12-05 11:28:40 done sub08b00-2_4_6_8_12_13_14-th+020-top800-D8
+12-05 11:28:40 run sub11b00-2_4_8_14-th+020-top800-D6 expected 2.3 GB; running 4, expected sum 17.8 GB, held 13.7 GB
+12-05 11:29:14 done sub08r01-0_2_3_6_9_11_13-th+020-top800-D8
+12-05 11:29:14 run sub11r01-3_6_11_13-th+020-top800-D6 expected 2.3 GB; running 4, expected sum 17.8 GB, held 14.0 GB
+12-05 11:30:38 run y6-sub10b00-2_4_8_13_14-th+020-top800 expected 2.4 GB; running 4, expected sum 15.2 GB, held 11.3 GB
+12-05 11:30:42 run y6-sub10r01-2_3_6_11_13-th+020-top800 expected 2.4 GB; running 5, expected sum 17.6 GB, held 13.5 GB
+12-05 11:31:45 start: 30 jobs without a record, at most 3 at a time and 15.0 GB; running now: ['sub11b00-2_4_8_14-th+020-top800-D6', 'sub11b00-2_4_8_14-th+020-top800-D8', 'sub11r01-3_6_11_13-th+020-top800-D6', 'y6-sub10b00-2_4_8_13_14-th+020-top800', 'y6-sub10r01-2_3_6_11_13-th+020-top800']
+12-05 11:31:45 OVER y6-sub10r01-2_3_6_11_13-th+020-top800 the solves hold 15.9 GB: ending it (expected 2.4 GB, holds 2.2 GB)
+12-05 11:35:21 run sub07b00-2_4_6_8_11_12_13_14-th+020-top800-D10 expected 4.0 GB; running 3, expected sum 14.5 GB, held 9.7 GB
+12-05 11:49:14 start: 27 jobs without a record, at most 3 at a time and 17.0 GB; running now: ['sub07b00-2_4_6_8_11_12_13_14-th+020-top800-D10', 'sub11b00-2_4_8_14-th+020-top800-D8']
+12-05 11:49:14 run sub07r01-0_2_3_6_8_9_11_13-th+020-top800-D10 expected 4.0 GB; running 3, expected sum 16.2 GB, held 10.6 GB
+12-05 12:47:01 start: 88 jobs without a record, at most 2 at a time and 15.0 GB; running now: ['s6-c109-039', 's6-near-th+300-b250-e030']
+12-05 12:47:22 start: 86 jobs without a record, at most 2 at a time and 15.0 GB; running now: ['s6-c109-039', 's6-near-th+300-b250-e030']
+12-05 12:47:52 run s6-hull-th+300-b250 expected 2.6 GB; running 2, expected sum 10.4 GB, held 7.8 GB
+12-05 12:48:46 done s6-hull-th+300-b250
+12-05 12:48:46 run s6-near-th+300-b300-e030 expected 2.6 GB; running 2, expected sum 10.4 GB, held 7.8 GB
+12-05 12:49:00 run s6-c109-042 expected 8.5 GB; running 2, expected sum 11.1 GB, held 1.1 GB
+12-05 12:50:14 done s6-near-th+300-b300-e030
+12-05 12:50:14 run s6-hull-th+300-b300 expected 2.6 GB; running 2, expected sum 11.1 GB, held 4.1 GB
+12-05 12:51:08 done s6-hull-th+300-b300
+12-05 12:51:08 run s6-near-th+300-b100-e030 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.5 GB
+12-05 12:52:42 done s6-near-th+300-b100-e030
+12-05 12:52:42 run s6-hull-th+300-b100 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB
+12-05 12:53:37 done s6-hull-th+300-b100
+12-05 12:53:37 run s6-graph-th+015-top800 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB
+12-05 12:54:31 done s6-graph-th+015-top800
+12-05 12:54:31 run s6-graph-th+010-top800 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB
+12-05 12:55:25 done s6-graph-th+010-top800
+12-05 12:55:25 run s6-star-th+200-b150 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB
+12-05 12:56:49 done s6-star-th+200-b150
+12-05 12:56:49 run s6-star-th+200-b200 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB
+12-05 12:58:13 done s6-star-th+200-b200
+12-05 12:58:13 run s6-star-th+200-b250 expected 2.6 GB; running 2, expected sum 11.1 GB, held 7.8 GB

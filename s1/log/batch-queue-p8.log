@@ -1,0 +1,3 @@
+12-05 12:22:27 start: 97 jobs without a record, at most 4 at a time and 17.0 GB; running now: ['s6-box-d100-c0030', 's6-near-th+300-b150-e030', 'top-d100-e030-outer-094p-D6']
+12-05 12:22:27 run y4-graph-th+020-top800 expected 2.3 GB; running 4, expected sum 16.3 GB, held 12.1 GB
+12-05 12:23:11 run y4-graph-th+030-top800 expected 2.3 GB; running 4, expected sum 16.3 GB, held 13.7 GB

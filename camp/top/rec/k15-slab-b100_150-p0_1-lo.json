@@ -1,0 +1,41 @@
+{
+ "name": "k15-slab-b100_150-p0_1-lo",
+ "D": 6,
+ "zonal": 12,
+ "threads": 3,
+ "tol": 1e-08,
+ "status": "Solved@1e-08",
+ "iterations": 37,
+ "minus_ref": 0.0011852533865237547,
+ "safe_minus_ref": 0.0011530509073338635,
+ "primal_minus_ref": 0.0011854688388694967,
+ "st": "X",
+ "note": "ok",
+ "build_s": 24.1,
+ "solve_s": 4318.1,
+ "equations": 41685,
+ "psd_scalar": 306200,
+ "maxrss_mb": 10866.6,
+ "wall_s": 4342.6,
+ "meta": {
+  "kind": "slab",
+  "theta": "1/5",
+  "top": "4/5",
+  "shells": [
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3
+  ],
+  "eps": 0.03,
+  "shell": 2,
+  "pair": [
+   0,
+   1
+  ],
+  "side": "lo"
+ },
+ "date": "2026-12-06T08:36:05",
+ "sol": "/home/lukas/Extrapolation/N15/camp/top/sol/k15-slab-b100_150-p0_1-lo.npz"
+}

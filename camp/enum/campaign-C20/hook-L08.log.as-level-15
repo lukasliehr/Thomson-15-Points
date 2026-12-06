@@ -1,0 +1,6 @@
+12-05 22:35:28 hook L15: audit t1 (closure): exit 1, HOLES: ?
+12-05 22:35:28 hook L15: ALARM: the audit of level 15 (closure) did not end clean (exit 1, holes ?): see audit/out/audit-L15.t1.out; file HOLD written
+12-05 22:35:28 hook L15: audit t2 (chains of the test configurations): exit 1, PROBLEMS: ?, lines with FALSE-EXCLUSION: 0
+12-05 22:35:28 hook L15: ALARM: the audit of level 15 (chains) did not end clean (exit 1, problems ?, false exclusions 0): see audit/out/audit-L15.t2.out; file HOLD written
+run/hook-level.sh: line 50: cert/FAILED.txt: No such file or directory
+run/hook-level.sh: line 53: cert/FAILED.txt: No such file or directory

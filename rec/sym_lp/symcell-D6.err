@@ -1,0 +1,24 @@
+symcell-D6: D=6 classes 15 [AlmostSolved, 49 it, build 34.04 s, solve 505.21 s, 2094 MB] bound-E* -2.914e-02 primal -2.914e-02 idres nan equivariance 7.549516567451064e-15 (eq 13265 of 38955, psd 97050 of 285650)
+	Command being timed: "/home/lukas/N16/env/py/bin/python -B /home/lukas/Extrapolation/N15/tbs.py cfg/sym/symcell-D6.json --lp 12"
+	User time (seconds): 533.30
+	System time (seconds): 6.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:59.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2144664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3911013
+	Voluntary context switches: 1
+	Involuntary context switches: 434
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

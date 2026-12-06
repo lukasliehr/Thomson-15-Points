@@ -1,0 +1,16 @@
+certificate certs/i6-near-th+200-b100-e030-c0030.cert.json.gz
+  sha256 e5fa5bb17cdc06f083a1afdacd7cfd523568cb7ff726cc804409df2679901460
+  name i6-near-th+200-b100-e030-c0030; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  the added polynomials are -c (t - tau_ab)^2 with c = 3/1000: the bound is a bound for E - c sum (t - tau)^2
+  cell compared with ../cfg/sym/i6-near-th+200-b100-e030-c0030.json (i6-near-th+200-b100-e030-c0030): class sizes and intervals equal; added polynomials differ by at most 2.658e-15 in a coefficient
+  cell file sha256 91c88ddbe4b50fe94095b31fed0d74f53c65ef5c15373adbaa0f39288fb52b59
+  sum of the constants of the triple types      80.669886833476584   (non-constant parts absorbed: 3.514398e-04, largest 4.331910e-06)
+  minus rooted diagonal terms                   0.000046104306668
+  minus two-point terms (trace)                 0.000000000000000
+  minus minorant corrections                    0.000071010381954   (largest eps 3.633120e-06)
+CERTIFIED LOWER BOUND  B >= 80.669769718787963
+  upper 80670244115/1000000000:  upper - B <= 0.000474396212036235  (4.743962e-04)
+  time: read 0.2 s, check 0.9 s; peak memory 75 MB
+check: 1.14 s, 77056 kB
+check16 exit 0

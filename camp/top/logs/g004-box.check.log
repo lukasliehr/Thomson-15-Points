@@ -1,0 +1,15 @@
+certificate /home/lukas/Extrapolation/N15/camp/top/cert/g004-box.cert.json.gz
+  sha256 ce293abdc9d13ad6daa11088371e99781b17f8f8ee24b3b52e17a49fed78234e
+  name g004-box; 15 points in 15 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 105 pair types, 455 triple types
+  arithmetic: gmpy2.mpq 2.3.2; checker sha256 3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058
+  no added polynomials: the bound is a bound for the energy E
+  cell compared with /home/lukas/Extrapolation/N15/camp/top/cells/g004-box.json (g004-box): class sizes and intervals equal; added polynomials differ by at most 0.000e+00 in a coefficient
+  cell file sha256 27d8a5c8a76ea37a5a69ed94c70f350c2d89b5ccda8fbd0cdf9b520d6621d19f
+  sum of the constants of the triple types      80.812122968131606   (non-constant parts absorbed: 8.646301e-06, largest 4.128296e-08)
+  minus rooted diagonal terms                   0.000971068575364
+  minus two-point terms (trace)                 0.139290940286529
+  minus minorant corrections                    0.000002310470753   (largest eps 4.374310e-08)
+CERTIFIED LOWER BOUND  B >= 80.671858648798962
+  upper 80670244115/1000000000:  upper - B <= -0.001614533798962114  (-1.614534e-03)
+  target 80670244115/1000000000:  B - target >= 0.001614533798962114  (1.614534e-03)   B > target: PROVED
+  time: read 0.4 s, check 1.7 s; peak memory 78 MB

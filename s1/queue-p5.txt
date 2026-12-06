@@ -1,0 +1,72 @@
+# queue p5 (5 Dec 12:20): fully labelled cells in form 16 (degree 4, then 6), then the rest of queue p4
+cfg/y15 y4-graph-th+020-top800 2.3 86400 runner=run_y.sh
+cfg/y15 y4-box-d100 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-001 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-002 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-outer-094p 2.3 86400 runner=run_y.sh
+cfg/y15 y4-pst10s20-99p 2.3 86400 runner=run_y.sh
+cfg/y15 y4-pst10s20-94m 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-torn-1_10-2_5 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-007 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-nplus-104m 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-nplus-087m 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-outer-000m 2.3 86400 runner=run_y.sh
+cfg/y15 y4-top-d100-e030-outer-001p 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-003 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-004 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-005 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-006 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-008 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-014 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-020 2.3 86400 runner=run_y.sh
+cfg/y15 y4-box-d100-c0030 2.3 86400 runner=run_y.sh
+cfg/y15 y6-pst10s20-99p 11.0 86400 runner=run_y.sh
+cfg/y15 y6-cell15-001 11.0 86400 runner=run_y.sh
+cfg/y15 y6-box-d100-c0030 11.0 86400 runner=run_y.sh
+cfg/y15 y6-top-d100-e030-outer-094p 11.0 86400 runner=run_y.sh
+cfg/y15 y6-cell15-007 11.0 86400 runner=run_y.sh
+cfg/y15 y6-top-d100-e030-torn-1_10-2_5 11.0 86400 runner=run_y.sh
+cfg/y15 y6-graph-th+020-top800 11.0 86400 runner=run_y.sh
+cfg/y15 y6-pst10s20-94m 11.0 86400 runner=run_y.sh
+cfg/y15 y6-box-d100 11.0 86400 runner=run_y.sh
+cfg/y15 y4-cell15-009 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-010 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-011 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-012 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-013 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-015 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-016 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-017 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-018 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-019 2.3 86400 runner=run_y.sh
+cfg/y15 y4-cell15-021 2.3 86400 runner=run_y.sh
+cfg/top top-d100-e030-torn-1_10-2_5-D6 8.0 86400
+cfg/p1 box-d100-D6-c0030 8.0 86400
+cfg/p1 graph-th+020-top800-D6 8.0 86400
+cfg/top top-d100-e030-outer-000m-D6 8.0 86400
+cfg/top top-d100-e030-nplus-104m-D6 8.0 86400
+cfg/top top-d100-e030-nplus-087m-D6 8.0 86400
+cfg/top top-d100-e030-outer-001p-D6 8.0 86400
+cfg/p1 sub14b00-14-th+020-top800-D6 8.0 86400
+cfg/p1 sub14r01-3-th+020-top800-D6 8.0 86400
+cfg/p2 y6-sub10r01-2_3_6_11_13-th+020-top800 2.4 86400 runner=run_y.sh
+cfg/p2 y6-sub11b00-2_4_8_14-th+020-top800 3.4 86400 runner=run_y.sh
+cfg/p2 y6-sub11r01-3_6_11_13-th+020-top800 3.4 86400 runner=run_y.sh
+cfg/p2 y6-sub12b00-2_8_14-th+020-top800 5.2 86400 runner=run_y.sh
+cfg/p2 y6-sub12r01-3_6_11-th+020-top800 5.2 86400 runner=run_y.sh
+cfg/p2 y6-sub13b00-2_14-th+020-top800 7.6 86400 runner=run_y.sh
+cfg/p2 y6-sub13r01-3_6-th+020-top800 7.6 86400 runner=run_y.sh
+cfg/p1 box-d100-D6 8.0 86400
+cfg/p1 sub12b00-2_8_14-th+020-top800-D6 3.1 86400
+cfg/p1 sub12r01-3_6_11-th+020-top800-D6 3.1 86400
+cfg/p1 sub13r01-3_6-th+020-top800-D6 5.0 86400
+cfg/p1 sub09b00-2_4_6_8_13_14-th+020-top800-D8 3.6 86400
+cfg/p1 sub09r01-2_3_6_9_11_13-th+020-top800-D8 3.6 86400
+cfg/p1 sub07b00-2_4_6_8_11_12_13_14-th+020-top800-D10 4.0 86400
+cfg/p1 sub07r01-0_2_3_6_8_9_11_13-th+020-top800-D10 4.0 86400
+cfg/p1 sub10b00-2_4_8_13_14-th+020-top800-D8 5.5 86400
+cfg/p1 sub10r01-2_3_6_11_13-th+020-top800-D8 5.5 86400
+cfg/p1 sub08b00-2_4_6_8_12_13_14-th+020-top800-D10 6.8 86400
+cfg/p1 sub08r01-0_2_3_6_9_11_13-th+020-top800-D10 6.8 86400
+cfg/p1 sub11b00-2_4_8_14-th+020-top800-D8 8.2 86400
+cfg/p1 sub11r01-3_6_11_13-th+020-top800-D8 8.2 86400

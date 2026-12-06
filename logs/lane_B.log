@@ -1,0 +1,4 @@
+21:47:06 start pilot/box-d050-D6
+23:35:43 start slab/slab-o02-hi
+01:08:16 done  slab_lp/slab-o02-hi: slab-o02-hi: D=6 lp=12 classes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] [Solved, 46 it, build 27.71 s, solve 5525.41 s, 9242 MB] bound-E* -0.009813 primal -0.009813 lp cost 0.0684 cols [] viol 5.8e-07
+01:08:16 lane finished
