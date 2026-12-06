@@ -108,6 +108,7 @@ of `F₁₅` beyond the seven known ones; step D. The local step (LOC) has no re
 
 ```
 HANDOFF.md           this file
+PROMPT-FOR-COLLEAGUE.md   a prompt for the assistant of whoever continues, with a block for their server
 PLAN.md              the route, the statements, the measurements, the risks (5 December 2026)
 PLAN-FAST.md         the plan in four steps that the campaign carries out
 camp/                THE CAMPAIGN: programs, records, logs (Section 3.1)

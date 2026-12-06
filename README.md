@@ -9,6 +9,7 @@ points is, up to congruence, the only minimizer of the Coulomb energy on the uni
 | | |
 |---|---|
 | [`HANDOFF.md`](HANDOFF.md) | the hand-over |
+| [`PROMPT-FOR-COLLEAGUE.md`](PROMPT-FOR-COLLEAGUE.md) | a prompt for the assistant of whoever continues, with a block for their server |
 | [`camp/`](camp/) | the campaign: programs, records, logs; its state is [`camp/STATE.md`](camp/STATE.md) |
 | [`PLAN-FAST.md`](PLAN-FAST.md), [`PLAN.md`](PLAN.md) | the plan that is carried out; the route, the statements and the risks |
 | [`s1/`](s1/) | the study behind the plans ([`s1/NOTES.md`](s1/NOTES.md)) and the programs that design the covers |
