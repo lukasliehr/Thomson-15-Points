@@ -36,7 +36,7 @@ this repository). Six statements; together they give the theorem:
 | (U) | a rational configuration has `E ≤ Ẽ` | `camp/exact/base/upper15.py` | **exact, done** |
 | (SEP) | every configuration with `E ≤ Ẽ` has all inner products below 4/5 | `sep15.json`, `sepcheck15.py` | **exact, done** |
 | (ENUM) | a minimizer can be labelled so that its contact graph at the threshold 1/5 is in a list `F₁₅` | the enumeration along chains, levels 1 to 15 (step B below); every exclusion with an exact certificate | levels 1 to 9 complete, level 10 in part; all 7,837 exclusions on record certified |
-| (CELL) | for every graph of `F₁₅`: its cell holds no configuration with `E ≤ Ẽ` outside the inner box around `X*` | a cover of the cell by small cells, each excluded by an exact certificate (step C) | covers of the candidate's graph and of six "saddle graphs" verified exactly (288 cells); 35 cells certified; further graphs unknown until level 15 |
+| (CELL) | a configuration with `E ≤ Ẽ` in the cell of the candidate's graph can be relabelled into the inner box around `X*`; the cells of the other graphs of `F₁₅` hold no configuration with `E ≤ Ẽ` | a cover of each cell by small cells (for the candidate's graph: by the images of the inner box and of small cells), each small cell excluded by an exact certificate (step C) | covers of the candidate's graph and of six "saddle graphs" verified exactly (288 cells); 35 cells certified; further graphs unknown until level 15 |
 | (IN) | on the inner box (half-width 0.06 around `X*`) the penalized energy is bounded below, `Ẽ − B ≤ 5.38·10⁻⁷` | one exact certificate, `camp/exact/base/in/` | **exact, done** |
 | (LOC) | on the inner box the minimizer is unique up to orthogonal maps | `camp/exact/base/LOCAL15.md` (a written argument along the proof for 13 points) with its arithmetic checked exactly by `localproof15.py` | written, arithmetic exact; **not machine-checked, read by nobody but its author** |
 
@@ -186,11 +186,11 @@ the supervisor stops the run below 40 GiB free.
    | command | must end with | time on the first machine |
    |---|---|---|
    | `bash run/sitecheck.sh` | `SITE CHECK PASSED` (read its `note` lines) | seconds |
-   | `PYTHON=<PY> bash exact/base/check_base.sh` | `RESULT: THE BASE CHECKS PASSED` | under a minute |
+   | `PYTHON=<PY> bash exact/base/check_base.sh` | `RESULT: THE BASE CHECKS PASSED` | seconds |
    | `python3 run/certcount.py` | `EVERY EXCLUSION ON RECORD HAS ITS REPORT` (7,837) | seconds |
-   | `(cd top && python3 -B toplist.py status)` | `35 CERTIFIED, 253 pending`; seven lines `COVER VERIFIED` | under a minute |
+   | `(cd top && python3 -B toplist.py status)` | `35 CERTIFIED, 253 pending`; seven lines `COVER VERIFIED` (the covers are checked again, exactly, at every call) | seconds |
    | `bash test/reproduce.sh` | `REPRODUCED` (14 recorded solves solved again; on the first machine the bounds came out identical to the last digit; another machine may differ in the last digits) | 5 minutes |
-   | `RECHECK=1 bash run/certshards.sh 24`, then, when the processes have ended, `grep -h "done (certall" cert/shard-*-of-24.log` and `python3 run/certcount.py` | every line `0 NOT certified`; no file `cert/FAILED.txt`. **This checks all 7,837 certificates again with the exact checker on this machine** (take fewer processes on a smaller machine) | minutes (Section 8) |
+   | `RECHECK=1 bash run/certshards.sh 24`, then, when the processes have ended (`ps`), `tail -q -n 1 cert/shard-*-of-24.log` and `python3 run/certcount.py` | every last line `done (certall-<i>): … 0 NOT certified`, the first figures adding up to 7,837; no file `cert/FAILED.txt`. **This checks all 7,837 certificates again with the exact checker on this machine** (take fewer processes on a smaller machine: `certshards.sh K`) | 2 minutes with 24 processes |
    | `bash test/rc_test.sh run/campaign.sh enum/campaign-C20` and `bash test/confdump.sh` | the settings of the levels as they come out here; compare with `run/levels.conf` | seconds |
 
 5. **Look at the settings of the levels before the start** (`bash test/confdump.sh`). On a machine of another shape
@@ -202,17 +202,30 @@ the supervisor stops the run below 40 GiB free.
 
 ## 5. Starting again, looking, stopping
 
-From `ROOT/camp` on the server (over ssh: `ssh -n -f SERVER 'cd ROOT/camp && …'`, otherwise ssh waits for the job):
+On the server, from any folder (`CAMP` = the full path of `ROOT/camp`); each command on a line of its own, exactly
+in this form:
 
-    setsid nohup nice -n 19 bash run/campaign.sh C20 10 15 > /dev/null 2>&1 < /dev/null &          # the enumeration
-    (cd top && setsid nohup bash queue15.sh 2 > /dev/null 2>&1 < /dev/null &)                     # the cells, two at a time
+    setsid nohup nice -n 19 bash CAMP/run/campaign.sh C20 10 15 > /dev/null 2>&1 < /dev/null &     # the enumeration
+    setsid nohup bash CAMP/top/queue15.sh 2 > /dev/null 2>&1 < /dev/null &                        # the cells, two at a time
 
-**What the first minutes look like.** The supervisor writes "level 10: starting with … processes, cap … GB" to
-`enum/campaign-C20/campaign.log`. The enumeration (`enum/C20/run.log`) reads the records ("read … solves …", "level
-k: … kept states read from file" for k = 1 to 9), forms the candidates of level 10 again and takes every solve that
-is on record from the record; then it goes on with the solves of degree 4 that are missing (about 7,100 patterns)
-and after them the solves of degree 6. A status line appears every two minutes. Section 8 shows these lines from a
-trial start.
+(Both find their folder from their own path. Over ssh: `ssh -o BatchMode=yes SERVER '…'` with the same two lines
+returns at once. Do not write `cd CAMP && … &`: the shell then keeps a process that holds the terminal, and ssh
+waits until the job ends. The queue does not start while the file `top/QSTOP` exists.)
+
+**What the first minutes look like** (from the trial start of Section 8, first machine). The supervisor writes
+"level 10: starting with 30 processes, cap 34 GB, …" to `enum/campaign-C20/campaign.log`. The enumeration
+(`enum/C20/run.log`) reads the records and forms the candidates of level 10 again, which takes two minutes:
+
+    read 13698 solves and 6272 of the second degree: 7831 stored excluded patterns
+    level 1: 1 kept states read from file            (… and so on up to:)  level 9: 2749 kept states read from file
+    level 10: 2749 parents, 154544 extensions, 138895 contain a stored pattern, 10988 candidate states, 9694 candidate patterns
+      level 10: kept 381  running 30 (18 GB)  queued {'10': 7056, 'D2:10': 2462, 'D2:7': 3}  solves this session 0  stored 7831 …
+
+(There are fewer candidates than at the first start of the level, 13,236 states, because the patterns excluded since
+then are stored and cover more of the extensions.) Every solve that is on record is taken from the record; the run
+goes on with the solves of degree 4 that are missing (about 7,000 states) and after them the solves of degree 6. A
+status line appears every two minutes. The queue writes "started <cell> (…); reckoned: enumeration 36 GB, cells …"
+to `top/logs/queue.log`.
 
 **To look** (one screen): `bash run/status.sh`; the cells: `cd top && python3 -B toplist.py status`. From your own
 machine: `ssh -o BatchMode=yes SERVER 'bash ROOT/camp/run/status.sh'`; and
@@ -226,8 +239,9 @@ no file `cert/FAILED.txt`; the campaign holds less than `BUDGET_GIB`; `toplist.p
 
 **To pause cleanly** (what was done on 6 December): `touch top/QSTOP` (no new cell; the running ones finish),
 `touch enum/C20/STOP` (the enumeration finishes its running solves and ends, the supervisor with it); when nothing
-runs any more, `bash run/certshards.sh K` for the certificates that are missing, then `python3 run/certcount.py`.
-To continue: the two commands above (the supervisor passes over the levels that are done).
+runs any more, `bash run/certshards.sh K` for the certificates that are missing, then `python3 run/certcount.py`,
+and `rm top/QSTOP`. To continue: the two commands above (the supervisor passes over the levels that are done; the
+file `enum/C20/STOP` is removed by the start itself).
 
 **Stops that are built in.** `MAXKEPT[10]=6600`: if level 10 keeps more than twice the 3,300 states I expect, the
 supervisor writes `HOLD` and starts nothing; reckon the cost of level 11 again before removing the file. An audit
@@ -246,8 +260,9 @@ that is not clean, or a level without a state of the candidate, also writes `HOL
 * **Judge limits from a whole level.** The queue of a level is not in random order: the first hundred solves of
   degree 6 of level 9 looked much better than the whole level did.
 * **The cells run beside the enumeration only while its cap leaves the room** (two at a time at levels 9 and 10 on
-  the first machine; none from level 11 on, where the enumeration takes the whole budget). After the enumeration:
-  `RESERVED_GB=0 bash queue15.sh 4` (as many at a time as the budget holds at 11 GB each).
+  the first machine; none from level 11 on, where the enumeration takes the whole budget). After the enumeration,
+  start the queue with `RESERVED_GB=0` in front and as many cells at a time as the budget holds at 11 GB each:
+  `RESERVED_GB=0 setsid nohup bash CAMP/top/queue15.sh 4 > /dev/null 2>&1 < /dev/null &`.
 * **Records with the status `NumericalError`** are normal (the solver stopped short of its tolerance; the decision is
   taken from the corrected bound; an exclusion among them counts only with its certificate). A record whose status
   begins with `ERROR` would be a failure; there is none so far.
@@ -267,8 +282,9 @@ level; the inputs are in `camp/STATE.md`, "Time to the end"):
 | levels 13 to 15 | up to a day | few patterns; 10.9 GB a solve at 14 and 15 points |
 | the cells that are left, covers and cells of further graphs, assembly | 2 to 4 days | 2.4 cells an hour with two at a time |
 
-Together about two weeks of that machine from the pause; three weeks or more if the excess over the forecast grows
-at 10 and 11 points, as it did in the computation for 16 points.
+Together 13 to 17 days of that machine from the pause (with the gaps between the pieces; it was "19 to 23 December"
+while the campaign ran); three weeks or more if the excess over the forecast grows at 10 and 11 points, as it did in
+the computation for 16 points.
 
 ---
 
@@ -309,11 +325,19 @@ about 70 % (`PLAN.md`, Section 0); that is a judgement, not a measurement.
   location of `run/env.sh`; the machine's figures are in `run/site.sh`; pool and caps are reckoned from them). For
   the first machine the settings of every level come out exactly as before (`test/confdump.sh` before and after: no
   difference), and `run/sitecheck.sh` passes there.
-* A fresh clone of this repository with the release unpacked was put through Section 4 on the first machine, and
-  level 10 was started in it for a few minutes and stopped again. What came out is in `camp/STATE.md`, Section
-  "The hand-over of 6 December".
+* **A fresh clone of this repository** (commit `7cf7bc1`, cloned from GitHub) **with the release unpacked was put
+  through Section 4 on the first machine**, in a folder of its own and with a `run/site.sh` written by hand: the
+  site check, the base checks, the account of the certificates and the covers passed; `test/reproduce.sh` gave the
+  recorded bounds to the last digit; `RECHECK=1 bash run/certshards.sh 24` checked all 7,837 certificates again from
+  the unpacked files, without the solver's solutions, in 130 seconds: none failed. The checksums that GitHub reports
+  for the three parts of the release are those of the packed files.
+* **Level 10 and the queue of the cells were started in that clone twice** (11:46 and 11:57) with the commands of
+  Section 5 and stopped again with the stop files after a few minutes: the lines quoted in Section 5 are from the
+  first start; 231 new solves were made and recorded in it before the stop. The test folder was deleted afterwards;
+  nothing of the trial is in the records here.
 * **Not tested:** building the interpreter from `env/` (the trial used the interpreter of the first machine); any
-  machine other than the first; a budget other than 32 threads and 60 GiB.
+  machine other than the first; a budget other than 32 threads and 60 GiB; the levels 11 to 15 (their settings in
+  `levels.conf` have never run).
 
 ---
 

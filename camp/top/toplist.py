@@ -31,7 +31,7 @@ def cells():
 
 
 def running():
-    p = subprocess.run(["ps", "-u", os.environ.get("USER", "lukas"), "-o", "args="], capture_output=True, text=True)
+    p = subprocess.run(["ps", "-u", str(os.getuid()), "-o", "args="], capture_output=True, text=True)     # the processes of this user
     # only the solvers of cells (runcell15.py, symcert2.py), not a command that merely names cell files
     return "\n".join(l for l in p.stdout.splitlines() if "runcell15.py" in l or "symcert2.py" in l)
 

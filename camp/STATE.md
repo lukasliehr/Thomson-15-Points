@@ -20,8 +20,10 @@ read first. In short:
 
 **To continue** (on any machine set up by `HANDOFF.md`, Section 4; on the first machine as it is):
 
-    cd <camp> && setsid nohup nice -n 19 bash run/campaign.sh C20 10 15 > /dev/null 2>&1 < /dev/null &
-    cd <camp>/top && setsid nohup bash queue15.sh 2 > /dev/null 2>&1 < /dev/null &
+    setsid nohup nice -n 19 bash <camp>/run/campaign.sh C20 10 15 > /dev/null 2>&1 < /dev/null &
+    setsid nohup bash <camp>/top/queue15.sh 2 > /dev/null 2>&1 < /dev/null &
+
+(`<camp>` with its full path; each on a line of its own, not behind `cd … &&`: `HANDOFF.md`, Section 5.)
 
 The rest of this file is the state as it was written during the run (first machine: `worldstream`, folder
 `~/Extrapolation/N15/camp`); its commands with that name and folder are those of the first machine.
@@ -115,6 +117,40 @@ chosen point), so it pays where it excludes more than 35 % of the patterns: down
 With the gain of the try growing by about 0.002 a level, the limits in use (−0.0175 at 9, −0.02 at 10, −0.0225 at
 11, −0.025 at 12) are in the right place; the table of each level shows the same counts for the campaign itself.
 
+## The hand-over of 6 December
+
+**What was changed in the programs for it** (on 6 December, after the pause unless a time is given; the earlier
+files are in `bak-1206-before-move/` on the first machine and in the first commit of the repository):
+
+* `run/env.sh` finds the folder of the campaign from its own place and reads the machine's figures from
+  `run/site.sh` (`CPUSET`, `NTHREADS`, `BUDGET_GIB`, `PY`; not in git). `run/campaign.sh` ends the master at
+  `BUDGET_GIB`; `top/queue15.sh` takes its limits from it (budget less 2, less 1, less 14); `levels.conf` reckons the
+  pool (`NTHREADS − 2`) and the caps (budget less 20, 26 and 8) from the two figures. For the first machine every
+  setting comes out as before (`test/confdump.sh` before and after: no difference; `test/rc_test.sh`: the same
+  output).
+* `run/certall.py`: the folder from its own place; a solve whose certificate is there needs no kept solution any
+  more (a machine that received the certificates only). `top/onion15.py`, `top/gcover15.py`, `s1/py/common15.py`:
+  the study `s1` is found beside `camp`. `top/toplist.py`: the processes of the user who runs it (it named the user
+  of the first machine). `run/hook-level.sh` (11:03, before the pause): no error line when `cert/FAILED.txt` does
+  not exist.
+  `run/watch.sh`: server and folder from `N15_SERVER` and `N15_REMOTE`.
+* New: `run/site.sh.example`, `run/sitecheck.sh`, `run/certshards.sh`, `run/certcount.py`, `run/packcerts.sh`,
+  `test/reproduce.sh`, `test/confdump.sh`; the folder `env/`. (The tables `test/band.py`, `test/first4.py` and
+  `test/surv4.py` are of the same morning, written for the run.)
+* `src-a` and `src-b` were not touched (their checksums are as recorded).
+
+**What was tested** (first machine): a fresh clone from GitHub with the release unpacked passed the checks of
+`HANDOFF.md`, Section 4 (site check; base checks; 7,837 of 7,837 exclusions with a report; 35 cells and seven covers;
+recorded solves reproduced to the last digit; all 7,837 certificates checked again by the exact checker in 130
+seconds with 24 processes, none failed). Level 10 and the queue were started in that clone twice and stopped again
+(11:46 to 11:55 and 11:57 to 12:01); the folder was deleted afterwards. **Not tested:** the recipe of the
+interpreter in `env/`, any other machine, any other budget.
+
+**What stays on the first machine:** the folder `~/Extrapolation/N15` as it was at the pause, with the solver's
+solutions (`camp/sol`, 2.7 GB) and the certificates (`camp/cert`, 4.9 GB); the three packed parts of the release in
+`~/Extrapolation/N15/ship-1206/` (5.4 GB, the same bytes as on GitHub; they may be deleted). Nothing of the campaign
+runs there.
+
 ## How to look
 
     bash <camp>/run/status.sh                              (on the server; over ssh: ssh -o BatchMode=yes SERVER 'bash <camp>/run/status.sh')
@@ -133,9 +169,9 @@ cell as NOT EXCLUDED.
 | file `HOLD` after a level (`MAXKEPT[L]` of `levels.conf`: 3,760 states at level 9, which kept 2,749; 6,600 at level 10, twice what is expected) | the stop of `PLAN-FAST.md`: reckon the cost of the next level again from the rows of the last two levels (process-hours per kept state) before removing the file; tell whoever owns the budget |
 | file `ALARM` | read it and the end of `campaign.log`. Memory guard: the cap is lowered and the level restarted by itself. Stall or unexpected end: restarted up to three times. Audit not clean, or the candidate missing: nothing more is started; do not remove `HOLD` before the cause is found. A certificate that failed (`cert/FAILED.txt`): solve that pattern again with a tighter tolerance (`src-a/enum16solve.py KEY D 12 1e-10`); if it is in truth not excluded the level has to be repeated from the states that were dropped through it. Rename `ALARM` when it is dealt with. |
 | `toplist.py`: a cell NOT EXCLUDED | cut the interval of its own pair at the middle (two cells in place of one in `cells/cover.json`, same names with `-a`/`-b`), run the cover check, start the queue again; a cell that resists two cuts needs a thinner shell (a new radius in `onion15.py make`) |
-| the queue has ended (`top/logs/queue.log`: "queue done" or a memory event) | `cd top && setsid nohup bash queue15.sh 1 > /dev/null 2>&1 < /dev/null &` (after the enumeration: `RESERVED_GB=0 bash queue15.sh 4`) |
+| the queue has ended (`top/logs/queue.log`: "queue done" or a memory event) | `setsid nohup bash <camp>/top/queue15.sh 2 > /dev/null 2>&1 < /dev/null &` (after the enumeration: `RESERVED_GB=0` in front and as many cells at a time as the budget holds at 11 GB each; the queue does not start while `top/QSTOP` exists) |
 | level 15 has ended | the graphs of the kept states of level 15 with every point closed are the list `F₁₅`; each of them other than the candidate's needs a cover (the designs of `s1/NOTES.md` M17 for the saddle graphs; `covercheck15.py --graph`) |
-| the supervisor is not running although levels remain (`run/status.sh`: "supervisor: NOT running") | read the end of `enum/campaign-C20/campaign.log` for the reason, repair it, then start it again from the first open level: `cd <camp> && setsid nohup nice -n 19 bash run/campaign.sh C20 <level> 15 > /dev/null 2>&1 < /dev/null &` (over ssh: `ssh -n -f SERVER '…'`; it skips the levels that have a file `rec/C20/level-L<k>.json` and adopts a master that is running) |
+| the supervisor is not running although levels remain (`run/status.sh`: "supervisor: NOT running") | read the end of `enum/campaign-C20/campaign.log` for the reason, repair it, then start it again from the first open level: `setsid nohup nice -n 19 bash <camp>/run/campaign.sh C20 <level> 15 > /dev/null 2>&1 < /dev/null &` (it skips the levels that have a file `rec/C20/level-L<k>.json` and adopts a master that is running) |
 
 ## The stop of 22:35 (5 December)
 
