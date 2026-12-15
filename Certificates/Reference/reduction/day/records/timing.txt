@@ -1,0 +1,53 @@
+10    34/64 excluded. Mean 44.412 worker seconds per case. Exclusions by degree {6: 34}.
+11 earlier split    47/48 excluded. Mean 28.918 worker seconds per case. Exclusions by degree {2: 27, 4: 9, 6: 11}.
+11 link split    45/48 excluded. Mean 33.017 worker seconds per case. Exclusions by degree {2: 26, 4: 8, 6: 11}.
+12    49/49 excluded. Mean 55.876 worker seconds per case. Exclusions by degree {2: 30, 4: 6, 6: 13}.
+11 direct    62/64 excluded. Mean 26.337 worker seconds per case. Exclusions by degree {2: 39, 4: 11, 6: 12}.
+Single-level direct sample with no proposed child 41
+12 direct    1/1 excluded. Mean 2.007 worker seconds per case. Exclusions by degree {2: 1}.
+Direct 11, worker hours 114.03230721548096
+Hours for all of direct 11, varying the number of level-12 children per parent
+0 children at 24, 32, 56 effective workers 4.75 3.56 2.04
+0.25 children at 24, 32, 56 effective workers 7.27 5.45 3.12
+0.5 children at 24, 32, 56 effective workers 9.79 7.34 4.2
+1 children at 24, 32, 56 effective workers 14.83 11.12 6.36
+2 children at 24, 32, 56 effective workers 24.91 18.68 10.68
+11 refined    37/40 excluded. Mean 33.281 worker seconds per case. Exclusions by degree {2: 18, 4: 10, 6: 9}.
+Children by unresolved parent [0, 8, 49]
+Refined scenario, approximate worker hours at levels 11 and 12 112.8 269.9
+16 effective workers, nominal hours, then twice the level-12 work 23.92 40.79
+24 effective workers, nominal hours, then twice the level-12 work 15.95 27.2
+32 effective workers, nominal hours, then twice the level-12 work 11.96 20.4
+56 effective workers, nominal hours, then twice the level-12 work 6.84 11.66
+12 refined    57/57 excluded. Mean 21.591 worker seconds per case. Exclusions by degree {2: 36, 4: 17, 6: 4}.
+12 retained 0
+Refined pilot with measured child cost, worker hours 112.8 104.3
+16 effective workers, nominal hours, then twice the level-12 work 13.57 20.09
+24 effective workers, nominal hours, then twice the level-12 work 9.05 13.39
+32 effective workers, nominal hours, then twice the level-12 work 6.79 10.05
+56 effective workers, nominal hours, then twice the level-12 work 3.88 5.74
+Matched point of comparison (one case on each solver)
+D4  29.02 -> 9.72 seconds, 2.99x, 66.5% less time, RSS 542.0 -> 290.9 MiB
+D6  283.68 -> 44.05 seconds, 6.44x, 84.5% less time, RSS 2231.2 -> 914.5 MiB
+Raw children in the sampled families
+census 30 1083
+gcensus 30 857
+advance-census 28 763
+prune-census 28 635
+deep-census 28 518
+full11-census 28 607
+Scenarios only. Unmeasured levels 13-15 and the final geometric work are additional.
+gcensus scenario for 10-12, 1087 / 14556 / 14859 cases
+  16 effective workers  23.60 h, leaving 0.40 h of the day
+  24 effective workers  15.73 h, leaving 8.27 h of the day
+  32 effective workers  11.80 h, leaving 12.20 h of the day
+  56 effective workers  6.74 h, leaving 17.26 h of the day
+  worker hours by level 13.4 133.5 230.6
+  If level 12 doubles, 24 effective workers need 25.34 h.
+full11-census scenario for 10-12, 1087 / 10310 / 10524 cases
+  16 effective workers  16.96 h, leaving 7.04 h of the day
+  24 effective workers  11.30 h, leaving 12.70 h of the day
+  32 effective workers  8.48 h, leaving 15.52 h of the day
+  56 effective workers  4.84 h, leaving 19.16 h of the day
+  worker hours by level 13.4 94.6 163.3
+  If level 12 doubles, 24 effective workers need 18.11 h.

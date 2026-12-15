@@ -1,0 +1,118 @@
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+Checking H1
+0 scale 46 magnitude 160.4970802533381
+  subdivisions 3237 per-triple loss 0.0
+1 scale 46 magnitude 0.42526841598903786
+  subdivisions 1509 per-triple loss 0.0
+2 scale 46 magnitude 10.3206652374637
+  subdivisions 3081 per-triple loss 0.0
+3 scale 46 magnitude 0.014607793565360794
+  subdivisions 345 per-triple loss 0.0
+verified bound 80.67878944826009 multiplier 9161189493987/281474976710656
+PASS H1 excess over U in units of 1e-9 >= 8545333
+Checking N7
+0 scale 46 magnitude 31.169061371018913
+  subdivisions 1533 per-triple loss 0.0
+1 scale 46 magnitude 0.08663832226011436
+  subdivisions 2727 per-triple loss 0.0
+2 scale 46 magnitude 25.73529845573468
+  subdivisions 921 per-triple loss 0.0
+3 scale 46 magnitude 0.005334521840808293
+  subdivisions 223 per-triple loss 0.0
+verified bound 80.67399323436425 multiplier 1073889482587/140737488355328
+PASS N7 excess over U in units of 1e-9 >= 3749119
+Checking q34.json
+0 scale 46 magnitude 636.1460841022158
+  subdivisions 9541 per-triple loss 0.0
+1 scale 46 magnitude 0.4813659802938446
+  subdivisions 2489 per-triple loss 0.0
+2 scale 46 magnitude 462.9797305988741
+  subdivisions 101917 per-triple loss 0.0
+3 scale 46 magnitude 0.013546030143842813
+  subdivisions 505 per-triple loss 0.0
+Excluded (m,H,n4) [(34, 0, 7), (34, 1, 7)] excess in units of 1e-9 >= 2584161
+Checking q37.json
+0 scale 46 magnitude 1600.0898808702607
+  subdivisions 4103 per-triple loss 0.0
+1 scale 46 magnitude 1.1371792350802252
+  subdivisions 10125 per-triple loss 0.0
+2 scale 46 magnitude 1.9424166555145348
+  subdivisions 1967 per-triple loss 0.0
+3 scale 46 magnitude 0.006998822474358235
+  subdivisions 855 per-triple loss 0.0
+Excluded (m,H,n4) [(35, 0, 7), (36, 0, 7), (37, 0, 7), (37, 1, 7), (38, 0, 6), (38, 0, 7), (38, 1, 7), (39, 0, 6), (39, 1, 6), (40, 0, 5)] excess in units of 1e-9 >= 150867
+Checking q37b.json
+0 scale 46 magnitude 2056.1905041497216
+  subdivisions 10319 per-triple loss 0.0
+1 scale 46 magnitude 1.2165427595894585
+  subdivisions 9613 per-triple loss 0.0
+2 scale 46 magnitude 9.138345409072642
+  subdivisions 2107 per-triple loss 0.0
+3 scale 46 magnitude 0.00561305028378456
+  subdivisions 841 per-triple loss 0.0
+Excluded (m,H,n4) [(37, 0, 6), (39, 0, 5), (41, 0, 4)] excess in units of 1e-9 >= 151033
+Checking q38.json
+0 scale 46 magnitude 261.92342475650736
+  subdivisions 4013 per-triple loss 0.0
+1 scale 46 magnitude 0.11868269274157228
+  subdivisions 5159 per-triple loss 0.0
+2 scale 46 magnitude 3.0117657606777897
+  subdivisions 4729 per-triple loss 0.0
+3 scale 46 magnitude 0.014555257067527805
+  subdivisions 2835 per-triple loss 0.0
+Excluded (m,H,n4) [(35, 1, 7), (36, 1, 6), (36, 1, 7), (37, 1, 6), (38, 1, 5), (38, 1, 6), (39, 1, 5), (40, 1, 4), (40, 1, 5), (41, 1, 4), (42, 1, 3), (43, 1, 2)] excess in units of 1e-9 >= 400646
+Checking q39.json
+0 scale 46 magnitude 1329.4593244764876
+  subdivisions 8875 per-triple loss 0.0
+1 scale 46 magnitude 0.6837700598168794
+  subdivisions 6969 per-triple loss 0.0
+2 scale 46 magnitude 11.897452532223753
+  subdivisions 2767 per-triple loss 0.0
+3 scale 46 magnitude 0.005575677713721916
+  subdivisions 783 per-triple loss 0.0
+Excluded (m,H,n4) [(40, 0, 4), (42, 0, 3), (43, 0, 2)] excess in units of 1e-9 >= 146572
+Checking q43.json
+0 scale 46 magnitude 839.9671256262301
+  subdivisions 17187 per-triple loss 0.0
+1 scale 46 magnitude 0.5739301860966606
+  subdivisions 15325 per-triple loss 0.0
+2 scale 46 magnitude 28.10598488009728
+  subdivisions 3273 per-triple loss 0.0
+3 scale 46 magnitude 0.026102810802200338
+  subdivisions 4465 per-triple loss 0.0
+Excluded (m,H,n4) [(41, 1, 3), (42, 1, 1), (42, 1, 2), (43, 1, 0), (43, 1, 1), (44, 1, 0), (44, 1, 1)] excess in units of 1e-9 >= 468517
+Checking q44.json
+0 scale 46 magnitude 8738.356889428003
+  subdivisions 9211 per-triple loss 0.0
+1 scale 46 magnitude 0.6725140390527855
+  subdivisions 14203 per-triple loss 3.023284023129236e-08
+2 scale 46 magnitude 22.72641186279985
+  subdivisions 2131 per-triple loss 0.0
+3 scale 46 magnitude 0.004730466282097723
+  subdivisions 1369 per-triple loss 0.0
+Excluded (m,H,n4) [(44, 0, 0), (44, 0, 1)] excess in units of 1e-9 >= 995347
+H = 0
+m 34 possible n4 []
+m 35 possible n4 [5, 6]
+m 36 possible n4 [3, 4, 5, 6]
+m 37 possible n4 [1, 2, 3, 4, 5]
+m 38 possible n4 [0, 1, 2, 3, 4, 5]
+m 39 possible n4 [0, 1, 2, 3, 4]
+m 40 possible n4 [0, 1, 2, 3]
+m 41 possible n4 [0, 1, 2, 3]
+m 42 possible n4 [0, 1, 2]
+m 43 possible n4 [0, 1]
+m 44 possible n4 []
+H = 1
+m 34 possible n4 []
+m 35 possible n4 [5, 6]
+m 36 possible n4 [3, 4, 5]
+m 37 possible n4 [1, 2, 3, 4, 5]
+m 38 possible n4 [0, 1, 2, 3, 4]
+m 39 possible n4 [0, 1, 2, 3, 4]
+m 40 possible n4 [0, 1, 2, 3]
+m 41 possible n4 [0, 1, 2]
+m 42 possible n4 [0]
+m 43 possible n4 []
+m 44 possible n4 []
+PASS. Remaining integer triples 63

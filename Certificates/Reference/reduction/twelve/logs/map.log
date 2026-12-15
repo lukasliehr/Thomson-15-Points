@@ -1,0 +1,25 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+42 links from 41 premises. All degree seven links have a seven-cycle.
+31 possible complete links after exact exclusions.
+Tickets 87612 Shard 3 of 4 processed 31 patterns in 199.061 seconds
+Tickets 87612 Shard 0 of 4 processed 31 patterns in 209.841 seconds
+Tickets 87612 Shard 2 of 4 processed 31 patterns in 210.793 seconds
+Tickets 87612 Shard 1 of 4 processed 31 patterns in 216.968 seconds
+Read 305633, count failures 384, expansion failures 54517, remaining 250732
+Reverse map checks 250732
+Minimum maximum unmarked face size
+3 1052
+4 225686
+5 23712
+6 282
+Choices of diagonals and rotations up to global reversal
+1 250732
+Checked all 250732 complete keys in 225.4 s after compilation.

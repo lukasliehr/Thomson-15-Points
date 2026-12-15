@@ -1,0 +1,34 @@
+14 December 2026  Complete graph arithmetic replays from the packed files.
+
+Replays use cells12/check.py --only with the keys in each group.
+Each also invokes the 4/5, 701/1000 and no-common-contact interval checks.
+
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+g001-W verified   651375 leaves   depth 150   margin >= 9224e-12   115.84 s
+PASS 1 complete graph exclusions   651375 leaves   maximum depth 150   minimum margin >= 9224e-12
+
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+g006-W verified   56206 leaves   depth 138   margin >= 24407e-12   10.74 s
+g002-W verified   121471 leaves   depth 141   margin >= 373e-12   22.93 s
+g005-W verified   251210 leaves   depth 150   margin >= 843e-12   47.07 s
+PASS 3 complete graph exclusions   428887 leaves   maximum depth 150   minimum margin >= 373e-12
+
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+g003-W verified   292607 leaves   depth 152   margin >= 6980e-12   54.19 s
+PASS 1 complete graph exclusions   292607 leaves   maximum depth 152   minimum margin >= 6980e-12
+
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+g004-W verified   195124 leaves   depth 143   margin >= 836e-12   36.39 s
+PASS 1 complete graph exclusions   195124 leaves   maximum depth 143   minimum margin >= 836e-12
+
+Compression, bytes before and after the round-trip byte comparisons
+g001-W.tree.gz, round trip verified, 377929489 -> 227726516 bytes
+g006-W.tree.gz, round trip verified, 32628883 -> 19634041 bytes
+g002-W.tree.gz, round trip verified, 70541186 -> 42411968 bytes
+g005-W.tree.gz, round trip verified, 145659187 -> 87625034 bytes
+g003-W.tree.gz, round trip verified, 169688635 -> 102292698 bytes
+g004-W.tree.gz, round trip verified, 112960126 -> 67786452 bytes
+
+Total verified leaves  1567993
+Total original gzip bytes  909407506
+Total delta bytes  547476709

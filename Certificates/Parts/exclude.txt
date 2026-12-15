@@ -1,0 +1,14 @@
+/Certificates/Reference/reduction/cells12/trees/g001-W.tree.delta
+/Certificates/Reference/reduction/cells12/trees/g003-W.tree.delta
+/Certificates/Reference/reduction/cells12/trees/g005-W.tree.delta
+/Certificates/Reference/reduction/twelve/k-trees/fast-K-p0_4-hi.tree.delta
+/Certificates/Reference/reduction/twelve/k-trees/fast-K-p0_8-hi.tree.delta
+/Certificates/Reference/reduction/twelve/k-trees/fast-K-p1_3-lo.tree.delta
+/Certificates/Reference/reduction/twelve/k-trees/fast-K-p1_6-hi.tree.delta
+/Certificates/Reference/reduction/twelve/k-trees/fast-K-p1_7-lo.tree.delta
+/Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p0_3-lo.tree.delta
+/Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p1_2-hi-near.tree.delta
+/Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p3_6-lo-near.tree.delta
+/Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p3_7-hi.tree.delta
+/Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p3_7-lo.tree.delta
+/Certificates/Reference/reduction/twelve/zonal/additional.gz

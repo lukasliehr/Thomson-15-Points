@@ -1,0 +1,120 @@
+N15 verification record, 14 December 2026. All figures below are outputs, not proof inputs except the catalogue digest.
+Local and Worldstream SHA256 values agree
+8a0c05d42d23bdf7fd200e9336ee4127771234b77fe71103d1e22d7df53fa96b  camp/rec/solves.jsonl
+3bef06c3ffa64e29ff996b15da5734f125512fa75f81bbc1eb62890bef19e058  camp/exact/check16.py
+Worldstream release, replay.py (all original exclusions)
+7837 exclusions, gmpy2.mpq 2.3.2, 6 workers
+500 checked 13.4 s
+1000 checked 25.7 s
+1500 checked 51.9 s
+2000 checked 75.2 s
+2500 checked 87.2 s
+3000 checked 99.5 s
+3500 checked 110.5 s
+4000 checked 133.2 s
+4500 checked 159.0 s
+5000 checked 184.4 s
+5500 checked 210.0 s
+6000 checked 237.5 s
+6500 checked 249.6 s
+7000 checked 260.0 s
+7500 checked 273.1 s
+7837 exact exclusions checked. Minimum margin >= 0.000096307277237 at ('4', '10.0000000111.100c62d062829080334a31e0').
+SHA256 over degree, key and certificate SHA256 in input order edbc149034897145a1c7048d9cd85bc22fef1bd41503b7d4e2eaff26e47682cc
+Worldstream original final cells, check16.py --plain --target 80670244115/1000000000 --cfg
+Name, SHA256 of configuration file, certified lower bound minus target rounded down
+g001-box 0fdac35d4d87abea159c053be1184ef2bfc3cc3ae6e8d6b571a22f1b6518d216 0.001698884992684848
+g002-box acda1464f6ed772d190683beffc150603154050b310c84590002d5d886f30237 0.001060944828852868
+g003-box 04b2b733e81ed8bccd866113f671233ae975f71d80f971c969dd67b61731bdce 0.001828944999026201
+g004-box 27d8a5c8a76ea37a5a69ed94c70f350c2d89b5ccda8fbd0cdf9b520d6621d19f 0.001614533798962114
+g005-box f5c2ebdcac979021b2e707172a9bd67b899c17eaf4e5feac3c6962807af341d3 0.001793720416119860
+g006-box 0fa93a8e6064538b297a0ff4bf5fc20ff690ea670cccb8f0a3ff04bb084054bf 0.001796270374891863
+k15-in-p0_4-hi 052e5a3b5d3afdfdf8a520aaf6344f6f2f29e16ec64d4c91d4fafa14bf6a1319 0.001353724267485774
+k15-in-p0_4-lo 123577ebbbbfe9b17a3a4c6ad87b274ee26dbb4dedb85104b0985d31fb40a57f 0.001063578038140529
+k15-in-p0_5-hi 83a3a81dd8e6745232089495aae7d47db4eba22c61833c3d33a1402334e642a0 0.000952516751915053
+k15-in-p0_5-lo 04e5bb414e486107195e4109e5b77bb31f1df4beb7cf3ac922fbfe78d1b5f03e 0.000516103895852182
+k15-in-p0_8-hi cb740c7eeafa2491aacecd7df949e34c0cd60a6706e8c99b79417c7e43208ed9 0.001149353939636936
+k15-in-p0_8-lo e9f6f7866c9708b632d62c15566eb903bd360b1cfb249d332b225801e212c1ab 0.000801631417092921
+k15-in-p1_10-hi d939dbb80266b57bfde70f306ed0e1da17eff562760135a306602a355338ee58 0.000968159954280195
+k15-in-p1_10-lo cfffec07f35221319a9e2ebc18ef05231e6ee5b85a546b33acde1630127f442b 0.000663868733712482
+k15-in-p1_13-hi f29c5aeffac700ab397eab90081b3a98bfe37398025e6cafde40cf738c6ff9fa 0.001085972003868576
+k15-in-p1_14-hi e7f88e970101335d5c861cc8dba803f05c14e165ee74da6fba533e4a981c4ecb 0.000925126018574397
+k15-in-p1_14-lo 0636226857e274264c41d2c69ff8bd36efca649ba3bdcc3210414e292e6bab2d 0.001211820258407967
+k15-in-p1_2-hi e20fb40d0da76e67e8ab52d7ad4e0877b28398adca1f525db66c60ff62befb26 0.001276239792849874
+k15-in-p1_2-lo 0fd31f2fc6b3e052c529589dc84aaecaa43e69758b7caf5cbbcc40c740f4fe3b 0.001071611007131573
+k15-in-p1_3-hi ee2ff47b7ca4d103aa3d53fc083e4ce20ddffcda799dacf719882498a35be282 0.000454122460917722
+k15-in-p1_3-lo 123ed9deb8b466f57efc3762913609adf090fce951995b555d7a24bd1c77c609 0.000681803549222723
+k15-in-p1_4-hi 98dd8df4c07ef268646f06211918a8090db4d32f2a61d103ad925c470f41d671 0.000790199295203497
+k15-in-p1_4-lo c206a1dc4274bd58a809d79de15935848bcf0a27486e3586ad4bb757c81adf2e 0.000916883107816010
+k15-in-p3_11-hi 38923c525c9b2551272a9b95d1fc5174ee7c33034bff14b56166fc648e2bf956 0.000980815120116254
+k15-in-p3_6-lo cc35fdfa5ffae22830988d3f0b36d6112e1924bb6fd9deed097dc6a34ef23e18 0.001379038391704506
+k15-slab-b075_100-p0_1-lo 77087c45214ddca261311b4b5866656dedd1f75bba513f4427538af5b7081e39 0.000756162064682516
+k15-slab-b075_100-p0_4-lo 15f70a5e6f09a270390a0b03623558c536c3c247dab045cac867b74ec9afad02 0.001505985528965298
+k15-slab-b075_100-p0_8-lo dad326ec52f510c461fdbe9ab3ca133ab66bc8a82badb76b8d5b925f886b40ac 0.001114377506773266
+k15-slab-b075_100-p1_2-lo 4bf16359a5a2e4d1cb38ee78d31bb4941cf1a347fac955b6430ad404334271bb 0.001529707800503049
+k15-slab-b075_100-p1_3-hi 2c352edc927d0a4110d32eb7b7e8a5dc400a71dba367cee6aa01fba08449ac0c 0.000673795400876721
+k15-slab-b075_100-p1_4-hi 2dd1a8f653dc9f2fe93c62c9d57523649ab216d05ebdda19a3f75cc42fffbb57 0.001185337315674162
+k15-slab-b075_100-p1_4-lo b58127649fc4c51b04c0a1a0a02224b9312c5d3cfce84be7570b1f1f6ac99291 0.001284069379408540
+k15-slab-b075_100-p3_4-hi c07c6e4f8ad97d52d46e9ef60371ce31240e5dd2f8c169be7fdb1f2ecd0c1319 0.001189005594274187
+k15-slab-b100_150-p0_1-lo bd53b5a9e532e1ea98faa483de95ba53beb684c9caadeeacec3137e1cf82c062 0.001151652293291500
+k15-slab-b100_150-p1_3-hi 6b5352d65e7aaab52c627e5c2735b5dc150f611d868cd827556a3eaf6c4f201a 0.001032542697001286
+Local reduced proof SHA256
+ab5dddc0ba5bb451e017ac2485054de18704c6753e718e63c3d27f81f1894556  reduction/graph.txt.gz
+21d9a3845c47da614d4c76bdc3afb8183db95a05962372303de28f54d494032e  reduction/frontier.txt
+cb2416077f1c4f2b3c3d56fbdc31afe60c5bc5391d803554f0c5b121980583aa  reduction/pending-cells.txt
+Local check_all.py after rounding external graph examples and four core cells, without the release
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Uniform bounds verified. R > 4.9 Id and Q + 128 pi > 0.014 Id.
+Symmetry checked. The local minimizer has exactly six symmetries, all proper (D3).
+Reference energy, interior and gradient (< 1e-16) verified.
+LOCAL ARITHMETIC VERIFIED. See LOCAL.md for the analytic implication.
+i6-near-th+200-b100-e030-c0030.plain.cert.json.gz   B >= 80.670233929461753
+Confinement verified on all 105 pairs. Each deviation is < 0.0583. The distance to the nearest inner face is >= 0.0599.
+y6-top-d100-e030-torn-1_10-2_5.cert.json.gz   B >= 80.673660647224127
+d4-torn-p1_10-q1_14.cert.json.gz   B >= 80.671266906006325
+d4-torn-p1_10-q5_9.cert.json.gz   B >= 80.670702856060411
+d4-torn-p5_9-q2_5.cert.json.gz   B >= 80.670526129508245
+k15-torn-p5_9-q1_10.cert.json.gz   B >= 80.671159452550186
+common denominator of all interval ends: 10000
+(1) the last box is W at theta = 1/5, top = 4/5: True; the graph has 39 edges, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6], 12 automorphisms
+    5 nested boxes, each mapped to itself by every automorphism: True
+    102 cells in the list, 699 different images
+(2) layer 1 (k15-hull-b100.json -> k15-hull-b150.json): 198 boxes A(j, p, side)
+(2) layer 2 (k15-hull-b150.json -> k15-hull-b200.json): 195 boxes A(j, p, side)
+(2) layer 3 (k15-hull-b200.json -> k15-hull-b300.json): 153 boxes A(j, p, side)
+(2) layer 4 (k15-hull-b300.json -> k15-K.json): 123 boxes A(j, p, side)
+(3) the near cell cuts 6 pairs (the swapped pairs); its images are 2 boxes
+    30 boxes V(p, q)
+cells of the list that were needed: 102; not needed: 0
+COVER VERIFIED: W is contained in the union of the images of the near cell and of the cells of the list
+CORE VERIFIED. At E <= 80.670244115 the entire 0.10 hull reduces to the inner box up to relabelling. The 97 outer energy checks are separate.
+New exact exclusion 10.0000000111.1b8d40e0228190a0372a99ca margin >= 0.006917868548519
+New exact exclusion 10.0000000111.5899484a2a0d8cc033ab91d0 margin >= 0.011512850833137
+New exact exclusion 10.0000000111.a941262852130160b5cb89a8 margin >= 0.007797177823892
+Conditional graph cover verified. 34815 lines, 30995 splits, 2833796 extensions, 2864780 checked injections.
+Release exclusions by degree {'4': 944, '6': 1573}. All linked to the frozen manifest. 3 additional exact exclusions.
+Release certificates were not replayed here. Use --full with the release.
+Unresolved patterns by size {10: 1300}.
+1300 unresolved patterns. 280 have a recorded degree-four result, 1020 have none.
+Any 15-vertex graph contains a listed exclusion or a frontier pattern.
+g001 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+g002 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+g003 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+g004 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+g005 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+g006 COVER VERIFIED: the cell of the graph is contained in the union of the images of the cells of the list
+The eight previously certified outer/other cells were not replayed here.
+Checks complete. Global localization remains open. See frontier.txt and pending-cells.txt.
+Local compare.py
+Original C20 after loading all exclusions 9694 open, 7313 without degree four.
+Current 1300 open, 1020 without degree four.
+Common patterns 964
+k15-K 1 matches
+g001-W 5 matches
+g002-W 2 matches
+g003-W 3 matches
+g004-W 3 matches
+g005-W 4 matches
+g006-W 2 matches
+Common to all seven ['10.0000000011.39198a70750a8464360b69ac']
+Compressed exclusion bytes in release, full and selected 5182295690 1975472409

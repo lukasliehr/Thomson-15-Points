@@ -1,0 +1,183 @@
+"""Encode all order-dependent cuts as packed programs on ordinary chord boxes."""
+from dataclasses import dataclass
+import argparse
+import tempfile
+
+import ordered as o
+from ordered import b
+
+
+@dataclass(slots=True)
+class Trace:
+    r: int
+    count: int
+    word: int = 0
+    depth: int = 0
+    splits: int = 0
+    trims: int = 0
+    parts: tuple = ()
+
+
+class Scan(o.Reader):
+    def price(self,raw,cuts):
+        return None
+
+
+class Compiler:
+    def __init__(self,n):
+        self.n = n
+        self.reader = Scan(n,self)
+        self.model = f"OGrid.model{n}"
+        self.nodes = 0
+        self.traces = []
+
+    def leaf(self,r,data):
+        return Trace(r,1)
+
+    def empty(self,r,g):
+        raise ValueError("the five archives have no empty branches")
+
+    def trim(self,r,g,c,left,t):
+        if t.parts:
+            return Trace(r,t.count,parts=(t,))
+        token = (int(left)<<11) | (g<<7) | (c<<2)
+        return Trace(r,t.count,(t.word<<12) | token,t.depth+1,t.splits,t.trims+1)
+
+    def split(self,r,p,c,common,gs,a,d):
+        count = a.count + d.count
+        if gs or a.parts or d.parts:
+            return Trace(r,count,parts=(d,a) if gs and not common else (a,d))
+        if not (a.word or d.word):
+            # A maximal ordinary region needs just one Closed proposition.
+            return Trace(r,count)
+        i,j = o.EDGE[p]
+        token = (j<<11) | (i<<7) | (c<<2)
+        if not d.word:
+            w = (a.word<<15) | token | 1
+        elif not a.word:
+            w = (d.word<<15) | token | 2
+        else:
+            width = a.word.bit_length()
+            assert width < (1<<23)
+            w = (((d.word<<width) | a.word)<<38) | (width<<15) | token | 3
+        return Trace(r,count,w,1+max(a.depth,d.depth),a.splits+d.splits+1,a.trims+d.trims)
+
+    def visit(self,t):
+        if not t.parts:
+            if t.count <= o.TINY:
+                return None
+            self.traces.append(t)
+            return len(self.traces)-1
+        ps = [self.visit(v) for v in t.parts]
+        i = self.nodes
+        self.nodes += 1
+        return (i,*ps)
+
+    def run(self):
+        tree = self.reader.run()
+        self.plan = self.visit(tree)
+        print("TAPE",self.n,"programs",len(self.traces),"splits",sum(t.splits for t in self.traces),
+              "trims",sum(t.trims for t in self.traces),"bits",sum(t.word.bit_length() for t in self.traces),
+              "largest",max(t.word.bit_length() for t in self.traces),
+              "depth",max(t.depth for t in self.traces),flush=True)
+
+
+# Avoid large transient caches while reducing a single proposition.
+LIMIT = 96000
+
+
+class Emit:
+    def __init__(self,c):
+        self.c = c
+        self.n = c.n
+        self.stages = 0
+        self.tokens = 0
+        self.out = []
+        self.axis = o.b.INDEX[o.spec(self.n)[1]]
+        self.high = o.spec(self.n)[2]
+
+    def step(self,r,w,depth):
+        region = o.region(r)
+        if w.bit_length() <= LIMIT:
+            expr = f".tape {self.c.model} {region} {depth} {b.lit(w)} (by decide +kernel)"
+            self.tokens += 1
+        else:
+            assert depth > 0
+            op,cut = w & 3,(w>>2) & 31
+            if op == 0:
+                g,left = (w>>7)&15,bool((w>>11)&1)
+                p = self.axis if left == self.high else o.ACTIONS[g][self.axis]
+                child = self.step(o.replace(r,p,left,cut),w>>12,depth-1)
+                expr = f".trim {region} {g} {cut} {o.boolean(left)} (by decide +kernel) {child}"
+            else:
+                i,j = (w>>7)&15,(w>>11)&15
+                if op == 3:
+                    width = (w>>15)&8388607
+                    x,y = (w>>38)&((1<<width)-1),w>>(38+width)
+                else:
+                    x,y = (w>>15,0) if op == 1 else (0,w>>15)
+                a,d = o.b.subrange(r,i,j,cut)
+                left = self.step(a,x,depth-1)
+                right = self.step(d,y,depth-1)
+                expr = f".split {region} {i} {j} {cut} (by decide) {left} {right}"
+        name = f"cut{self.stages}"
+        self.stages += 1
+        self.out.append(f"def {name} : Reduction (Solved {self.c.model} {region}) :=\n  {expr}\n")
+        return name
+
+    def visit(self,plan):
+        if plan is None:
+            return ".unit"
+        if isinstance(plan,int):
+            t = self.c.traces[plan]
+            return self.step(t.r,t.word,t.depth)
+        i,*branches = plan
+        kids = [self.visit(x) for x in branches]
+        name = f"node{i}"
+        expr = kids[0] if len(kids) == 1 else f".both {kids[0]} {kids[1]}"
+        self.out.append(f"def {name} : Reduction OrderFronts{self.n}.{name}.requests := {expr}\n")
+        return name
+
+    def write(self):
+        target = self.visit(self.c.plan)
+        n = self.n
+        text = f"""module
+public import Certificates.Zonal.OrderFronts.F{n}
+public import N15.Zonal.OrderTapeProof
+import CAPNumeral.Hex
+
+/-! All ordered cuts below symmetry nodes for {self.c.reader.name}.
+Generated by scripts/zonal/tape.py. -/
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.OrderCuts{n}
+open Order Order.Tape
+
+"""
+        text += "".join(self.out)
+        text += f"def root : Reduction OrderFronts{n}.root.requests := {target}\n"
+        text += f"end N15.Zonal.OrderCuts{n}\n"
+        folder = o.Z / 'OrderCuts'
+        folder.mkdir(exist_ok=True)
+        path = folder / f"C{n}.lean"
+        path.write_text(text)
+        print("CUTS",n,"terms",self.stages,"tapes",self.tokens,"bytes",path.stat().st_size,flush=True)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--case",type=int,choices=range(5))
+    a = p.parse_args()
+    assert __debug__
+    with tempfile.TemporaryDirectory() as tmp:
+        b.prepare(tmp)
+        for i in [a.case] if a.case is not None else range(5):
+            c = Compiler(i)
+            c.run()
+            Emit(c).write()
+
+
+if __name__ == "__main__":
+    main()

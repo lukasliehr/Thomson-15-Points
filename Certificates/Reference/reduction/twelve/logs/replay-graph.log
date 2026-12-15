@@ -1,0 +1,170 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+Five independent neighbours impossible by azimuths. 40 local cone witnesses, three further link exclusions and 27 indexed exclusions.
+N = 15, degree 11, E_upper = 16134048823/200000000 = 80.670244115000, top = 4/5, u_end = 253/400
+(1) h_k >= 0 for k = 1..11: True
+    Lambda_0 = 80.580627345, beta = E_upper - Lambda_0 = 0.089616770
+(2) q(u) = 1 - u h(1 - u^2/2) >= 0 on [0, 2]: True  (11 pieces, depth 6, least Bernstein coefficient 7.767e-06)
+(3) u_end^2 >= 2 - 2 top and beta > 0: True;  q(u) - beta u > 0 on [0, u_end]: True  (1 pieces, depth 0, least Bernstein coefficient 5.519e-03)
+    at u_end (t = 0.799972): s - beta = 0.008726
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+cross
+Degree 11 minorant, 23 pieces.
+22 Bernstein layers and 342 rectangles.
+11 Bernstein layers and 11 rectangles.
+inside
+Degree 11 minorant, 19 pieces.
+22 Bernstein layers and 355 rectangles.
+11 Bernstein layers and 11 rectangles.
+Four-point comparisons verified by rational elimination.
+Stationarity and E <= U imply empty contact triangles and a K4 at every crossing.
+Geometric premises verified, conditional on the separate K5 energy bound. {}
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+raw bound 80.68193670018252 d 3
+011 scale 46 magnitude 3.9074145840168057
+  nodes 473   cost 0.0
+012 scale 46 magnitude 3.099809506100897
+  nodes 117   cost 0.0
+022 scale 46 magnitude 38.91375256847975
+  nodes 1457   cost 0.0
+111 scale 46 magnitude 27.442722077763534
+  nodes 177   cost 0.0
+112 scale 46 magnitude 27.429138879802707
+  nodes 1959   cost 0.0
+122 scale 46 magnitude 27.42887531976872
+  nodes 5407   cost 0.0
+222 scale 46 magnitude 27.429171259516565
+  nodes 7655   cost 0.0
+verified bound 80.68193670018252 nodes 17245
+PASS  case 3 excluded, excess in units of 1e-9 >= 11692585
+raw bound 80.68201117686912
+0 scale 46 magnitude 195.53692985396998
+nodes 3081 possible loss per 455 0.0
+1 scale 46 magnitude 0.1413515828073315
+nodes 3631 possible loss per 455 0.0
+2 scale 46 magnitude 5.41002597868723
+nodes 407 possible loss per 455 0.0
+3 scale 46 magnitude 0.007697021553511263
+nodes 137 possible loss per 455 0.0
+verified bound 80.68201117686912
+PASS  at least 34 contacts, excess in units of 1e-9 >= 1767061
+raw bound 80.67401849558051
+0 scale 46 magnitude 7435.404625046876
+nodes 1423 possible loss per 455 0.0
+1 scale 46 magnitude 0.7163833211294985
+nodes 10821 possible loss per 455 0.0
+2 scale 46 magnitude 167.53130261247816
+nodes 2491 possible loss per 455 0.0
+3 scale 46 magnitude 0.008533254286405167
+nodes 349 possible loss per 455 0.0
+verified bound 80.67401849558051
+PASS  at most 44 contacts, excess in units of 1e-9 >= 3774380
+Crossed quadrilateral, minimum Bernstein coefficient 3521/8000000
+0 scale 46 magnitude 158.6370693299893
+nodes 24605 possible loss per 455 0.0
+1 scale 46 magnitude 0.15085208744845602
+nodes 11449 possible loss per 455 0.0
+2 scale 46 magnitude 3.1457476251295873
+nodes 8405 possible loss per 455 0.0
+3 scale 46 magnitude 0.03439477089712284
+nodes 49 possible loss per 455 0.0
+4 scale 46 magnitude 0.029456011782698965
+nodes 163 possible loss per 455 0.0
+verified bound 80.67496824022173
+PASS  T-3q >= 14, excess in units of 1e-9 >= 4724125
+raw bound 80.67036861600266 d 7 eps 7.348101687374329e-07
+011001 scale 46 magnitude 0.07951921011969887
+  nodes 16819   cost 2.7999999929306796e-05
+011002 scale 46 magnitude 0.49183127581687813
+  nodes 8221   cost 2.7999999929306796e-05
+011003 scale 46 magnitude 0.4572215143487881
+  nodes 10899   cost 1.3531993516835428e-06
+012000 scale 46 magnitude 1.570961683818922
+  nodes 8441   cost 9.47563410136354e-06
+022000 scale 46 magnitude 103.3767349426017
+  nodes 21219   cost 4.846730419671985e-06
+111112 scale 46 magnitude 1.3211651371759672
+  nodes 505   cost 0.0
+111123 scale 46 magnitude 1.3378444948274932
+  nodes 1667   cost 0.0
+111133 scale 46 magnitude 0.08663578560292251
+  nodes 305   cost 0.0
+111223 scale 46 magnitude 79.35210007829734
+  nodes 479   cost 0.0
+112100 scale 46 magnitude 1.3382643169623947
+  nodes 2149   cost 0.0
+112200 scale 46 magnitude 79.31598095161206
+  nodes 2149   cost 0.0
+112300 scale 46 magnitude 79.31537446768719
+  nodes 2833   cost 0.0
+122000 scale 46 magnitude 79.31562455708553
+  nodes 5597   cost 0.0
+222000 scale 46 magnitude 79.31533443495998
+  nodes 4261   cost 0.0
+verified bound 80.67029694043893 nodes 85544
+PASS  case 7 excluded, excess in units of 1e-9 >= 52825
+cut4-2-D10  E - U >= 0.002026662605055
+cut4-3-D10  E - U >= 0.046158317992055
+cut4-4-D10  E - U >= 0.069816199629637
+cut4-5-D10  E - U >= 0.084609993658901
+Every set of 2 through 9 vertices has at least five external neighbours.
+70 local graph certificates checked. Smallest margin >= 0.000457010464127.
+PASS. All map and interval premises checked in 60.4 s.
+premises.py passed in 60 seconds
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+Tickets 87612 Shard 3 of 6 processed 31 patterns in 134.11 seconds
+Tickets 87612 Shard 2 of 6 processed 31 patterns in 139.954 seconds
+Tickets 87612 Shard 4 of 6 processed 31 patterns in 144.082 seconds
+Tickets 87612 Shard 5 of 6 processed 31 patterns in 146.514 seconds
+Tickets 87612 Shard 1 of 6 processed 31 patterns in 152.154 seconds
+Tickets 87612 Shard 0 of 6 processed 31 patterns in 154.821 seconds
+Read 305633, count failures 384, expansion failures 54517, remaining 250732
+Reverse map checks 250732
+Minimum maximum unmarked face size
+3 1052
+4 225686
+5 23712
+6 282
+Choices of diagonals and rotations up to global reversal
+1 250732
+Checked all 250732 complete keys in 161.4 s after compilation.
+maps.py passed in 169 seconds
+Independent coefficients matched 10368 at depth 4
+PASS  reference arithmetic for full and restricted intervals
+Independent coefficients matched 20736 at depth 5
+PASS  reference arithmetic for full and restricted intervals
+zonal/audit.py passed in 3 seconds
+All seven relabellings verified on their 105 pair decisions.
+fast.gz cumulative 99696 lowest bound, rounded down in units of 1e-12 80670254842521
+additional.gz cumulative 249059 lowest bound, rounded down in units of 1e-12 80670254842521
+29006 leaves
+1564 graphs with 29127 leaves, maximum depth 47. Least strict margin in units of 1e-12 >= 18973. 102 left.
+44782 leaves
+45420 leaves
+48560 leaves
+44056 leaves
+53837 leaves
+52514 leaves
+15696 leaves
+102 graphs with 304865 leaves, maximum depth 82. Least strict margin in units of 1e-12 >= 21429. 0 left.
+PASS. Given the graph cover and stationary intervals, 250725 graph energies exceed U. Only seven study graphs remain.
+zonal/finish.py passed in 96 seconds
+GRAPH REDUCTION PASSED in 328 seconds. Only the seven study graphs remain.

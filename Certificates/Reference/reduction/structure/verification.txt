@@ -1,0 +1,94 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+42 links from 41 premises. All degree seven links have a seven-cycle.
+raw bound 80.68193670018252 d 3
+011 scale 46 magnitude 3.9074145840168057
+  nodes 473   cost 0.0
+012 scale 46 magnitude 3.099809506100897
+  nodes 117   cost 0.0
+022 scale 46 magnitude 38.91375256847975
+  nodes 1457   cost 0.0
+111 scale 46 magnitude 27.442722077763534
+  nodes 177   cost 0.0
+112 scale 46 magnitude 27.429138879802707
+  nodes 1959   cost 0.0
+122 scale 46 magnitude 27.42887531976872
+  nodes 5407   cost 0.0
+222 scale 46 magnitude 27.429171259516565
+  nodes 7655   cost 0.0
+verified bound 80.68193670018252 nodes 17245
+PASS  case 3 excluded, excess in units of 1e-9 >= 11692585
+raw bound 80.68201117686912
+0 scale 46 magnitude 195.53692985396998
+nodes 3081 possible loss per 455 0.0
+1 scale 46 magnitude 0.1413515828073315
+nodes 3631 possible loss per 455 0.0
+2 scale 46 magnitude 5.41002597868723
+nodes 407 possible loss per 455 0.0
+3 scale 46 magnitude 0.007697021553511263
+nodes 137 possible loss per 455 0.0
+verified bound 80.68201117686912
+PASS  at least 34 contacts, excess in units of 1e-9 >= 1767061
+raw bound 80.67401849558051
+0 scale 46 magnitude 7435.404625046876
+nodes 1423 possible loss per 455 0.0
+1 scale 46 magnitude 0.7163833211294985
+nodes 10821 possible loss per 455 0.0
+2 scale 46 magnitude 167.53130261247816
+nodes 2491 possible loss per 455 0.0
+3 scale 46 magnitude 0.008533254286405167
+nodes 349 possible loss per 455 0.0
+verified bound 80.67401849558051
+PASS  at most 44 contacts, excess in units of 1e-9 >= 3774380
+Crossed quadrilateral, minimum Bernstein coefficient 3521/8000000
+0 scale 46 magnitude 158.6370693299893
+nodes 24605 possible loss per 455 0.0
+1 scale 46 magnitude 0.15085208744845602
+nodes 11449 possible loss per 455 0.0
+2 scale 46 magnitude 3.1457476251295873
+nodes 8405 possible loss per 455 0.0
+3 scale 46 magnitude 0.03439477089712284
+nodes 49 possible loss per 455 0.0
+4 scale 46 magnitude 0.029456011782698965
+nodes 163 possible loss per 455 0.0
+verified bound 80.67496824022173
+PASS  T-3q >= 14, excess in units of 1e-9 >= 4724125
+raw bound 80.67036861600266 d 7 eps 7.348101687374329e-07
+011001 scale 46 magnitude 0.07951921011969887
+  nodes 16819   cost 2.7999999929306796e-05
+011002 scale 46 magnitude 0.49183127581687813
+  nodes 8221   cost 2.7999999929306796e-05
+011003 scale 46 magnitude 0.4572215143487881
+  nodes 10899   cost 1.3531993516835428e-06
+012000 scale 46 magnitude 1.570961683818922
+  nodes 8441   cost 9.47563410136354e-06
+022000 scale 46 magnitude 103.3767349426017
+  nodes 21219   cost 4.846730419671985e-06
+111112 scale 46 magnitude 1.3211651371759672
+  nodes 505   cost 0.0
+111123 scale 46 magnitude 1.3378444948274932
+  nodes 1667   cost 0.0
+111133 scale 46 magnitude 0.08663578560292251
+  nodes 305   cost 0.0
+111223 scale 46 magnitude 79.35210007829734
+  nodes 479   cost 0.0
+112100 scale 46 magnitude 1.3382643169623947
+  nodes 2149   cost 0.0
+112200 scale 46 magnitude 79.31598095161206
+  nodes 2149   cost 0.0
+112300 scale 46 magnitude 79.31537446768719
+  nodes 2833   cost 0.0
+122000 scale 46 magnitude 79.31562455708553
+  nodes 5597   cost 0.0
+222000 scale 46 magnitude 79.31533443495998
+  nodes 4261   cost 0.0
+verified bound 80.67029694043893 nodes 85544
+PASS  case 7 excluded, excess in units of 1e-9 >= 52825
+Conditional graph restrictions verified. See README.md for the stationary premises.

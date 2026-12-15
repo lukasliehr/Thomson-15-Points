@@ -1,0 +1,14 @@
+All seven relabellings verified on their 105 pair decisions.
+fast.gz cumulative 99696 lowest bound, rounded down in units of 1e-12 80670254842521
+additional.gz cumulative 249059 lowest bound, rounded down in units of 1e-12 80670254842521
+29006 leaves
+1564 graphs with 29127 leaves, maximum depth 47. Least strict margin in units of 1e-12 >= 18973. 102 left.
+44782 leaves
+45420 leaves
+48560 leaves
+44056 leaves
+53837 leaves
+52514 leaves
+15696 leaves
+102 graphs with 304865 leaves, maximum depth 82. Least strict margin in units of 1e-12 >= 21429. 0 left.
+PASS. Given the graph cover and stationary intervals, 250725 graph energies exceed U. Only seven study graphs remain.

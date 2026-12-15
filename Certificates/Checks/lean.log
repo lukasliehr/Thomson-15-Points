@@ -1,0 +1,110 @@
+Thomson15.thomson_15_candidate : Thomson15.CandidateBranch
+Thomson15.thomson_15_bounds : Thomson15.Bounds
+Thomson15.thomson_15_restrictions {X : Thomson15.Configuration} (h : Thomson15.IsConfiguration X)
+  (m : ∀ (Y : Thomson15.Configuration), Thomson15.IsConfiguration Y → Thomson15.E X ≤ Thomson15.E Y) :
+  N15.Restrictions X
+Thomson15.thomson_15_of_localization (loc : N15.Localization) : Thomson15.Solution
+Thomson15.thomson_15_of_completion {cs : List N15.Zonal.Chunk} (h : N15.Completion cs) : Thomson15.Solution
+Thomson15.thomson_15_of_finite {cs : List N15.Zonal.Chunk} (checked : N15.Zonal.Collection N15.Zonal.grid [] cs)
+  (enumeration : N15.FiniteCoverage cs) (ordinary : N15.Zonal.KGrid.Roots) (ordered : N15.Zonal.Order.Ordinary)
+  (other : N15.Zonal.Last.Root) : Thomson15.Solution
+Thomson15.thomson_15_of_replay (roots : N15.Graph.Replay.Census.Resolved N15.Graph.Seed.table)
+  (graphs : N15.Zonal.Collection N15.Zonal.grid [] N15.Graph.Replay.Census.catalogue) (ordinary : N15.Zonal.KGrid.Roots)
+  (ordered : N15.Zonal.Order.Ordinary) (other : N15.Zonal.Last.Root) : Thomson15.Solution
+'Thomson15.thomson_15_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_of_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_of_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thomson15.thomson_15_of_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Candidate.CellMin.compare_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Candidate.CellMin.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.drawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.hidden_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.apex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.open_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.pair_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.three_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.enough_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.ordered_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.terminal_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.Drawing.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Map.tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.initial_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.clear_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Plane.first_spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Plane.further_spoke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.count_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.closed_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Rotation.consecutive_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.every_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.Placement.preceding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Sectors.insert_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Zonal.Short.accept' depends on axioms: [propext, Quot.sound]
+'N15.Azimuth.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Minimum.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.exhaustive_of_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.View.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.Code.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.Repeated.step101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.localizes_of_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Separation.le_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Census.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Zonal.Last.Root.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Zonal.Order.Ordinary.requests' depends on axioms: [propext]
+structure N15.Completion (cs : List N15.Zonal.Chunk) : Prop
+number of parameters: 1
+fields:
+  N15.Completion.checked : N15.Zonal.Collection N15.Zonal.grid [] cs
+  N15.Completion.census : N15.Coverage cs
+  N15.Completion.ordinary : N15.Zonal.KGrid.Roots
+  N15.Completion.ordered : N15.Zonal.Order.Ordinary
+  N15.Completion.other : N15.Zonal.Last.Root
+constructor:
+  N15.Completion.mk {cs : List N15.Zonal.Chunk} (checked : N15.Zonal.Collection N15.Zonal.grid [] cs)
+    (census : N15.Coverage cs) (ordinary : N15.Zonal.KGrid.Roots) (ordered : N15.Zonal.Order.Ordinary)
+    (other : N15.Zonal.Last.Root) : N15.Completion cs
+def N15.Coverage : List N15.Zonal.Chunk → Prop :=
+fun cs =>
+  ∀ (x : N15.Family),
+    N15.Graph.Map.Drawing x →
+      N15.Zonal.Occurs x (N15.Zonal.keys [N15.Zonal.Extra.batch] ++ (N15.Zonal.keys cs ++ [N15.Zonal.Slabs.key]))
+'N15.Graph.Discrete.finite_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Discrete.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def N15.FiniteCoverage : List N15.Zonal.Chunk → Prop :=
+fun cs =>
+  N15.Graph.Discrete.Exhaustive (N15.Zonal.keys [N15.Zonal.Extra.batch] ++ (N15.Zonal.keys cs ++ [N15.Zonal.Slabs.key]))
+def N15.Graph.Discrete.Exhaustive : List ℕ → Prop :=
+fun keys => ∀ (M : N15.Graph.Discrete.Matrix), N15.Graph.Discrete.Admissible M → N15.Graph.Discrete.Listed M keys
+def N15.Graph.Discrete.Admissible : N15.Graph.Discrete.Matrix → Prop :=
+fun M => N15.Graph.Discrete.Basic M ∧ ∃ family, N15.Graph.Discrete.Coherent M family
+N15.Graph.Replay.Census.remaining (h : N15.Graph.Replay.Census.Resolved N15.Graph.Seed.short) :
+  N15.FiniteCoverage N15.Graph.Replay.Census.catalogue
+'N15.Graph.Seed.reaches_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Seed.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Real.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.ReplayReuse.packedTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Registry.fused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Registry.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Registry.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Census.Controls.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Census.FinalChecked' depends on axioms: [propext]
+'N15.Graph.Replay.Census.final_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Census.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Census.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+N15.Graph.Replay.Atlas.cap {ks : List ℕ} {r : N15.Graph.Replay.Atlas} {fin : N15.Graph.Replay.Terminal}
+  (a : fin.SafeFor ks) (lo k data : ℕ)
+  (ok : r.check N15.Graph.Replay.Fast.test N15.Graph.Replay.Job.capAdditions fin k lo data = true) :
+  r.Segment ks lo (lo + k)
+'N15.Graph.Replay.Atlas.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Fast.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.capAdditions_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Fast.closed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.ReplayReuse.Turbo.invalid_eq' depends on axioms: [propext, Quot.sound]
+'N15.Graph.Replay.Atlas.roots' depends on axioms: [propext, Classical.choice, Quot.sound]

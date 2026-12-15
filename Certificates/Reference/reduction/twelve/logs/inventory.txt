@@ -1,0 +1,19 @@
+link-generation    94 recorded trials, 40 positive, 440.7 worker seconds
+high-generation    30 recorded trials, 30 positive, 2885.8 worker seconds
+candidate    16 recorded trials, 5 positive, 13404.8 worker seconds
+tight    11 recorded trials, 1 positive, 8442.8 worker seconds
+divided    8 recorded trials, 3 positive, 6308.0 worker seconds
+fast-K-p0_3-lo    748039 leaves, depth 105, gap floor 5815e-12, 531.9 seconds
+fast-K-p0_4-hi    615040 leaves, depth 97, gap floor 2589e-12, 2695.3 seconds
+fast-K-p0_8-hi    481519 leaves, depth 90, gap floor 550e-12, 3233.9 seconds
+fast-K-p1_2-hi-near    1326060 leaves, depth 101, gap floor 1745e-12, 634.7 seconds
+fast-K-p1_3-lo    754654 leaves, depth 101, gap floor 5633e-12, 3308.3 seconds
+fast-K-p1_6-hi    693702 leaves, depth 106, gap floor 1520e-12, 3001.8 seconds
+fast-K-p1_7-lo    377250 leaves, depth 83, gap floor 505e-12, 1614.4 seconds
+fast-K-p3_6-lo-near    433716 leaves, depth 93, gap floor 9378e-12, 653.2 seconds
+fast-K-p3_7-hi    1039512 leaves, depth 102, gap floor 44e-12, 1159.5 seconds
+fast-K-p3_7-lo    475625 leaves, depth 104, gap floor 1802e-12, 382.1 seconds
+K leaves 6945117, alternative leaves 1567993, zonal leaves overall 9096161
+Six alternatives together 7294.136 worker seconds
+Four serial candidate trees together 10619.788 worker seconds
+The parallel times are wall times in separate pools. They overlap other work.

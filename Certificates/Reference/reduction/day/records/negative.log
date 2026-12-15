@@ -1,0 +1,12 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+42 links from 41 premises. All degree seven links have a seven-cycle.
+31 possible complete links after exact exclusions.
+Correctly rejected the damaged proof. Rejected line 33194 (6 12 795 1054 285 2611 1347 775 2692 3464 2912 730 436 2121 1252) missing closing case

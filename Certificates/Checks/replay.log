@@ -1,0 +1,348 @@
+Worldstream. Root verification including the 46 starts with a six-neighbour centre.
+The first group used 160 instructions per batch and 1800 per module as target sizes.
+R18 2 embeddings 91 pages
+R18 91 pages 16317 instructions 0 pages with terminals 8 modules
+R19 4 embeddings 30 pages
+R19 30 pages 11202 instructions 0 pages with terminals 5 modules
+R20 2 embeddings 217 pages
+R20 217 pages 35811 instructions 0 pages with terminals 15 modules
+R22 1 embeddings 172 pages
+R22 172 pages 42263 instructions 0 pages with terminals 20 modules
+R23 1 embeddings 139 pages
+R23 139 pages 17288 instructions 0 pages with terminals 7 modules
+R24 18 embeddings 340 pages
+R24 340 pages 39028 instructions 0 pages with terminals 21 modules
+R25 1 embeddings 739 pages
+R25 739 pages 67588 instructions 0 pages with terminals 29 modules
+R26 1 embeddings 923 pages
+R26 923 pages 63658 instructions 0 pages with terminals 29 modules
+R27 1 embeddings 1000 pages
+R27 1000 pages 102379 instructions 1 pages with terminals 44 modules
+R28 2 embeddings 119 pages
+R28 119 pages 11100 instructions 0 pages with terminals 6 modules
+R29 2 embeddings 113 pages
+R29 113 pages 28268 instructions 0 pages with terminals 15 modules
+R30 4 embeddings 746 pages
+R30 746 pages 59949 instructions 0 pages with terminals 27 modules
+R31 1 embeddings 427 pages
+R31 427 pages 69477 instructions 0 pages with terminals 32 modules
+info: Certificates/Census/R25/All.lean:42:0: 'N15.Graph.Replay.Census.R25.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R23/All.lean:20:0: 'N15.Graph.Replay.Census.R23.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R24/All.lean:34:0: 'N15.Graph.Replay.Census.R24.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R22/All.lean:33:0: 'N15.Graph.Replay.Census.R22.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R18/All.lean:21:0: 'N15.Graph.Replay.Census.R18.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R19/All.lean:18:0: 'N15.Graph.Replay.Census.R19.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R20/All.lean:28:0: 'N15.Graph.Replay.Census.R20.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R26/All.lean:42:0: 'N15.Graph.Replay.Census.R26.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R27/All.lean:57:0: 'N15.Graph.Replay.Census.R27.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R28/All.lean:19:0: 'N15.Graph.Replay.Census.R28.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R29/All.lean:28:0: 'N15.Graph.Replay.Census.R29.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R31/All.lean:45:0: 'N15.Graph.Replay.Census.R31.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Certificates/Census/R30/All.lean:40:0: 'N15.Graph.Replay.Census.R30.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4239 jobs).
+Row 21 used a separate run and 850 instructions per module as target size.
+ℹ [3126/3126] Built Certificates.Census.R21.All (1.9s)
+info: Certificates/Census/R21/All.lean:24:0: 'N15.Graph.Replay.Census.R21.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3126 jobs).
+ℹ [4431/4431] Built Certificates.Census.High (2.1s)
+info: Certificates/Census/High.lean:51:0: 'N15.Graph.Replay.Census.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4431 jobs).
+
+Composition with the six successful numerical phases at 21:19 CET
+Thomson15.verified_census (row1_to_17 : Resolved (List.take 38 (List.drop 0 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_17 : Resolved (List.take 38 (List.drop 0 Seed.table)))
+  (saddlesOK : Collection grid [] saddles.chunks) (k0 : Closed KGrid.grid0 KGrid.ids0 full)
+  (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed) (o1 : OrderCuts1.root.needed)
+  (o3 : OrderCuts3.root.needed) (o4 : OrderCuts4.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Check of the two further types on compact data, 14 December 2026
+ℹ [3140/3140] Built Certificates.Census.R05.All (1.6s)
+info: Certificates/Census/R05/All.lean:37:0: 'N15.Graph.Replay.Census.R05.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3140 jobs).
+ℹ [3149/3149] Built Certificates.Census.R06.All (1.6s)
+info: Certificates/Census/R06/All.lean:35:0: 'N15.Graph.Replay.Census.R06.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3149 jobs).
+Passed R06 in 244.9 seconds
+
+Combined check with six numerical phases, 21:28 CET
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row7_to_17 : Resolved (List.take 25 (List.drop 13 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row7_to_17 : Resolved (List.take 25 (List.drop 13 Seed.table))) (saddlesOK : Collection grid [] saddles.chunks)
+  (k0 : Closed KGrid.grid0 KGrid.ids0 full) (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed)
+  (o1 : OrderCuts1.root.needed) (o3 : OrderCuts3.root.needed) (o4 : OrderCuts4.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Combined check with seven numerical phases, 21:33 CET
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row7_to_17 : Resolved (List.take 25 (List.drop 13 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row7_to_17 : Resolved (List.take 25 (List.drop 13 Seed.table))) (saddlesOK : Collection grid [] saddles.chunks)
+  (k0 : Closed KGrid.grid0 KGrid.ids0 full) (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed)
+  (o1 : OrderCuts1.root.needed) (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Combined check with rows 7 and 8, 21:40 CET
+ℹ [3213/3213] Built Certificates.Census.R07.All (1.2s)
+info: Certificates/Census/R07/All.lean:93:0: 'N15.Graph.Replay.Census.R07.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3213 jobs).
+Passed R07 in 338.6 seconds
+Mon Dec 14 21:40:21 2026 exit 0
+ℹ [3186/3186] Built Certificates.Census.R08.All (1.1s)
+info: Certificates/Census/R08/All.lean:66:0: 'N15.Graph.Replay.Census.R08.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3186 jobs).
+Passed R08 in 609.4 seconds
+Mon Dec 14 21:34:42 2026 exit 0
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row9_to_17 : Resolved (List.take 20 (List.drop 18 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row9_to_17 : Resolved (List.take 20 (List.drop 18 Seed.table))) (saddlesOK : Collection grid [] saddles.chunks)
+  (k0 : Closed KGrid.grid0 KGrid.ids0 full) (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed)
+  (o1 : OrderCuts1.root.needed) (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Worldstream, 14 December 2026, 22:14 CET. Combined check after all graph-energy exclusions.
+ℹ [3220/3220] Built Certificates.Census.R09.All (1.8s)
+info: Certificates/Census/R09/All.lean:99:0: 'N15.Graph.Replay.Census.R09.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3220 jobs).
+Passed R09 in 410.1 seconds
+Mon Dec 14 21:47:11 2026 exit 0
+ℹ [3242/3242] Built Certificates.Census.R10.All (1.9s)
+info: Certificates/Census/R10/All.lean:115:0: 'N15.Graph.Replay.Census.R10.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3242 jobs).
+Passed R10 in 1431.3 seconds
+Mon Dec 14 22:11:02 2026 exit 0
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row11_to_17 : Resolved (List.take 16 (List.drop 22 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row11_to_17 : Resolved (List.take 16 (List.drop 22 Seed.table))) {x : Configuration} (m : Minimum x) :
+  Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row11_to_17 : Resolved (List.take 16 (List.drop 22 Seed.table))) (k0 : Closed KGrid.grid0 KGrid.ids0 full)
+  (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed) (o1 : OrderCuts1.root.needed)
+  (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+14 December 2026, 22:30 CET
+ℹ [3206/3206] Built Certificates.Census.R11.All (1.5s)
+info: Certificates/Census/R11/All.lean:81:0: 'N15.Graph.Replay.Census.R11.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3206 jobs).
+Passed R11 in 741.2 seconds
+Mon Dec 14 22:23:45 2026 exit 0
+ℹ [4039/4039] Built Certificates.Census.R15.All (1.1s)
+info: Certificates/Census/R15/All.lean:83:0: 'N15.Graph.Replay.Census.R15.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4039 jobs).
+Passed R15 in 353.8 seconds
+Mon Dec 14 22:29:39 2026 exit 0
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row12_to_14 : Resolved (List.take 4 (List.drop 28 Seed.table)))
+  (row16_to_17 : Resolved (List.take 5 (List.drop 33 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row12_to_14 : Resolved (List.take 4 (List.drop 28 Seed.table)))
+  (row16_to_17 : Resolved (List.take 5 (List.drop 33 Seed.table))) {x : Configuration} (m : Minimum x) :
+  Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (row12_to_14 : Resolved (List.take 4 (List.drop 28 Seed.table)))
+  (row16_to_17 : Resolved (List.take 5 (List.drop 33 Seed.table))) (k3 : Closed KGrid.grid3 KGrid.ids3 full)
+  (o0 : OrderCuts0.root.needed) (o1 : OrderCuts1.root.needed) (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Combined check with rows 5–31, 14 December 2026, 23:45 CET.
+ℹ [4218/4218] Built Certificates.Census.R12.All (1.8s)
+info: Certificates/Census/R12/All.lean:15:0: 'N15.Graph.Replay.Census.R12.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4218 jobs).
+Passed R12 in 1163.7 seconds
+Mon Dec 14 23:19:26 2026 exit 0
+ℹ [3322/3322] Built Certificates.Census.R13.All (1.0s)
+info: Certificates/Census/R13/All.lean:15:0: 'N15.Graph.Replay.Census.R13.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3322 jobs).
+Passed R13 in 728.8 seconds
+Mon Dec 14 23:00:02 2026 exit 0
+ℹ [4133/4133] Built Certificates.Census.R14.All (1.1s)
+info: Certificates/Census/R14/All.lean:15:0: 'N15.Graph.Replay.Census.R14.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4133 jobs).
+Passed R14 in 619.5 seconds
+Mon Dec 14 22:47:54 2026 exit 0
+ℹ [4086/4086] Built Certificates.Census.R17.All (1.4s)
+info: Certificates/Census/R17/All.lean:126:0: 'N15.Graph.Replay.Census.R17.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4086 jobs).
+Passed R17 in 474.4 seconds
+Mon Dec 14 22:37:34 2026 exit 0
+ℹ [4367/4367] Built Certificates.Census.R16.All (1.1s)
+info: Certificates/Census/R16/All.lean:16:0: 'N15.Graph.Replay.Census.R16.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4367 jobs).
+Passed R16 in 1400.2 seconds
+Mon Dec 14 23:42:47 2026 exit 0
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table))) {x : Configuration}
+  (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (k3 : Closed KGrid.grid3 KGrid.ids3 full) (o0 : OrderCuts0.root.needed) (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Combined check with rows 5–31 and twelve complete numerical families, 14 December 2026, 23:56 CET
+Thomson15.verified_census (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table))) {x : Configuration}
+  (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row1_to_4 : Resolved (List.take 5 (List.drop 0 Seed.table)))
+  (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+15 December 2026, 00:28 CET. First large row with compact Lean4CAP checker.
+Using cap for row 1 as selected in /home/lukas/Extrapolation/N1
+Mon Dec 14 23:43:27 2026 R01 cap workers 42
+R01 1 embeddings 624474 pages
+R01 624474 pages 39123202 instructions 2967 pages with terminal
+ℹ [5033/5033] Built Certificates.Census.R01.All (1.1s)
+info: Certificates/Census/R01/All.lean:21:0: 'N15.Graph.Replay.Census.R01.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5033 jobs).
+Passed R01 in 2670.1 seconds
+Tue Dec 15 00:27:57 2026 exit 0
+{
+  "pages": 624474,
+  "instructions": 39123202,
+  "modules": 975,
+  "drawings": 1,
+  "row": 1,
+  "checker": "cap",
+  "batch": 240,
+  "module": 40000,
+  "source_digest": "60ec57273f5e3838d6b9ff32155475c6061d60d1a72f0574b9a94fc4d4c1f32d",
+  "checker_digest": "7b9309f010cd2c2c1096ed9e45c6389a6661c09960d6cf82c8d8d2139d55815a",
+  "module_digest": "9db5adb3b0a265043a0cee572649179a6f8a469577bf6151355b537104634e6f",
+  "seconds": 2670.1
+}
+Thomson15.verified_census (row2_to_4 : Resolved (List.take 4 (List.drop 1 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row2_to_4 : Resolved (List.take 4 (List.drop 1 Seed.table))) {x : Configuration}
+  (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row2_to_4 : Resolved (List.take 4 (List.drop 1 Seed.table)))
+  (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+15 December 2026, 02:00 CET. Second large row.
+ℹ [6126/6126] Built Certificates.Census.R02.All (1.1s)
+info: Certificates/Census/R02/All.lean:29:0: 'N15.Graph.Replay.Census.R02.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6126 jobs).
+Passed R02 in 5509.2 seconds
+Tue Dec 15 01:59:47 2026 exit 0
+{
+  "pages": 1364555,
+  "instructions": 79056118,
+  "modules": 1970,
+  "drawings": 2,
+  "row": 2,
+  "checker": "cap",
+  "batch": 240,
+  "module": 40000,
+  "source_digest": "ee5249296462c8ccc54a640102f97fbe8bbd5a0dbbbd431964b813425f0408bf",
+  "checker_digest": "7b9309f010cd2c2c1096ed9e45c6389a6661c09960d6cf82c8d8d2139d55815a",
+  "module_digest": "6a81387694e064517572e30f6ce9d5aa05e2c622d40ecc2a6dec99994f113e12",
+  "seconds": 5509.2
+}
+Thomson15.verified_census (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table))) {x : Configuration}
+  (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table)))
+  (o3 : OrderCuts3.root.needed) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+15 December 2026, 02:40 CET. All numerical obligations proved.
+Thomson15.verified_census (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table))) {x : Configuration}
+  (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row3_to_4 : Resolved (List.take 2 (List.drop 3 Seed.table))) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+15 December 2026, 03:27 CET. All but one starting drawing.
+ℹ [6286/6286] Built Certificates.Census.R04.All (1.1s)
+info: Certificates/Census/R04/All.lean:30:0: 'N15.Graph.Replay.Census.R04.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6286 jobs).
+Passed R04 in 5189.8 seconds
+Tue Dec 15 03:26:28 2026 exit 0
+{
+  "pages": 1261904,
+  "instructions": 85897272,
+  "modules": 2141,
+  "drawings": 1,
+  "row": 4,
+  "checker": "cap",
+  "batch": 240,
+  "module": 40000,
+  "source_digest": "c7d9c4593718c9956b85075027f5ceeb3085f0dd5ba88d524fd85f988a00546c",
+  "checker_digest": "7b9309f010cd2c2c1096ed9e45c6389a6661c09960d6cf82c8d8d2139d55815a",
+  "module_digest": "4e76db63b78c9fee371b03383a2f6c713fb512dcd00750e3d06d8a9f0f7a8a21",
+  "seconds": 5189.8
+}
+Thomson15.verified_census (row3 : Resolved (List.take 1 (List.drop 3 Seed.table))) : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key (row3 : Resolved (List.take 1 (List.drop 3 Seed.table))) {x : Configuration} (m : Minimum x) :
+  Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_after_replay (row3 : Resolved (List.take 1 (List.drop 3 Seed.table))) : Solution
+'Thomson15.thomson_15_after_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+15 December 2026. All 31 graph rows and all 13 numerical families.
+✔ [7565/7566] Built Certificates.Census.R03.J0_0025 (1.0s)
+ℹ [7566/7566] Built Certificates.Census.R03.All (1.1s)
+info: Certificates/Census/R03/All.lean:39:0: 'N15.Graph.Replay.Census.R03.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7566 jobs).
+Passed R03 in 4334.0 seconds
+Tue Dec 15 04:38:43 2026 exit 0
+{
+  "pages": 1968061,
+  "instructions": 133480820,
+  "modules": 3326,
+  "drawings": 1,
+  "row": 3,
+  "checker": "cap",
+  "batch": 240,
+  "module": 40000,
+  "source_digest": "cf6af42a0d0a197e3fd797fc8a89b943f0a235759f98c1cfd51fa9f9844fb07f",
+  "checker_digest": "7b9309f010cd2c2c1096ed9e45c6389a6661c09960d6cf82c8d8d2139d55815a",
+  "module_digest": "5e069a94e1ec143043a2e00b186318592da8766fbf0e76c6ff4b4cb1f974b5fb",
+  "seconds": 4334.0
+}
+Tue Dec 15 04:39:05 2026 Composition status 0 full True
+Thomson15.verified_census : FiniteCoverage catalogue
+'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
+'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_key {x : Configuration} (m : Minimum x) : Occurs x [Slabs.key]
+'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+Thomson15.thomson_15_points : Solution
+'Thomson15.thomson_15_points' depends on axioms: [propext, Classical.choice, Quot.sound]

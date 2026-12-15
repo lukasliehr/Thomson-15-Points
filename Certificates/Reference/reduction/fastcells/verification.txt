@@ -1,0 +1,76 @@
+14 December 2026. Stationary final-cell replay on the seven study graphs.
+
+python3 -B reduction/fastcells/cover.py --bundle reduction/stationary/proof-inputs.tar --jobs 2 --emit NEWDIR --solved SECONDDIR
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+broad-p0_1-hi  E - U >= 610361621e-12
+broad-p0_3-hi  E - U >= 1219655319e-12
+broad-p0_4-lo  E - U >= 11040687933e-12
+broad-p0_8-lo  E - U >= 2183020390e-12
+broad-p1_2-lo  E - U >= 2117018791e-12
+broad-p1_3-lo  E - U >= 4573656111e-12
+broad-p1_4-lo  E - U >= 109154809e-12
+broad-p1_5-hi  E - U >= 871981496e-12
+broad-p1_7-hi  E - U >= 3065638606e-12
+broad-p3_6-hi  E - U >= 4208231861e-12
+broad-p3_7-lo  E - U >= 1394767528e-12
+K preliminaries verified. Upper bounds on all 39 edges, lower bounds on 48 nonedges.
+K-p1_6-lo  Gram determinant at most -73827/40000000
+K-p0_3-hi  E - U >= 25372184973e-12
+K-p0_1-hi  E - U >= 19263644523e-12
+K-p3_6-hi  E - U >= 6585984206e-12
+K-p0_2-hi  E - U >= 1569160775e-12
+K-p1_5-lo  E - U >= 22829459728e-12
+0*0* contains graphs [1, 2, 3]
+0x0x has 18 slab orbits
+1**1 contains graphs [4, 5, 6]
+1xx1 has 22 slab orbits
+Checked 6 of 6 in 6.1 s
+Exact compact archive replay passed. Smallest margin >= 0.000717357471980.
+Cover checked. Remaining slab inequalities for the seven study graphs: 60 (20 for K).
+real 25.37
+user 29.63
+sys 0.25
+
+The earlier completion took 42.36 s with the same arguments on the shared machine. Both pending directories and both solved directories matched byte for byte.
+
+Regeneration with generate.py, one core per batch, both batches in parallel. The 16 decompressed files agreed with the 16 witnesses in the tree.
+
+VERIFIED K-p0_1-hi margin in 1e-12 units >= 19263644523 total seconds 6.25
+VERIFIED K-p0_2-hi margin in 1e-12 units >= 1569160775 total seconds 4.87
+VERIFIED K-p0_3-hi margin in 1e-12 units >= 25372184973 total seconds 4.73
+VERIFIED K-p1_5-lo margin in 1e-12 units >= 22829459728 total seconds 2.65
+VERIFIED K-p3_6-hi margin in 1e-12 units >= 6585984206 total seconds 3.14
+real 24.47
+user 23.87
+sys 0.56
+
+VERIFIED broad-p0_1-hi margin in 1e-12 units >= 610361621 total seconds 3.56
+VERIFIED broad-p0_3-hi margin in 1e-12 units >= 1219655319 total seconds 7.08
+VERIFIED broad-p0_4-lo margin in 1e-12 units >= 11040687933 total seconds 5.41
+VERIFIED broad-p0_8-lo margin in 1e-12 units >= 2183020390 total seconds 7.69
+VERIFIED broad-p1_2-lo margin in 1e-12 units >= 2117018791 total seconds 6.39
+VERIFIED broad-p1_3-lo margin in 1e-12 units >= 4573656111 total seconds 7.51
+VERIFIED broad-p1_4-lo margin in 1e-12 units >= 109154809 total seconds 8.07
+VERIFIED broad-p1_5-hi margin in 1e-12 units >= 871981496 total seconds 7.55
+VERIFIED broad-p1_7-hi margin in 1e-12 units >= 3065638606 total seconds 7.61
+VERIFIED broad-p3_6-hi margin in 1e-12 units >= 4208231861 total seconds 6.94
+VERIFIED broad-p3_7-lo margin in 1e-12 units >= 1394767528 total seconds 6.13
+real 80.47
+user 79.24
+sys 1.05
+
+Independent checks and deliberate changes to K-p0_2-hi
+40 saddle cells match exactly
+expected rejection: wrong domain requested box outside certificate
+expected rejection: false pair bound unproved univariate bound
+expected rejection: false joint bound joint bound at endpoint 0, vertex 9
+expected rejection: false anchor bound unproved univariate bound
+expected rejection: damaged kernel insufficient objective
+bare K and fallback covers
+opt-trim 66
+opt-separate 128
+opt-split 66

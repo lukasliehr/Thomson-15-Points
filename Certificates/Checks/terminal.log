@@ -1,0 +1,17 @@
+Worldstream, 14 December 2026. Generation of terminal witnesses
+Tickets 36653 Shard 0 of 1 processed 31 patterns in 207.491 seconds
+embeddings 84 full 847608 distinct 0
+Recorded 847608 final boards.
+847608 final rows, 160509 expansion rejections, 687099 key matches, 251095 distinct keys
+ledger SHA256 cd7db477b24f66cadd3ce47286f32c0c1109709e9354a4881bc0077588c8c8c4
+
+LEAN_NUM_THREADS=12 lake build Certificates.Census.Final.All
+Mon Dec 14 20:33:52 CET 2026
+ℹ [856/856] Built Certificates.Census.Final.All (1.1s)
+info: Certificates/Census/Final/All.lean:839:0: 'N15.Graph.Replay.Census.FinalChecked' depends on axioms: [propext]
+Build completed successfully (856 jobs).
+Mon Dec 14 20:35:56 CET 2026
+N15.Graph.Replay.Census.final_safe {M : N15.Graph.Discrete.Matrix} (B : N15.Graph.Discrete.Basic M)
+  (h : Reached Census.FinalBoards M) : N15.Graph.Discrete.Listed M (keys Census.book.chunks)
+'N15.Graph.Replay.Census.final_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N15.Graph.Replay.Census.final_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Independent coefficients matched 13824 at depth 5
+PASS  reference arithmetic for all six graph tables on full and restricted intervals
+Expected rejection wrong header graph header mismatch
+Expected rejection truncated factors truncated tree
+Expected rejection zero witness insufficient bound 4301958879/67108864 at depth 0
+Expected rejection invalid pair invalid pair index or tree depth
+Expected rejection split at start noninterior split
+Expected rejection split at end noninterior split
+Expected rejection missing children truncated tree
+Expected rejection overflow guard insufficient bound -2097152 at depth 0
+PASS codec round trip and damaged-input tests, marker 105
+PASS codec round trip and damaged-input tests, marker 120

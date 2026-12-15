@@ -1,0 +1,13 @@
+1039512 leaves
+1039512 leaves
+fast-K-p3_7-hi.tree.gz, round trip verified, 600858405 -> 364808818 bytes
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+1039512 leaves
+fast-K-p3_7-hi verified, 1039512 leaves, 0 empty branches, depth 102, margin >= 44e-12 in 183.92 s
+All requested ordered regions passed for the supplied slab domains.
+Mon Dec 14 14:03:24 CET 2026

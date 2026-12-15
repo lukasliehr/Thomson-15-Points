@@ -1,0 +1,4 @@
+56206 leaves
+standard  48 subtrees  668 nodes  358 checked leaves  depth 9  search 2.328 s  3.485 ms/node
+SIMD  48 subtrees  678 nodes  363 checked leaves  depth 9  search 1.489 s  2.196 ms/node
+Search times include exact leaf acceptance and exclude compilation, setup and second replay.

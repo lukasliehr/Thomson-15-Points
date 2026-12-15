@@ -1,0 +1,68 @@
+Uniform bounds verified. R > 4.9 Id and Q + 128 pi > 0.014 Id.
+Symmetry checked. The local minimizer has exactly six symmetries, all proper (D3).
+Reference energy, interior and gradient (< 1e-16) verified.
+LOCAL ARITHMETIC VERIFIED. See LOCAL.md for the analytic implication.
+i6-near-th+200-b100-e030-c0030.plain.cert.json.gz   B >= 80.670233929461753
+Confinement verified on all 105 pairs. Each deviation is < 0.0583. The distance to the nearest inner face is >= 0.0599.
+y6-top-d100-e030-torn-1_10-2_5.cert.json.gz   B >= 80.673660647224127
+d4-torn-p1_10-q1_14.cert.json.gz   B >= 80.671266906006325
+d4-torn-p1_10-q5_9.cert.json.gz   B >= 80.670702856060411
+d4-torn-p5_9-q2_5.cert.json.gz   B >= 80.670526129508245
+k15-torn-p5_9-q1_10.cert.json.gz   B >= 80.671159452550186
+common denominator of all interval ends: 10000
+(1) the last box is W at theta = 1/5, top = 4/5: True; the graph has 39 edges, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6], 12 automorphisms
+    5 nested boxes, each mapped to itself by every automorphism: True
+    102 cells in the list, 699 different images
+(2) layer 1 (k15-hull-b100.json -> k15-hull-b150.json): 198 boxes A(j, p, side)
+(2) layer 2 (k15-hull-b150.json -> k15-hull-b200.json): 195 boxes A(j, p, side)
+(2) layer 3 (k15-hull-b200.json -> k15-hull-b300.json): 153 boxes A(j, p, side)
+(2) layer 4 (k15-hull-b300.json -> k15-K.json): 123 boxes A(j, p, side)
+(3) the near cell cuts 6 pairs (the swapped pairs); its images are 2 boxes
+    30 boxes V(p, q)
+cells of the list that were needed: 102; not needed: 0
+COVER VERIFIED: W is contained in the union of the images of the near cell and of the cells of the list
+CORE VERIFIED. At E <= 80.670244115 the entire 0.10 hull reduces to the inner box up to relabelling. The 97 outer energy checks are separate.
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+broad-p0_1-hi  E - U >= 610361621e-12
+broad-p0_3-hi  E - U >= 1219655319e-12
+broad-p0_4-lo  E - U >= 11040687933e-12
+broad-p0_8-lo  E - U >= 2183020390e-12
+broad-p1_2-lo  E - U >= 2117018791e-12
+broad-p1_3-lo  E - U >= 4573656111e-12
+broad-p1_4-lo  E - U >= 109154809e-12
+broad-p1_5-hi  E - U >= 871981496e-12
+broad-p1_7-hi  E - U >= 3065638606e-12
+broad-p3_6-hi  E - U >= 4208231861e-12
+broad-p3_7-lo  E - U >= 1394767528e-12
+K preliminaries verified. Upper bounds on all 39 edges, lower bounds on 48 nonedges.
+fast-K-p0_8-lo.cert.json.gz   B >= 80.670657534592307
+fast-K-p3_4-hi.cert.json.gz   B >= 80.671099578830762
+fast-K-p0_1-lo.cert.json.gz   B >= 80.670810583627041
+fast-K-p1_3-hi.cert.json.gz   B >= 80.670670385312206
+K-p1_6-lo  Gram determinant at most -73827/40000000
+K-p0_3-hi  E - U >= 25372184973e-12
+K-p0_1-hi  E - U >= 19263644523e-12
+K-p3_6-hi  E - U >= 6585984206e-12
+K-p0_2-hi  E - U >= 1569160775e-12
+K-p1_5-lo  E - U >= 22829459728e-12
+fast-K-p1_10-lo.cert.json.gz   B >= 80.671475811277900
+fast-K-p1_10-hi.cert.json.gz   B >= 80.670398896601810
+fast-K-p1_2-lo.cert.json.gz   B >= 80.670397934461813
+fast-K-p0_4-lo.cert.json.gz   B >= 80.670646789068532
+fast-K-p1_4-hi.cert.json.gz   B >= 80.670615797805857
+5 further K domains excluded by ordinary energy bounds.
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+PASS product outside [-9/25,111/200] for no common contact, 9 intervals and 2467 rectangles.
+g006-W verified   56206 leaves   depth 138   margin >= 24407e-12   8.80 s
+g002-W verified   121471 leaves   depth 141   margin >= 373e-12   17.48 s
+PASS 2 complete graph exclusions   177677 leaves   maximum depth 141   minimum margin >= 373e-12
+Partial replay. Only the listed exclusions have been checked.
+Remaining candidate domains and alternative whole graphs 15 fast-K-p1_7-lo fast-K-p0_3-lo fast-K-p3_7-hi fast-K-p0_4-hi fast-K-p1_3-lo fast-K-p1_6-hi fast-K-p3_7-lo fast-K-p1_2-hi fast-K-p3_6-lo fast-K-p0_8-hi fast-K-p1_4-lo g001-W g003-W g004-W g005-W

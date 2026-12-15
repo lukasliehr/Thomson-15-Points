@@ -1,0 +1,9 @@
+Search timing records. The fields are graph, success, nodes, leaves, maximum depth, initial sampled gap, and elapsed seconds from split.one.
+Elapsed times exclude compilation, table setup, final compression and independent replay.
+
+g001-W 1 1302749 651375 150 -0.048213 2580.571
+g003-W 1 585213 292607 152 -0.044753 1090.859
+g005-W 1 502419 251210 150 -0.043401 924.091
+g002-W 1 242941 121471 141 -0.041295 849.625
+g004-W 1 390247 195124 143 -0.04163 1464.9
+g006-W 1 112411 56206 138 -0.035646 384.09

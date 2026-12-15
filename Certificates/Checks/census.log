@@ -1,0 +1,32 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+Tickets 87612 Shard 3 of 6 processed 31 patterns in 79.5655 seconds
+Tickets 87612 Shard 2 of 6 processed 31 patterns in 83.7463 seconds
+Tickets 87612 Shard 5 of 6 processed 31 patterns in 85.3603 seconds
+Tickets 87612 Shard 4 of 6 processed 31 patterns in 87.8125 seconds
+Tickets 87612 Shard 1 of 6 processed 31 patterns in 90.6226 seconds
+Tickets 87612 Shard 0 of 6 processed 31 patterns in 93.5447 seconds
+Labels     Calls     Passed     Masks
+5 5 5 107
+6 88 72 719
+7 951 902 8151
+8 11275 9281 87612
+9 107746 72234 700120
+10 902910 627266 6095916
+11 7740866 5190261 50801318
+12 62904705 34621531 285874006
+13 336222047 131147540 742349624
+14 773489487 64629127 221886806
+15 221886806 2443752 0
+Total 1403266886 238741971 1307804379
+Read 305721, count failures 0, expansion failures 54626, remaining 251095
+expansion 251095 keys, 363 additional energy witnesses required
+Read 305721, count failures 88, expansion failures 54600, remaining 251033
+edges 251033 keys, 301 additional energy witnesses required

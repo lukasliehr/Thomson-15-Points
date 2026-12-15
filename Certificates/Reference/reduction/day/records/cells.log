@@ -1,0 +1,34 @@
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+broad-p0_1-hi  E - U >= 610361621e-12
+broad-p0_3-hi  E - U >= 1219655319e-12
+broad-p0_4-lo  E - U >= 11040687933e-12
+broad-p0_8-lo  E - U >= 2183020390e-12
+broad-p1_2-lo  E - U >= 2117018791e-12
+broad-p1_3-lo  E - U >= 4573656111e-12
+broad-p1_4-lo  E - U >= 109154809e-12
+broad-p1_5-hi  E - U >= 871981496e-12
+broad-p1_7-hi  E - U >= 3065638606e-12
+broad-p3_6-hi  E - U >= 4208231861e-12
+broad-p3_7-lo  E - U >= 1394767528e-12
+K preliminaries verified. Upper bounds on all 39 edges, lower bounds on 48 nonedges.
+K-p1_6-lo  Gram determinant at most -73827/40000000
+K-p0_3-hi  E - U >= 25372184973e-12
+K-p0_1-hi  E - U >= 19263644523e-12
+K-p3_6-hi  E - U >= 6585984206e-12
+K-p0_2-hi  E - U >= 1569160775e-12
+K-p1_5-lo  E - U >= 22829459728e-12
+0*0* contains graphs [1, 2, 3]
+0x0x has 18 slab orbits
+1**1 contains graphs [4, 5, 6]
+1xx1 has 22 slab orbits
+Checked 6 of 6 in 5.6 s
+Exact compact archive replay passed. Smallest margin >= 0.000717357471980.
+fast-K-p0_8-lo.cert.json.gz   B >= 80.670657534592307
+fast-K-p3_4-hi.cert.json.gz   B >= 80.671099578830762
+fast-K-p0_1-lo.cert.json.gz   B >= 80.670810583627041
+fast-K-p1_3-hi.cert.json.gz   B >= 80.670670385312206
+Cover checked. Remaining slab inequalities for the seven study graphs: 56 (16 for K).

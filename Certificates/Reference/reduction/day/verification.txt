@@ -1,0 +1,204 @@
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+42 links from 41 premises. All degree seven links have a seven-cycle.
+31 possible complete links after exact exclusions.
+Checking graph cover in /home/lukas_lean2/Desktop/Extrapolation/N15/reduction/day
+N = 15, degree 11, E_upper = 16134048823/200000000 = 80.670244115000, top = 4/5, u_end = 253/400
+(1) h_k >= 0 for k = 1..11: True
+    Lambda_0 = 80.580627345, beta = E_upper - Lambda_0 = 0.089616770
+(2) q(u) = 1 - u h(1 - u^2/2) >= 0 on [0, 2]: True  (11 pieces, depth 6, least Bernstein coefficient 7.767e-06)
+(3) u_end^2 >= 2 - 2 top and beta > 0: True;  q(u) - beta u > 0 on [0, u_end]: True  (1 pieces, depth 0, least Bernstein coefficient 5.519e-03)
+    at u_end (t = 0.799972): s - beta = 0.008726
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+cross
+Degree 11 minorant, 23 pieces.
+22 Bernstein layers and 342 rectangles.
+11 Bernstein layers and 11 rectangles.
+inside
+Degree 11 minorant, 19 pieces.
+22 Bernstein layers and 355 rectangles.
+11 Bernstein layers and 11 rectangles.
+Four-point comparisons verified by rational elimination.
+Stationarity and E <= U imply empty contact triangles and a K4 at every crossing.
+Geometric premises verified, conditional on the separate K5 energy bound. {'edge+I3': 2, 'K5-e': 1, 'K2,3': 1, 'diagonals': 6}
+1600 graph witnesses and 20 additional link witnesses.
+1557 archive graph witnesses, 63 other required graph witnesses.
+Open by size {10: 853} without an old D4 result 678
+Conditional graph cover verified. 64388 lines, 34356 splits, 2931669 extensions, 2984972 checked injections.
+63 local graph certificates checked. Smallest margin >= 0.000141563068720.
+Degree 0 has 1 open cones and 0 complete links.
+Degree 1 has 1 open cones and 0 complete links.
+Degree 2 has 2 open cones and 0 complete links.
+Degree 3 has 4 open cones and 3 complete links.
+Degree 4 has 8 open cones and 7 complete links.
+Degree 5 has 15 open cones and 13 complete links.
+Degree 6 has 19 open cones and 14 complete links.
+Degree 7 has 5 open cones and 5 complete links.
+Degree 8 has 0 open cones and 0 complete links.
+42 links from 41 premises. All degree seven links have a seven-cycle.
+raw bound 80.68193670018252 d 3
+011 scale 46 magnitude 3.9074145840168057
+  nodes 473   cost 0.0
+012 scale 46 magnitude 3.099809506100897
+  nodes 117   cost 0.0
+022 scale 46 magnitude 38.91375256847975
+  nodes 1457   cost 0.0
+111 scale 46 magnitude 27.442722077763534
+  nodes 177   cost 0.0
+112 scale 46 magnitude 27.429138879802707
+  nodes 1959   cost 0.0
+122 scale 46 magnitude 27.42887531976872
+  nodes 5407   cost 0.0
+222 scale 46 magnitude 27.429171259516565
+  nodes 7655   cost 0.0
+verified bound 80.68193670018252 nodes 17245
+PASS  case 3 excluded, excess in units of 1e-9 >= 11692585
+raw bound 80.68201117686912
+0 scale 46 magnitude 195.53692985396998
+nodes 3081 possible loss per 455 0.0
+1 scale 46 magnitude 0.1413515828073315
+nodes 3631 possible loss per 455 0.0
+2 scale 46 magnitude 5.41002597868723
+nodes 407 possible loss per 455 0.0
+3 scale 46 magnitude 0.007697021553511263
+nodes 137 possible loss per 455 0.0
+verified bound 80.68201117686912
+PASS  at least 34 contacts, excess in units of 1e-9 >= 1767061
+raw bound 80.67401849558051
+0 scale 46 magnitude 7435.404625046876
+nodes 1423 possible loss per 455 0.0
+1 scale 46 magnitude 0.7163833211294985
+nodes 10821 possible loss per 455 0.0
+2 scale 46 magnitude 167.53130261247816
+nodes 2491 possible loss per 455 0.0
+3 scale 46 magnitude 0.008533254286405167
+nodes 349 possible loss per 455 0.0
+verified bound 80.67401849558051
+PASS  at most 44 contacts, excess in units of 1e-9 >= 3774380
+Crossed quadrilateral, minimum Bernstein coefficient 3521/8000000
+0 scale 46 magnitude 158.6370693299893
+nodes 24605 possible loss per 455 0.0
+1 scale 46 magnitude 0.15085208744845602
+nodes 11449 possible loss per 455 0.0
+2 scale 46 magnitude 3.1457476251295873
+nodes 8405 possible loss per 455 0.0
+3 scale 46 magnitude 0.03439477089712284
+nodes 49 possible loss per 455 0.0
+4 scale 46 magnitude 0.029456011782698965
+nodes 163 possible loss per 455 0.0
+verified bound 80.67496824022173
+PASS  T-3q >= 14, excess in units of 1e-9 >= 4724125
+raw bound 80.67036861600266 d 7 eps 7.348101687374329e-07
+011001 scale 46 magnitude 0.07951921011969887
+  nodes 16819   cost 2.7999999929306796e-05
+011002 scale 46 magnitude 0.49183127581687813
+  nodes 8221   cost 2.7999999929306796e-05
+011003 scale 46 magnitude 0.4572215143487881
+  nodes 10899   cost 1.3531993516835428e-06
+012000 scale 46 magnitude 1.570961683818922
+  nodes 8441   cost 9.47563410136354e-06
+022000 scale 46 magnitude 103.3767349426017
+  nodes 21219   cost 4.846730419671985e-06
+111112 scale 46 magnitude 1.3211651371759672
+  nodes 505   cost 0.0
+111123 scale 46 magnitude 1.3378444948274932
+  nodes 1667   cost 0.0
+111133 scale 46 magnitude 0.08663578560292251
+  nodes 305   cost 0.0
+111223 scale 46 magnitude 79.35210007829734
+  nodes 479   cost 0.0
+112100 scale 46 magnitude 1.3382643169623947
+  nodes 2149   cost 0.0
+112200 scale 46 magnitude 79.31598095161206
+  nodes 2149   cost 0.0
+112300 scale 46 magnitude 79.31537446768719
+  nodes 2833   cost 0.0
+122000 scale 46 magnitude 79.31562455708553
+  nodes 5597   cost 0.0
+222000 scale 46 magnitude 79.31533443495998
+  nodes 4261   cost 0.0
+verified bound 80.67029694043893 nodes 85544
+PASS  case 7 excluded, excess in units of 1e-9 >= 52825
+Conditional graph restrictions verified. See README.md for the stationary premises.
+cut4-2-D10  E - U >= 0.002026662605055
+cut4-3-D10  E - U >= 0.046158317992055
+cut4-4-D10  E - U >= 0.069816199629637
+cut4-5-D10  E - U >= 0.084609993658901
+Every set of 2 through 9 vertices has at least five external neighbours.
+Uniform bounds verified. R > 4.9 Id and Q + 128 pi > 0.014 Id.
+Symmetry checked. The local minimizer has exactly six symmetries, all proper (D3).
+Reference energy, interior and gradient (< 1e-16) verified.
+LOCAL ARITHMETIC VERIFIED. See LOCAL.md for the analytic implication.
+i6-near-th+200-b100-e030-c0030.plain.cert.json.gz   B >= 80.670233929461753
+Confinement verified on all 105 pairs. Each deviation is < 0.0583. The distance to the nearest inner face is >= 0.0599.
+y6-top-d100-e030-torn-1_10-2_5.cert.json.gz   B >= 80.673660647224127
+d4-torn-p1_10-q1_14.cert.json.gz   B >= 80.671266906006325
+d4-torn-p1_10-q5_9.cert.json.gz   B >= 80.670702856060411
+d4-torn-p5_9-q2_5.cert.json.gz   B >= 80.670526129508245
+k15-torn-p5_9-q1_10.cert.json.gz   B >= 80.671159452550186
+common denominator of all interval ends: 10000
+(1) the last box is W at theta = 1/5, top = 4/5: True; the graph has 39 edges, degrees [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6], 12 automorphisms
+    5 nested boxes, each mapped to itself by every automorphism: True
+    102 cells in the list, 699 different images
+(2) layer 1 (k15-hull-b100.json -> k15-hull-b150.json): 198 boxes A(j, p, side)
+(2) layer 2 (k15-hull-b150.json -> k15-hull-b200.json): 195 boxes A(j, p, side)
+(2) layer 3 (k15-hull-b200.json -> k15-hull-b300.json): 153 boxes A(j, p, side)
+(2) layer 4 (k15-hull-b300.json -> k15-K.json): 123 boxes A(j, p, side)
+(3) the near cell cuts 6 pairs (the swapped pairs); its images are 2 boxes
+    30 boxes V(p, q)
+cells of the list that were needed: 102; not needed: 0
+COVER VERIFIED: W is contained in the union of the images of the near cell and of the cells of the list
+CORE VERIFIED. At E <= 80.670244115 the entire 0.10 hull reduces to the inner box up to relabelling. The 97 outer energy checks are separate.
+SEP PROVED: 15 points with E <= 80.670244115 have all inner products below 4/5
+Degree 11 minorant, 22 pieces.
+Checked 22 Bernstein layers and 277 rectangles.
+All stationary configurations of 15 points with energy at most 16134048823/200000000 have pair dots below 701/1000.
+Using the stationary upper cut. This route applies to global minimizers.
+broad-p0_1-hi  E - U >= 610361621e-12
+broad-p0_3-hi  E - U >= 1219655319e-12
+broad-p0_4-lo  E - U >= 11040687933e-12
+broad-p0_8-lo  E - U >= 2183020390e-12
+broad-p1_2-lo  E - U >= 2117018791e-12
+broad-p1_3-lo  E - U >= 4573656111e-12
+broad-p1_4-lo  E - U >= 109154809e-12
+broad-p1_5-hi  E - U >= 871981496e-12
+broad-p1_7-hi  E - U >= 3065638606e-12
+broad-p3_6-hi  E - U >= 4208231861e-12
+broad-p3_7-lo  E - U >= 1394767528e-12
+K preliminaries verified. Upper bounds on all 39 edges, lower bounds on 48 nonedges.
+K-p1_6-lo  Gram determinant at most -73827/40000000
+K-p0_3-hi  E - U >= 25372184973e-12
+K-p0_1-hi  E - U >= 19263644523e-12
+K-p3_6-hi  E - U >= 6585984206e-12
+K-p0_2-hi  E - U >= 1569160775e-12
+K-p1_5-lo  E - U >= 22829459728e-12
+0*0* contains graphs [1, 2, 3]
+0x0x has 18 slab orbits
+1**1 contains graphs [4, 5, 6]
+1xx1 has 22 slab orbits
+The six archived central saddle bounds are assumed here. Replay them with --bundle FILE.
+fast-K-p0_8-lo.cert.json.gz   B >= 80.670657534592307
+fast-K-p3_4-hi.cert.json.gz   B >= 80.671099578830762
+fast-K-p0_1-lo.cert.json.gz   B >= 80.670810583627041
+fast-K-p1_3-hi.cert.json.gz   B >= 80.670670385312206
+Cover checked. Remaining slab inequalities for the seven study graphs: 56 (16 for K).
+Checked 250 of 1563 in 7.1 s
+Checked 500 of 1563 in 11.1 s
+Checked 750 of 1563 in 17.8 s
+Checked 1000 of 1563 in 27.8 s
+Checked 1250 of 1563 in 39.5 s
+Checked 1500 of 1563 in 51.9 s
+Checked 1563 of 1563 in 56.1 s
+Exact compact archive replay passed. Smallest margin >= 0.000017100277464.
+Replayed the required archived graph exclusions and all six central saddle boxes.
+Partial theorem passed in 182.4 s. Still open: 853 patterns and 56 sufficient slabs for the seven study graphs. Further graphs may appear.

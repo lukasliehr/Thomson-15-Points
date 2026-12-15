@@ -1,0 +1,9 @@
+22
+'N15.Zonal.PlainTree2.join22' depends on axioms: [propext, Quot.sound]
+real 0.48 peak 431228 user 0.29 sys 0.14
+141
+'N15.Zonal.PlainTree2.join141' depends on axioms: [propext, Quot.sound]
+real 0.45 peak 431196 user 0.31 sys 0.13
+143
+'N15.Zonal.PlainTree2.join143' depends on axioms: [propext, Quot.sound]
+real 0.50 peak 431188 user 0.36 sys 0.13
