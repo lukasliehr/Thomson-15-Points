@@ -1,0 +1,31 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C1
+import Certificates.Zonal.PlainTree1.Cases.B006181
+import Certificates.Zonal.PlainTree1.Cases.B006182
+import Certificates.Zonal.PlainTree1.Cases.B006183
+import Certificates.Zonal.PlainTree1.Cases.B006184
+import Certificates.Zonal.PlainTree1.Cases.B006185
+import Certificates.Zonal.PlainTree1.Cases.B006186
+import Certificates.Zonal.PlainTree1.Cases.B006187
+import Certificates.Zonal.PlainTree1.Cases.B006188
+import Certificates.Zonal.PlainTree1.Cases.B006189
+import Certificates.Zonal.PlainTree1.Cases.B006190
+import Certificates.Zonal.PlainTree1.Cases.B006191
+import Certificates.Zonal.PlainTree1.Joins.J003962
+import Certificates.Zonal.PlainTree1.Joins.J003963
+import Certificates.Zonal.PlainTree1.Joins.J003964
+import Certificates.Zonal.PlainTree1.Joins.J003965
+import Certificates.Zonal.PlainTree1.Joins.J003966
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree1
+open Order
+theorem join3967 : Tape.asks OGrid.model1 45 (hex% "3e0a03edf83e0a83e0f83e0fbfe0f83eaf83e0f83eaf83e0f82a0f83e0a83ef723e0f83e0f83e0f83e0fdbe0f81e0a03e0f83e9f83e0f83f1a83e0f83e0a03e0a03f0f83e9683e0fafe0fdbf6f83f0fb3e0683e9fa280f83e0f83e0f82a0f83e0f83eea83e0fa7e0f83e9f83e0fbbe0a03e0f83e0f8280f83e0fabe0f83f0f83e0f83f6") (hex% "9f4ea32eb75028886d9f4ea333e9d4640000df64375ba8144436c3dd000131d11e8a360bdb8a3a1471a6e1dd9f4ea332b1bb20f0c2c17b8d35d6ea93ee07c40fb0eecfa7519c3ba0000aa0a3dc5110dbca8ba22ea3e000298c57f176d43da0db31b64cf4fa75199f4ea3382f443680003965776b9b9517446a87b3e9d46785f32b9a87a21b794f74460000eb72ff81d62ee87bb3e9d4670eeea3ea87bd11717680006698df41bae26e4699f4ea33450b94f61e19f4ea33c2fa8a14ac2e53cc7670f0800075d38e40ea0a2c83db99bd90751f625d75ba21b5d9d60bda87b7136783a8a903ae1d32b0b85f483de53ccae60a2f641b99aece8436e25d75bba8faa1ee0bdb89a0004a7a23c7a7299e17d6cd905f6d3e9585450a7d000006751b90831e9ca66d9920bee17d2b0a420d1429f4000019d46d8ec8000b6d38f878481d7641828aeceb12eea3e75ba21b6e24e0bda87b1e9ca67874db36da7dc2f881d20bea2853e8000033a8dcac28f4e533c3a769f5b36e17c82fa8a14fa00000cea372b0b81d103a0001a9a71e41ebb3a828b8787b20badd10db897751f60bdb89b50f400139f4470009bf72ee1eed9baa0dd91a663762ed0010a9267c00558d21f") :=
+  supply% (And.intro (And.intro (And.intro (And.intro r120732 (And.intro (And.intro r120730 (And.intro r120729 (And.intro (And.intro (And.intro (And.intro (And.intro (And.intro (And.intro r120646 (And.intro (And.intro (And.intro join3962 r120643) r120644) r120645)) r120647) r120648) r120649) (And.intro (And.intro (And.intro (And.intro join3963 r120678) r120679) r120680) r120681)) join3964) r120728))) r120731)) r120733) (And.intro (And.intro (And.intro (@Closed.split OGrid.model1.grid OGrid.model1.tags (hex% "3e0a03edf83e0a83e0f83e0fbfe0f83eaf83e0f83eaf83e0f82a0f83e0a83ef723e0f83e0f8320f83e0fdbe0f81e0a03e0f83e9903e0f83f1a83e0f83e0a03e0a03f0f83e9303e0fafe0d5bf6f83f0fb3e069fe9fa280f83e0f83e0f82a0f83e0f83eea83e0fa7e0f83e9f83e0fbbe0a03e0f83e0f8280f83e0fabe0f83f0f83e0f83f6") 8 9 27 (by decide) r120734 r120735) join3965) r120764) r120765)) (And.intro (@Closed.split OGrid.model1.grid OGrid.model1.tags (hex% "3e0a03edf83e0a83e0f83e0fbfe0f83eaf83e0f83eaf83e0f82a0f83e0a83ef723e0f83e0f83e0f83e0fdbe0f81e0a03e0f83e9f83e0f83f1a83e0f83e0a03e0a03f0f83e969fe0fafe0fdbf6f83f0fb3e0303e9fa280f83e0f83e0f82a0f83e0f83eea83e0fa7e0f83e9f83e0fbbe0a03e0f83e0f8280f83e0fabe0f83f0f83e0f83f6") 7 8 23 (by decide) (@Closed.split OGrid.model1.grid OGrid.model1.tags (hex% "3e0a03edf83e0a83e0f83e0fbfe0f83eaf83e0f83eaf83e0f82a0f83e0a83ef723e0f83e0f83e0f83e0fdbe0f81e0a03e0f83e9f83e0f83f1a83e0f83e0a03e0a03f0f83e969fe0fafe0fdbf6f83f0fb3e0303e9fa280b03e0f83e0f82a0f83e0f83eea83e0fa7e0f83e9f83e0fbbe0a03e0f83e0f8280f83e0fabe0f83f0f83e0f83f6") 5 12 27 (by decide) r120766 r120767) r120768) (And.intro (And.intro (And.intro (And.intro join3966 r120808) r120809) r120810) r120811)))
+end N15.Zonal.PlainTree1

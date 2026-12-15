@@ -1,0 +1,25 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C3
+import Certificates.Zonal.PlainTree3.Cases.B004349
+import Certificates.Zonal.PlainTree3.Cases.B004354
+import Certificates.Zonal.PlainTree3.Cases.B004355
+import Certificates.Zonal.PlainTree3.Cases.B004356
+import Certificates.Zonal.PlainTree3.Cases.B004357
+import Certificates.Zonal.PlainTree3.Cases.B004369
+import Certificates.Zonal.PlainTree3.Joins.J005100
+import Certificates.Zonal.PlainTree3.Joins.J005101
+import Certificates.Zonal.PlainTree3.Joins.J005102
+import Certificates.Zonal.PlainTree3.Joins.J005103
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree3
+open Order
+theorem join5104 : Tape.asks OGrid.model3 50 (hex% "3e0a03e8fabe0a83e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f83e0f83e0fdbe0f82a0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") (hex% "c58db5b050689d703e918587b785f5c61d04dd6d769f543d908382f58ece892ec832af9936ea3e72c34b08868886dea7b0fb5030cc6d207541b9d9f5b3a217d8bb7430e269c8db485ba20e142") :=
+  supply% (And.intro (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0a83e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f83e0f83e0fdbe0f81e0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 8 12 26 (by decide) join5100 r164194) (And.intro (And.intro (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0783e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f83e0f83e0fdbe0f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb203e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 8 12 26 (by decide) join5101 r164213) (And.intro (And.intro (And.intro (And.intro (And.intro r164247 (And.intro r164246 (And.intro r164245 (And.intro r164244 (And.intro r164243 (And.intro join5102 r164242)))))) r164248) r164249) r164250) r164251)) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0ac3e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f83e0f83e0fdbe0f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 8 12 27 (by decide) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0ac3e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f8340f83e0fdbe0f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 4 12 26 (by decide) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0ac3e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f8340f83e0fdb20f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f83e0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 3 6 22 (by decide) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0ac3e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea383e0f83e0f8340f83e0fdb20f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f82a0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 0 13 24 (by decide) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a03e8fabe0ac3e0f83eafa7e0f83eaf83e0f83eaf83e0f82a0f83e0a83ea382e0f83e0f8340f83e0fdb20f82b0a03e0f83e9f82a0f83eaa83e0f83e0c03e0a03eaf83eb403e0fabe0fdbf6f83eafabe0203ebfae80f83e0f83e0f8280f83e0f8125a83e0fa7e0f83e9f82a0fa3e0c03e0f83e0f8280f83e0fabe0f83eaf83e9f83f6") 3 11 15 (by decide) r164274 join5103) r164275) r164276) r164277) r164278)))
+end N15.Zonal.PlainTree3

@@ -1,0 +1,20 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C1
+import Certificates.Zonal.PlainTree1.Cases.B000018
+import Certificates.Zonal.PlainTree1.Cases.B000019
+import Certificates.Zonal.PlainTree1.Cases.B000020
+import Certificates.Zonal.PlainTree1.Joins.J000015
+import Certificates.Zonal.PlainTree1.Joins.J000016
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree1
+open Order
+theorem join17 : Tape.asks OGrid.model1 40 (hex% "3e0a83eff83e0a83e0f83e0fb7e9f83ecf83e0f83e9f83e0f82a0f83e0a83ed683e0f83e0f83e0f8260a83e0a0280a03e0f83e8a02a0f83efa83e0f83e0a03e0a83edf83e0603e0f83e0ac2b0f83effb7e0fb7e0f82a0f83e0f83e0f82a0f83e0f83eda83e0fa7e0f83e9f82a0fbbe0f83e0f83e0f82a0f83e0fa7e0f83eff83e0f82b0") (hex% "27d3a8cd29e5083227a7d3a8cd29e50832278000245cb760ab8507b2160c1828ceb667d3a8cd29e5083227ad9b4fa7519a53dc11a44f284160aa00019ae5be0c1c2833e9d4678212841913d85067d3a8cd29e5083227b0a0800057b96f830400071f643828ceb64001147447e97d248aa20cfa75199f4ea334a7b44f000039b96f227b05ea8419f4ea334a7b44f4fa7519a53da2780001cdcb7913ca10705e8000c5c287a1463d394cb159767482eb236ba46b96d487a94f2841913da147a8f689ec28382f40007e764392451e9ca6769b6b457674e926cdd6a46a43c82eb236db32b96ca10644f529eea3da14744f491ec17bd9070a080015682873e9d46744f48a29f4ea336cda94f689e914400015ee5be0bd5083248a7d3a8cdb369f4ea3200006dd23d29e91453e9d46694f5b36913c000122e5be89e9244a10705e800133c287a1467d3a8cd29ed13d3e9d46502ad29e4175a2780002bdcb7913ca10705ecfa7519b66da27a4514fa7519d13d22880001cdcb750834a7b05e8000d4c287a1464910001fbec873e9d4667d3a8cd29ed13c0000e5d23cfa7519d13d6cda94f000048b97782f644f28419f4ea33a27ae5ce0bd913ca104000336143d0a33e9d46694f3b3ad13d3e9d46694f689e00007372de44f60bd5083a1467d3a8ce46dd0a2eceb44f48a2b96ca10694f60bd000145850c000d5f6439244000e420a1800822e88eeb66a20800cb490878b0a4ecd136") :=
+  supply% (And.intro r585 (And.intro (And.intro r583 (And.intro (And.intro (And.intro join15 r532) r533) (And.intro (And.intro r581 (And.intro r580 (And.intro (And.intro (And.intro r562 join16) r563) (And.intro (And.intro r578 (And.intro (And.intro r576 (And.intro (And.intro (And.intro (And.intro r568 (And.intro (And.intro r566 (And.intro r564 r565)) r567)) (And.intro r573 (And.intro (And.intro r571 (And.intro r569 r570)) r572))) r574) r575)) r577)) r579)))) r582))) r584))
+end N15.Zonal.PlainTree1

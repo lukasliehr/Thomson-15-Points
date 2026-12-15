@@ -1,0 +1,21 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C0
+import Certificates.Zonal.PlainTree0.Cases.B000037
+import Certificates.Zonal.PlainTree0.Cases.B000038
+import Certificates.Zonal.PlainTree0.Cases.B000039
+import Certificates.Zonal.PlainTree0.Cases.B000040
+import Certificates.Zonal.PlainTree0.Cases.B000041
+import Certificates.Zonal.PlainTree0.Cases.B000042
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree0
+open Order
+theorem join19 : Tape.asks OGrid.model0 43 (hex% "3e0a83e0f83e0a83e0f83eafa3e9f83e0f83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0f82a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e0f83e0f83e9fb3f5f83e0f8280f82a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83e0f8280") (hex% "8921ab41a6935242bb85d4490d5a59149a900006fd6af0d34490d580000cf52f") :=
+  supply% (And.intro (And.intro r666 r667) (And.intro r665 (And.intro (And.intro (And.intro r647 (And.intro r648 r649)) r650) (And.intro r664 (And.intro r663 (And.intro (And.intro r660 (And.intro r661 r662)) (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafe0a83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e0f83e0fabe9fb3f5f83e0f8280f82a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 9 14 13 (by decide) r659 (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e0f83e0fabe9fb3f5f83e0f8280f82a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 3 8 9 (by decide) r658 (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e0f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 6 9 9 (by decide) (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f8100f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 2 13 8 (by decide) r653 (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e8f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f8100f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 1 13 9 (by decide) r651 r652)) (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83e0f83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e9f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 10 13 10 (by decide) r657 (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83eaf83e0f82c0f83e0f83e0f83e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e9f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 1 13 9 (by decide) r656 (@Closed.split OGrid.model0.grid OGrid.model0.tags (hex% "3e0a83eafafeda83e0f83eafa3e9f83eef83e0f83eaf83e0f82c0f83e0f83e0fa7e0a03e0f83e0f83e0a83e0fa6a0a83e0f83e0f82a0f83e8a83e0f83e0fa3e0a83e9f83e9fabe0f83eba02a0f83e9f83e0fabe9fb3f5f83e0f8280fa6a0f83e0f83e0a83e0f83e0a03e0f83e0f83e0f83e0f83e0f8280f83e0f83e0f83e9f83ebf8280") 2 13 8 (by decide) r654 r655))))))))))))
+end N15.Zonal.PlainTree0

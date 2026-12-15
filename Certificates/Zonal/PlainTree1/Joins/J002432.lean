@@ -1,0 +1,21 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C1
+import Certificates.Zonal.PlainTree1.Cases.B003816
+import Certificates.Zonal.PlainTree1.Cases.B003818
+import Certificates.Zonal.PlainTree1.Cases.B003820
+import Certificates.Zonal.PlainTree1.Joins.J002427
+import Certificates.Zonal.PlainTree1.Joins.J002428
+import Certificates.Zonal.PlainTree1.Joins.J002431
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree1
+open Order
+theorem join2432 : Tape.asks OGrid.model1 44 (hex% "3e0a03edf83edac3e0f83e0fbfe8f83ecf83e0f83e0f83e0f82c0f83e0a83ee403e0f83e0f83e0f83e0fdbe0f8280a03e0f83e8f82a0f83f0a83e0f83e0a83e0a83eef83e0683e0fb3e0ac3f6f83f0fafe0fb3e0fa6a0f83e0f83e0f82a0f83e0f80e0a83e0fa7e0f83eaf83e0603e0f83e0f83e0f8280f83e0fabe0f83f0f83e0f83f6") (hex% "2dd294cdba5299657d5116dd294cd445000055ad2cc71000098939f66f905f6c5d10dce91a5b16469b96b248add294cb1d9b65db1861f0c91eb74a533b18648f516d00009172df234dba529987c391a648f5ba5299923c0000aae59ec61a2da0002db5a5d445b74a533ad2add294ceb4a000055511e1ee80008996c766fadd294cdba529900003772ce48f6c61a2db91a61f0d445b74a533b186a2300003996c76e94a66dd294c80001ba88f0f865d248cec5da88ac76694f00005796c60003a35a5d9be000464e91edd294cc91e63b2eceae5ac3e1b37dad2aa22800093417e21b8002d64c6fea3dca8a90f5ba529976750f87b20dba529987c2ece80001ceb4bea3db176cdf20be63b36e94a66dd294cea42a2da0000e75a5bb3a31c4a107b20b1d9ea3db176cdf20be00020372de48f5ba5299ec8366f941eeb49b96a82fa420f51e63b3248a1ee8000c010df511690f72a298da000d2b177c141c3b36e94a667d000006751b767591a6d9743dd63b3248aa20cfa7519d383a90bb20dba00000ca536c767234d16d87bb247aa228000d4b96f66fa7d3a8cec61c8d3d8f5d9d5c49957d4a7aa20c3dd63b3248acdf5ba529987bbb1875236469ea3d66f98ecd16d923d511400058dcb700034dad2d05f5ba52999083ad26dd294ceb4a00005572de491752200014e21be7d3a8c98e2a53d66fb5a4ec5da2d391b5d2320bea88221ba4915cb50001bd487edd294ce4699082ecea7d000006751bec82a0f61f0b1d992456e94a668b6f641c8d3d47941ec9220000eb72cedd294cd16dec82a0f6e5ab1d9923dd478000426b4ba88b66f905f5ba529976750f86dd294cf641a2940000e6e59a83dc8d282fba8f31d9a88b66fadd294ce46931c566faa22b1d9ea3c0001d75a5c922000356e91e90f086e00084d8bbe636f2a2c3bb0504004f9e143") :=
+  supply% (And.intro (And.intro (And.intro (And.intro r74916 (And.intro join2427 r74915)) r74917) r74918) (And.intro (And.intro (And.intro (And.intro (And.intro r74964 (And.intro r74963 (And.intro (And.intro (And.intro (And.intro r74930 (And.intro (And.intro r74928 (And.intro (And.intro r74926 (And.intro (And.intro (And.intro (And.intro r74922 (And.intro (And.intro r74919 r74920) r74921)) r74923) r74924) r74925)) r74927)) r74929)) r74931) (And.intro r74961 join2428)) r74962))) r74965) (And.intro r75056 (And.intro r75055 (And.intro r75054 join2431)))) r75057) r75058))
+end N15.Zonal.PlainTree1

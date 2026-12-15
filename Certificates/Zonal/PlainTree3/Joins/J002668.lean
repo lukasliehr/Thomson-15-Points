@@ -1,0 +1,20 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C3
+import Certificates.Zonal.PlainTree3.Cases.B002418
+import Certificates.Zonal.PlainTree3.Cases.B002421
+import Certificates.Zonal.PlainTree3.Cases.B002422
+import Certificates.Zonal.PlainTree3.Joins.J002666
+import Certificates.Zonal.PlainTree3.Joins.J002667
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree3
+open Order
+theorem join2668 : Tape.asks OGrid.model3 74 (hex% "3e0a83e0f83e0a83e0f83e0f83e0f83e0f83e0f83e0f83e0f83e0f83e0a83e0f83e0f83e0f83e0f83e0a83e0f82a0a03e0f83e0f83e0f83e0f83e0f83e0f83e0a03e0f83ebf83e0f83e0fdbf6f83e0fafe0fabebf8280f83e0f83e0f8280f83e0f83e0a83e0f83e0f83e0f83e0f83e0f83e0f83e0f82a0f83e0f83e0f83e0f83e0f83f6") (hex% "2941914f526d6b3696485518ae62558a1b6a79136286da9414dc8980001cd223a254e4ab85771aad143d6976935aa6d24d4b0c8b7134e3a683c38b09953392ad24da2890535aa6a25db49b8d570aee4554887ad300011a624f6966deef2a6b94dad67a9318aa2154000b218edcb2a75ab080881ce375a5b95d2caaded3ad50000e34eae20738dc2b88535226c50000019b6af1436d4d226000055a29cc5575a663b3caaae57392eb4b3080881ce375a5b95c0001129d5eb59a606463696745120aa62558a1b6a745aede9c6cb48d7a20b269c57db1959516861d24db49b8d55aa672558a1b6a5934d239c6c3d10715f68617254ca8b4935aa6da4dc6a800067e8a3414dc2abad2d3032314155b49ad5375a20000afc89ee51512ea58645b2b0aa1ef641834d89a5d4b6de9918587a5934d2c322d64ca0000aba21d283229000037850d9535235c57d6a9b49368a2e34dd68ae53722ad0c3b49b85520a6a25400088d891d28322964caca9b15f5aa6d24db49b45120a6e354c486e51528322964d3a27b1b0b2a25275c6ab4916d2a624d6a9ae5120aa725400037b915d12ee1558a1b6a5d9f76419184c9a70f4e142e88366fb632e2bec6c2e4a9832daa6da4cca8b4933122e44c82aae5371aae155a286895000192eb4fa184001d4d223b4b3caaba5f53a600121ac76e59518aa214dd4ab5ac8009d5b7b6002e95d53c8aa") :=
+  supply% (And.intro r85810 (And.intro join2666 (And.intro (And.intro (And.intro r85751 (And.intro r85750 (And.intro r85746 (And.intro (And.intro r85747 r85748) r85749)))) r85752) (And.intro (And.intro r85808 (And.intro (And.intro r85799 (And.intro r85798 (And.intro r85797 (And.intro (And.intro r85795 (And.intro r85794 (And.intro (And.intro join2667 r85792) r85793))) r85796)))) (And.intro r85807 (And.intro r85806 (And.intro r85805 (And.intro (And.intro (And.intro r85800 (And.intro r85801 r85802)) r85803) r85804)))))) r85809))))
+end N15.Zonal.PlainTree3

@@ -1,0 +1,27 @@
+module
+import N15.Zonal.Supply
+public import Certificates.Zonal.OGrid
+public import N15.Zonal.OrderFront
+public import Certificates.Zonal.OrderCuts.C3
+import Certificates.Zonal.PlainTree3.Cases.B002332
+import Certificates.Zonal.PlainTree3.Cases.B002333
+import Certificates.Zonal.PlainTree3.Cases.B002334
+import Certificates.Zonal.PlainTree3.Cases.B002335
+import Certificates.Zonal.PlainTree3.Cases.B002336
+import Certificates.Zonal.PlainTree3.Cases.B002337
+import Certificates.Zonal.PlainTree3.Cases.B002338
+import Certificates.Zonal.PlainTree3.Cases.B002339
+import Certificates.Zonal.PlainTree3.Cases.B002344
+import Certificates.Zonal.PlainTree3.Joins.J002576
+import Certificates.Zonal.PlainTree3.Joins.J002577
+import Certificates.Zonal.PlainTree3.Joins.J002581
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Zonal.PlainTree3
+open Order
+theorem join2582 : Tape.asks OGrid.model3 46 (hex% "3e0a83e8fa7e0a83e0f83eafa7e0f83eaf83e0f83e9f83e0f82a0f83e0a83eafa2e0f83e0f83e0f83e0a83e0f82a0a03e0f83e9f82a0f83e9a83e0f83e0f83e0a03eaf83eb383e0fabe0fdbf6f83eafabe0483ebfaa80f83e0f83e0f8280f83e0f8100a83e0fa7e0f83e8f82a0fa7e0c03e0f83e0f82a0f83e0fa7e0f83eaf83e9f83f6") (hex% "c58db5aecea420ba45508a40fb1d34141a585a8ea836886deb6b50f7b2168b587dbb7a6636e1eda506452c4f61f4d283229a27d250b236c841626ba71505d59baea75a8e9422d212828382f69615b3610dbd906836c3eda87a00055b45be1eddbd331b4000f110bb957cea5a45f6346db5b8c2ea5a836f0c2957da8fb1a36daea3a957dc30a837000057ec8750f71636d6cabec58db5b8b1b6b40000da847d47d050745aba9600013141bf1636d6a841e17d2afb1636d6c141e17da2d5422ba960000cd41bf0f68000e3ec8750f40010075b787db31b4436e2c6dad748aa1160a0ba96a0db2afb45a886ddbd30fb751f543dc58db5ba09b45cba96e17da8faa1ec3eda0dc21b655f0000b1ec87d6e66368001c4217722f8002a6f443a506452c4f481f52c322d828240ea8a1703ad38ba8f989cd212ea754b09422886d87db50f76f6d06d98db2af9d4b7641c3db82f645f000174d16fd108000f16143b0d3c699934e2c6dadd47d89a741362c6dada424ea5b51f52c2c74c21b40003ad06f2175d6e6a1ecabee34d0fa6636e2c6dade17da09a90961edeb6b82f6961086da87b8b1b6b6d22bb3a2074e91751d61edb66ca1160a0c83da424ea5a96175b5c17a21b6a1e80011aa0df2afb1636d6886de17d87b69615212d04d2afbadad43da0dc0002c485de26d87db31b40017af643917dd1070a13269b0ca0012ca4cbd2c322deb6d82f7a9d4c6dc4db2b0bb20c3edc74ca4ea45f6de9e884c4e593490ba932dc69800094e2c3") :=
+  supply% (And.intro (And.intro r82835 (And.intro r82834 (And.intro r82833 (And.intro (And.intro (And.intro r82830 (And.intro (And.intro r82828 (And.intro r82827 (And.intro r82826 (And.intro (And.intro (And.intro r82823 (And.intro (And.intro (And.intro r82820 (And.intro (And.intro r82816 (And.intro r82817 r82818)) r82819)) r82821) r82822)) r82824) r82825)))) r82829)) r82831) r82832)))) (And.intro (And.intro (And.intro (And.intro r82907 (And.intro (And.intro r82902 join2576) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a83e8fa7e0ac3e0f83eafa7e0f83eaf83e0f83e9f83e0f82a0f83e0a83eafa2e0f83e0f83e0f83e0ac3e0f82b0a03e0f83e9f82a0f83e9a83e0f83e0c03e0a03eaf83eb383e0fabe0fdbf6f83eafabe0203ebfaa80f83e0f83e0f8280f83e0f8100a83e0fa7e0f83e8c82a0fa7e0c03e0f83e0f82a0f83e0fa7e0f83eaf83e9f83f6") 4 12 27 (by decide) (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a83e8fa7e0ac3e0f83eafa7e0f83eaf83e0f83e9f83e0f82a0f83e0a83eafa2e0f83e0f83e0f83e0ac340f82b0a03e0f83e9f82a0f83e9a83e0f83e0c03e0a03eaf83eb383e0fabe0fdbf6f83eafabe0203ebfaa80f83e0f83e0f8280f83e0f8100a83e0fa7e0f83e8c82a0fa7e0c03e0f83e0f82a0f83e0fa7e0f83eaf83e9f83f6") 1 9 15 (by decide) r82905 (@Closed.split OGrid.model3.grid OGrid.model3.tags (hex% "3e0a83e8fa7e0ac3e0f83eafa7e0f83eaf83e0f83e9f83e0f82a0f83e0a83eafa2e0f83e0f83e0f83e0ac340f82b0a03e0f83e9f82a0f83e9a83e0f83e0c03e0a03eaf83eb383e0fabe0fdbf6f83eafabe0203ebfbe80f83e0f83e0f8280f83e0f8100a83e0fa7e0f83e8c82a0fa7e0c03e0f83e0f82a0f83e0fa7e0f83eaf83e9f83f6") 1 2 14 (by decide) r82903 r82904)) r82906))) r82908) r82909) (And.intro (And.intro r83067 (And.intro (And.intro (And.intro r82939 join2577) join2581) r83066)) r83068)))
+end N15.Zonal.PlainTree3

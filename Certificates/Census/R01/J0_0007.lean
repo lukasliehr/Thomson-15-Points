@@ -1,0 +1,91 @@
+module
+public import Certificates.Census.R01.B000896
+public import Certificates.Census.R01.B000897
+public import Certificates.Census.R01.B000898
+public import Certificates.Census.R01.B000899
+public import Certificates.Census.R01.B000900
+public import Certificates.Census.R01.B000901
+public import Certificates.Census.R01.B000902
+public import Certificates.Census.R01.B000903
+public import Certificates.Census.R01.B000904
+public import Certificates.Census.R01.B000905
+public import Certificates.Census.R01.B000906
+public import Certificates.Census.R01.B000907
+public import Certificates.Census.R01.B000908
+public import Certificates.Census.R01.B000909
+public import Certificates.Census.R01.B000910
+public import Certificates.Census.R01.B000911
+public import Certificates.Census.R01.B000912
+public import Certificates.Census.R01.B000913
+public import Certificates.Census.R01.B000914
+public import Certificates.Census.R01.B000915
+public import Certificates.Census.R01.B000916
+public import Certificates.Census.R01.B000917
+public import Certificates.Census.R01.B000918
+public import Certificates.Census.R01.B000919
+public import Certificates.Census.R01.B000920
+public import Certificates.Census.R01.B000921
+public import Certificates.Census.R01.B000922
+public import Certificates.Census.R01.B000923
+public import Certificates.Census.R01.B000924
+public import Certificates.Census.R01.B000925
+public import Certificates.Census.R01.B000926
+public import Certificates.Census.R01.B000927
+public import Certificates.Census.R01.B000928
+public import Certificates.Census.R01.B000929
+public import Certificates.Census.R01.B000930
+public import Certificates.Census.R01.B000931
+public import Certificates.Census.R01.B000932
+public import Certificates.Census.R01.B000933
+public import Certificates.Census.R01.B000934
+public import Certificates.Census.R01.B000935
+public import Certificates.Census.R01.B000936
+public import Certificates.Census.R01.B000937
+public import Certificates.Census.R01.B000938
+public import Certificates.Census.R01.B000939
+public import Certificates.Census.R01.B000940
+public import Certificates.Census.R01.B000941
+public import Certificates.Census.R01.B000942
+public import Certificates.Census.R01.B000943
+public import Certificates.Census.R01.B000944
+public import Certificates.Census.R01.B000945
+public import Certificates.Census.R01.B000946
+public import Certificates.Census.R01.B000947
+public import Certificates.Census.R01.B000948
+public import Certificates.Census.R01.B000949
+public import Certificates.Census.R01.B000950
+public import Certificates.Census.R01.B000951
+public import Certificates.Census.R01.B000952
+public import Certificates.Census.R01.B000953
+public import Certificates.Census.R01.B000954
+public import Certificates.Census.R01.B000955
+public import Certificates.Census.R01.B000956
+public import Certificates.Census.R01.B000957
+public import Certificates.Census.R01.B000958
+public import Certificates.Census.R01.B000959
+public import Certificates.Census.R01.B000960
+public import Certificates.Census.R01.B000961
+public import Certificates.Census.R01.B000962
+public import Certificates.Census.R01.B000963
+public import Certificates.Census.R01.B000964
+public import Certificates.Census.R01.B000965
+public import Certificates.Census.R01.B000966
+public import Certificates.Census.R01.B000967
+public import Certificates.Census.R01.B000968
+public import Certificates.Census.R01.B000969
+public import Certificates.Census.R01.B000970
+public import Certificates.Census.R01.B000971
+public import Certificates.Census.R01.B000972
+public import Certificates.Census.R01.B000973
+public import Certificates.Census.R01.B000974
+import CAPNumeral.Hex
+set_option Elab.async false
+set_option maxHeartbeats 0
+set_option maxRecDepth 1000000
+@[expose] public section
+namespace N15.Graph.Replay.Census
+namespace R01
+theorem J0_0007 : jobs.Segment (Zonal.keys book.chunks) 574906 624474 :=
+  (Atlas.join (Atlas.join (Atlas.join (Atlas.join (Atlas.join (Atlas.join B000896 B000897) (Atlas.join B000898 B000899)) (Atlas.join (Atlas.join B000900 B000901) (Atlas.join B000902 (Atlas.join B000903 B000904)))) (Atlas.join (Atlas.join (Atlas.join B000905 B000906) (Atlas.join B000907 (Atlas.join B000908 B000909))) (Atlas.join (Atlas.join B000910 B000911) (Atlas.join B000912 (Atlas.join B000913 B000914))))) (Atlas.join (Atlas.join (Atlas.join (Atlas.join B000915 B000916) (Atlas.join B000917 (Atlas.join B000918 B000919))) (Atlas.join (Atlas.join B000920 B000921) (Atlas.join B000922 (Atlas.join B000923 B000924)))) (Atlas.join (Atlas.join (Atlas.join B000925 B000926) (Atlas.join B000927 (Atlas.join B000928 B000929))) (Atlas.join (Atlas.join B000930 B000931) (Atlas.join B000932 (Atlas.join B000933 B000934)))))) (Atlas.join (Atlas.join (Atlas.join (Atlas.join (Atlas.join B000935 B000936) (Atlas.join B000937 (Atlas.join B000938 B000939))) (Atlas.join (Atlas.join B000940 B000941) (Atlas.join B000942 (Atlas.join B000943 B000944)))) (Atlas.join (Atlas.join (Atlas.join B000945 B000946) (Atlas.join B000947 (Atlas.join B000948 B000949))) (Atlas.join (Atlas.join B000950 B000951) (Atlas.join B000952 (Atlas.join B000953 B000954))))) (Atlas.join (Atlas.join (Atlas.join (Atlas.join B000955 B000956) (Atlas.join B000957 (Atlas.join B000958 B000959))) (Atlas.join (Atlas.join B000960 B000961) (Atlas.join B000962 (Atlas.join B000963 B000964)))) (Atlas.join (Atlas.join (Atlas.join B000965 B000966) (Atlas.join B000967 (Atlas.join B000968 B000969))) (Atlas.join (Atlas.join B000970 B000971) (Atlas.join B000972 (Atlas.join B000973 B000974)))))))
+end R01
+end N15.Graph.Replay.Census
