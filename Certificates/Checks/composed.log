@@ -1,8 +1,0 @@
-Thomson15.verified_census : FiniteCoverage catalogue
-'Thomson15.verified_census' depends on axioms: [propext, Classical.choice, Quot.sound]
-Thomson15.thomson_15_exclusions {x : Configuration} (m : Minimum x) : ¬Occurs x (keys [Extra.batch] ++ keys catalogue)
-'Thomson15.thomson_15_exclusions' depends on axioms: [propext, Classical.choice, Quot.sound]
-Thomson15.thomson_15_key {x : Configuration} (m : Minimum x) : Occurs x [Slabs.key]
-'Thomson15.thomson_15_key' depends on axioms: [propext, Classical.choice, Quot.sound]
-Thomson15.thomson_15_points : Solution
-'Thomson15.thomson_15_points' depends on axioms: [propext, Classical.choice, Quot.sound]

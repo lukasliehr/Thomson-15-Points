@@ -1,96 +1,118 @@
-"""Reassemble large files of the independent replay. Only standard Python is needed."""
+#!/usr/bin/env python3
+"""Unpack the certificate modules and compare them with the manifest.
 
+    python3 Certificates/unpack.py            unpack every `*.lean.xz` below Certificates/, then check all modules
+    python3 Certificates/unpack.py --check    only check the modules against Certificates/MANIFEST.sha256
+    python3 Certificates/unpack.py --clean    remove the unpacked modules again
+
+The data modules of the certificates are stored as `<name>.lean.xz`. Lean needs them as `<name>.lean` in the
+same folder; this program writes these files. `MANIFEST.sha256` holds the SHA-256 of every Lean module below
+`Certificates/` (of a data module in its unpacked form), in the format of `sha256sum`. The program needs
+Python 3 and its standard library only. The option `--jobs N` sets the number of processes (default: all cores).
+"""
 import argparse
-from hashlib import sha256
-from pathlib import Path
-from tempfile import NamedTemporaryFile
+import hashlib
+import lzma
+import os
+import sys
+from concurrent.futures import ProcessPoolExecutor
 
-ROOT = Path(__file__).resolve().parent
-REFERENCE = ROOT / "Reference"
-PARTS = ROOT / "Parts"
-CHUNK = 80 * 1024**2
-
-
-def entries():
-    for line in (REFERENCE / "reduction/twelve/SHA256SUMS").read_text().splitlines():
-        digest, name = line.split("  ", 1)
-        if not name.startswith("reduction/") or ".." in Path(name).parts:
-            continue
-        yield digest, Path(name)
+ROOT = os.path.dirname(os.path.abspath(__file__))
+MANIFEST = os.path.join(ROOT, "MANIFEST.sha256")
 
 
-def digest_file(path):
-    value = sha256()
-    with path.open("rb") as f:
-        for buf in iter(lambda: f.read(1024**2), b""):
-            value.update(buf)
-    return value.hexdigest()
+def read_manifest():
+    entries = {}
+    with open(MANIFEST, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if line:
+                digest, path = line.split("  ", 1)
+                entries[path] = digest
+    return entries
 
 
-def split():
-    """For maintainers, after the reference manifest has been checked."""
-    paths = []
-    for expected, name in entries():
-        path = REFERENCE / name
-        if path.stat().st_size <= CHUNK:
-            continue
-        if digest_file(path) != expected:
-            raise ValueError(f"{path} differs from the reference manifest")
-        paths.append(name)
-        directory = PARTS / name
-        directory.mkdir(parents=True, exist_ok=True)
-        with path.open("rb") as source:
-            n = 0
-            while data := source.read(CHUNK):
-                (directory / f"{n:03d}").write_bytes(data)
-                n += 1
-        print(name, n, "parts")
-    (PARTS / "exclude.txt").write_text("".join(f"/Certificates/Reference/{n}\n" for n in paths))
+def sha256_of(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
-def restore(directory, dest, expected):
-    if dest.exists():
-        if digest_file(dest) == expected:
-            return
-        raise ValueError(f"Existing file differs from the manifest, will not overwrite {dest}")
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(dir=dest.parent, delete=False) as out:
-        temp = Path(out.name)
-        try:
-            digest = sha256()
-            for chunk in sorted(directory.iterdir()):
-                with chunk.open("rb") as inp:
-                    for buf in iter(lambda: inp.read(1024**2), b""):
-                        digest.update(buf)
-                        out.write(buf)
-            if digest.hexdigest() != expected:
-                raise ValueError(f"Missing or corrupt parts for {dest}")
-            out.flush()
-            dest.hardlink_to(temp)
-        finally:
-            temp.unlink()
+def unpack_one(job):
+    """Write the module of one `.lean.xz` file unless it is there with the digest of the manifest."""
+    rel, digest = job
+    target = os.path.join(ROOT, rel)
+    if os.path.exists(target) and sha256_of(target) == digest:
+        return rel, "kept"
+    with lzma.open(target + ".xz", "rb") as f:
+        data = f.read()
+    if hashlib.sha256(data).hexdigest() != digest:
+        return rel, "MISMATCH"
+    tmp = target + ".part"
+    with open(tmp, "wb") as f:
+        f.write(data)
+    os.replace(tmp, target)
+    return rel, "unpacked"
 
 
-def unpack(target):
-    total = 0
-    paths = set((PARTS / "exclude.txt").read_text().splitlines())
-    for expected, name in entries():
-        path = f"/Certificates/Reference/{name}"
-        if path in paths:
-            restore(PARTS / name, target / name, expected)
-            paths.remove(path)
-            total += 1
-    if paths:
-        raise ValueError(f"Not in reference manifest: {paths}")
-    print(f"Verified {total} large replay inputs.")
+def check_one(job):
+    rel, digest = job
+    target = os.path.join(ROOT, rel)
+    if not os.path.exists(target):
+        return rel, "MISSING"
+    return rel, "ok" if sha256_of(target) == digest else "MISMATCH"
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--check", action="store_true", help="only compare the modules with the manifest")
+    ap.add_argument("--clean", action="store_true", help="remove the unpacked modules")
+    ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="number of processes")
+    args = ap.parse_args()
+
+    manifest = read_manifest()
+    packed = sorted(rel for rel in manifest if os.path.exists(os.path.join(ROOT, rel + ".xz")))
+
+    if args.clean:
+        removed = 0
+        for rel in packed:
+            target = os.path.join(ROOT, rel)
+            if os.path.exists(target):
+                os.remove(target)
+                removed += 1
+        print(f"removed {removed} unpacked modules")
+        return 0
+
+    bad = []
+    with ProcessPoolExecutor(max_workers=max(1, args.jobs)) as pool:
+        if not args.check:
+            counts = {}
+            jobs = [(rel, manifest[rel]) for rel in packed]
+            for k, (rel, state) in enumerate(pool.map(unpack_one, jobs, chunksize=8), 1):
+                counts[state] = counts.get(state, 0) + 1
+                if state == "MISMATCH":
+                    bad.append((rel, state))
+                if k % 500 == 0 or k == len(jobs):
+                    print(f"  {k} of {len(jobs)} data modules", flush=True)
+            print("data modules: " + ", ".join(f"{v} {k}" for k, v in sorted(counts.items())))
+        jobs = sorted(manifest.items())
+        ok = 0
+        for rel, state in pool.map(check_one, jobs, chunksize=8):
+            if state == "ok":
+                ok += 1
+            else:
+                bad.append((rel, state))
+    print(f"modules of the manifest: {len(manifest)}; with the digest of the manifest: {ok}")
+    for rel, state in bad[:20]:
+        print(f"  {state}: {rel}", file=sys.stderr)
+    if bad:
+        print(f"FAILED: {len(bad)} modules are missing or differ from the manifest", file=sys.stderr)
+        return 1
+    print("all modules agree with the manifest")
+    return 0
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split", action="store_true", help="regenerate parts from complete inputs")
-    parser.add_argument("--target", type=Path, default=REFERENCE, help="directory for reconstructed files")
-    args = parser.parse_args()
-    if args.split:
-        split()
-    else:
-        unpack(args.target)
+    sys.exit(main())

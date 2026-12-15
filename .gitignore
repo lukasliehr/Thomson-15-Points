@@ -1,7 +1,45 @@
-/.lake/
-/.ruff_cache/
+# Lean build output and downloaded dependencies
+.lake/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
 __pycache__/
 *.pyc
+.DS_Store
+
+# Data modules of the certificates, unpacked from the .lean.xz files by Certificates/unpack.py.
+# (The statement modules in these folders are tracked.)
+/Certificates/Census/Index.lean
+/Certificates/Census/Final/B*.lean
+/Certificates/Census/R[0-9][0-9]/B*.lean
+/Certificates/Census/R[0-9][0-9]/D*.lean
+/Certificates/Cuts/Data/*.lean
+/Certificates/EdgeCount/Lower/Box*.lean
+/Certificates/EdgeCount/Upper/Box*.lean
+/Certificates/Inner/Data.lean
+/Certificates/Patches/Data/*.lean
+/Certificates/Separation/Degree3/*.lean
+/Certificates/Separation/Degree8/*.lean
+/Certificates/Seven/T*.lean
+/Certificates/Seven/LinkT*.lean
+/Certificates/Typed/Data/*.lean
+/Certificates/Wide/Data.lean
+/Certificates/Zonal/*/Cases/*.lean
+/Certificates/Zonal/*/Groups/*.lean
+/Certificates/**/*.lean.part
+
+# Large files of the proof that does not use Lean, joined from the pieces in Certificates/Reference/Parts
+# by Certificates/Reference/assemble.py.
 /Certificates/Reference/reduction/stationary/proof-inputs.tar
 /Certificates/Reference/reduction/cells12/trees/g001-W.tree.delta
 /Certificates/Reference/reduction/cells12/trees/g003-W.tree.delta
@@ -17,5 +55,3 @@ __pycache__/
 /Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p3_7-hi.tree.delta
 /Certificates/Reference/reduction/twelve/ordered/trees/fast-K-p3_7-lo.tree.delta
 /Certificates/Reference/reduction/twelve/zonal/additional.gz
-
-/Challenge.lean
