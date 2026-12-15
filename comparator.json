@@ -1,33 +1,25 @@
 {
-  "challenge_module": "Challenge",
+  "challenge_module": "Showcase",
   "solution_module": "Showcase_WithProofs",
   "theorem_names": [
-    "Thomson15.thomson_15_candidate",
-    "Thomson15.thomson_15_bounds"
+    "Thomson15.thomson_15_points"
   ],
   "definition_names": [
     "Thomson15.Point",
-    "Thomson15.Configuration",
     "Thomson15.IsConfiguration",
     "Thomson15.E",
     "Thomson15.Congruent",
     "Thomson15.IsUniqueMinimizer",
-    "Thomson15.motion",
-    "Thomson15.coordinates",
-    "Thomson15.X₀",
-    "Thomson15.volume",
+    "Thomson15.rotateZ",
+    "Thomson15.rotateX",
+    "Thomson15.IsSymmetry",
     "Thomson15.HasSymmetryGroupD3",
-    "Thomson15.polyEdges",
-    "Thomson15.polyTriangles",
+    "Thomson15.edges",
+    "Thomson15.triangles",
     "Thomson15.IsFace",
     "Thomson15.IsPolyhedron",
-    "Thomson15.E₀",
-    "Thomson15.Identified",
-    "Thomson15.Nearby",
-    "Thomson15.CandidateBranch",
-    "Thomson15.Equilibrium",
-    "Thomson15.Bounds",
-    "Thomson15.Solution"
+    "Thomson15.X₀",
+    "Thomson15.E₀"
   ],
   "permitted_axioms": [
     "propext",

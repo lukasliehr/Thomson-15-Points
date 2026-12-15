@@ -1,143 +1,201 @@
-module
-public import Mathlib
+import Mathlib
 
 /-!
 # The Thomson problem for 15 points
 
-The standalone statement uses only Mathlib. The coordinate table fixes
-a labelling and an orientation. The points of the exact minimizer are
-quantified over the real numbers. The table serves to identify them.
+The Thomson problem asks for the configurations of `N` points on the unit sphere of `ℝ³` that
+minimize the Coulomb energy, the sum of the reciprocal distances over all pairs of points.
+This file states its solution for `N = 15`: a minimizer exists, it is unique up to orthogonal
+transformations and relabelling of the points, its symmetry group is the dihedral group `D₃` of
+six rotations, its convex hull is a polyhedron with 39 edges and 26 triangular faces, and its
+coordinates are given up to `10⁻⁵⁰`.
 
-`Showcase_WithProofs.lean` proves the bounds, local comparison and
-global reduction. `Showcase_Global.lean` applies all certificates and
-proves `Thomson15.thomson_15_points : Thomson15.Solution`.
+All definitions needed to read the statement are included here, and Mathlib is the only import.
+The same statement, with its proof, appears in `Showcase_WithProofs.lean`.
 -/
-@[expose] public section
+
 noncomputable section
+
 namespace Thomson15
 
+/-! ## Configurations and Coulomb energy -/
+
+/-- Three-dimensional Euclidean space. -/
 abbrev Point := EuclideanSpace ℝ (Fin 3)
-abbrev Configuration := Fin 15 → Point
 
-def IsConfiguration (X : Configuration) : Prop :=
-  (∀ i, ‖X i‖ = 1) ∧ Function.Injective X
+/-- Fifteen distinct points on the unit sphere. -/
+def IsConfiguration (Y : Fin 15 → Point) : Prop :=
+  (∀ i, ‖Y i‖ = 1) ∧ Function.Injective Y
 
-/-- Each of the 105 unordered pairs occurs exactly once. -/
-def E (X : Configuration) : ℝ :=
-  ∑ i : Fin 15, ∑ j : Fin 15 with i < j, 1 / ‖X i - X j‖
+/-- The Coulomb energy, summed over the 105 unordered pairs of points.
+(For two equal points Lean evaluates `1 / 0` to `0`; the theorem below concerns configurations
+of distinct points only.) -/
+def E (Y : Fin 15 → Point) : ℝ :=
+  ∑ i : Fin 15, ∑ j : Fin 15 with i < j, 1 / ‖Y i - Y j‖
 
-def Congruent (Y X : Configuration) : Prop :=
-  ∃ (U : Point ≃ₗᵢ[ℝ] Point) (σ : Equiv.Perm (Fin 15)), ∀ i, Y i = U (X (σ i))
+/-- `Y` arises from `Z` by an orthogonal transformation and a permutation of the labels.
+Here `Point ≃ₗᵢ[ℝ] Point` is the type of the linear isometries of `ℝ³` onto itself, that is, of
+the orthogonal transformations, and `Equiv.Perm (Fin 15)` is the type of the permutations of the
+labels `0, …, 14`. -/
+def Congruent (Y Z : Fin 15 → Point) : Prop :=
+  ∃ (U : Point ≃ₗᵢ[ℝ] Point) (σ : Equiv.Perm (Fin 15)),
+    ∀ i, Y i = U (Z (σ i))
 
-def IsUniqueMinimizer (X : Configuration) : Prop :=
-  IsConfiguration X ∧ ∀ Y, IsConfiguration Y →
-    E X ≤ E Y ∧ (E Y = E X ↔ Congruent Y X)
+/-- `Z` is a configuration that attains the global minimum of the energy, and equality occurs
+exactly at its congruent copies. -/
+def IsUniqueMinimizer (Z : Fin 15 → Point) : Prop :=
+  IsConfiguration Z ∧ ∀ Y, IsConfiguration Y →
+    E Z ≤ E Y ∧ (E Y = E Z ↔ Congruent Y Z)
 
-/-- The six permutations in the order 1, r, r², s, rs, r²s. -/
-def motion : Fin 6 → Fin 15 → Fin 15 :=
-  ![![0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
-    ![12, 2, 9, 13, 7, 14, 3, 11, 0, 1, 5, 4, 8, 6, 10],
-    ![8, 9, 1, 6, 11, 10, 13, 4, 12, 2, 14, 7, 0, 3, 5],
-    ![0, 10, 14, 7, 13, 9, 11, 3, 12, 5, 1, 6, 8, 4, 2],
-    ![12, 5, 10, 11, 6, 1, 4, 13, 8, 14, 2, 3, 0, 7, 9],
-    ![8, 14, 5, 4, 3, 2, 7, 6, 0, 10, 9, 13, 12, 11, 1]]
+/-! ## The symmetry group -/
 
-def coordinates : Fin 15 → Fin 3 → ℤ :=
-  ![![-127118881542300137776641761120872407523712677908042609031694445747981988617560959914978996974227268237252395, -197310517038906208732569281774786884815498787232236923966078866503747788267257765657185103236824052190598102, -972064478222136336503061136866673433542672465225331564208296174286602785637802391442086386912684361448371644],
-    ![-303964450905691278471066579832426432670141878371704393068691610491037744895048146890036919382069650637618299, -895202297470157472391193771305722912420909878282981199909828373574827058652099903662882677101593675249497841, -325911735274680296108538885830013650818093274660689249757370734721051401929282730394616952971251961903666445],
-    ![337745718322049923564621862487926557876260497347803047321081927760841612185838001229725126556388529187654035, -170377103143658311228182338534080672152386523023744357162223770929109077850881252305332799416241620746194641, 925688647699375066590993761155289966436597540068199526589348818551371898079306756741509197297472720539165770],
-    ![-698352516485653772426159731205144056429863556863874569913759957259894481458496555251353109790433000325982384, 432583453205440070674011952593458379860661425007722279402695394208764289234537017288482901826701147119982161, -570241456517334871198353405131585812182941862998951505421624745819135681512378507715711103961792680206070011],
-    ![937761412635483461912480441943023621079200144414023786836316987885408636773127094883810989021827908274360270, -219131104510606698941419581035962358478688284322806960941346778321565278386150310674307946350125681887683562, 269416205911715865634671421165801431230358437151009388674227731309891136154744686193089555022423579521677559],
-    ![-917104381172352375923652357311974658773662782332990346223996283300671832384631366195736901618581726231969432, -346167892931597755068062098589619149945699630182280010852013083812753324530561169009705714939851059586944989, -197705194513888465772859722643218528681776836193791200487711230914305057929963209172534204009206808127829227],
-    ![-188674508797561315663263985250892609135518566780437839568868678948431724844309008460043724223158517407269118, 980672246185828222951698374141725526405646954956828727760643109564846410021895269639221846248907579471814647, 51806131788054588545457529280226258719425006159381020970375093150797093762769995481572777335924164283330701],
-    ![556555982974376853270312115138903431142924784421612135555356610903200878147153646555867007761837620293602125, -652676227795536547335880250265575738115931188713998012134102276212214578683723292406756400644691318954371004, -514061454970136842184933076882511500004547305498939377024185331140239518844143335243203702544895942856828047],
-    ![671547371687250833494197113796396316550129694603106927603300333372547273614808084495676455900782985611557125, 682712445650172389835376085557548256108457203023057000180829840272629570652078375954768169762649148578060982, 287971950256107041443085338516469058194926204975636198173864698741438514630129785791966271138379046794101562],
-    ![821239953133753044809314007327959144017777007965079698127960516669171491608792899943063986958829672847694716, 197369699992487703481565718874099389642573254479564545063716699329376830659500770583236927154083468239223361, -535359823765051034051394983082908445028141379572635060486204760806855802630598244464019775950740777019769675],
-    ![168689705798643643023178450760263143686897820787626813491028806200467135933390244037339680164212898056757803, 685232467846569539537847610538755901117870450786097642259116718347413470415362434515213598111773187806437806, -708519758486993145500798260236601243435614094986804432435903758813146922787563824696687213868869181412676648],
-    ![244574212175943176134936735885483629427734716240721604272343894818413890634325755676030559384186097937375328, -893906226519113310465760573097731617528201617880505959098415428592766152125513952412659351313810925210087127, 375652915506956250656238540910203214930657204032182060629590551908704459178513102423567133457096410524525049],
-    ![-544428490144950695717555352675523909026417016695064318571605887624565284997247124580697458926555717374304730, -485401928611266181102806803782761371292958415790820076214750973768881782384820610297583066525825096387462880, 684092527966029295059975798350204375347746260249695366034431475545164271007672605650120115774305314654270082],
-    ![-851864582502588403228305576511374016084477521432045117181388857398697199251800933404311722154260108772086221, 352457859433988263117350077664085807856512710952759925010525979352935309938955268566018950233019199460344885, 387427658280745008546918990657866407307048521155318412171616700589982511260494058860685340691244468733364750],
-    ![-106606545176402957002395383431747754137130665395814819647383356838770662448341632124354972678779723222518823, 529145125706356295668024879016567443758552326223343380601231810639899159958679119879470666191829699536976303, 841807864341237874842598090637451901527028045345720416577841666703987287198101251986348949502596007924776226]]
+/-- The rotation of `ℝ³` by `2π/3` about the `z`-axis. Here `!₂[x, y, z]` is the Euclidean vector
+with coordinates `(x, y, z)`, and `p 0`, `p 1`, `p 2` are the coordinates of the point `p`. -/
+def rotateZ (p : Point) : Point :=
+  !₂[-(1 / 2) * p 0 - √3 / 2 * p 1, √3 / 2 * p 0 - 1 / 2 * p 1, p 2]
 
-/-- The displayed coordinates in units of 10⁻¹⁰⁸. -/
-def X₀ (i : Fin 15) (k : Fin 3) : ℝ := coordinates i k / 10^108
+/-- The rotation of `ℝ³` by `π` about the `x`-axis. -/
+def rotateX (p : Point) : Point := !₂[p 0, -p 1, -p 2]
 
-/-- Signed volume of the parallelepiped spanned by the three named vectors. -/
-def volume (a b c : Point) : ℝ :=
-  a 0*b 1*c 2 + a 1*b 2*c 0 + a 2*b 0*c 1 -
-  a 0*b 2*c 1 - a 1*b 0*c 2 - a 2*b 1*c 0
+/-- The map `f` of `ℝ³` is a symmetry of the configuration `Z`: it maps the set of the points of
+`Z` onto itself. Here `Set.range Z` is the set `{Z 0, …, Z 14}` of the points of `Z`, and
+`f '' S` is the image of the set `S` under `f`. -/
+def IsSymmetry (f : Point → Point) (Z : Fin 15 → Point) : Prop :=
+  f '' Set.range Z = Set.range Z
 
-/-- The permutation action, its generators and a spanning frame.
-The six negative determinants exclude every orientation-reversing symmetry. -/
-def HasSymmetryGroupD3 (X : Configuration) : Prop :=
-  (∀ σ : Equiv.Perm (Fin 15),
-    (∃ U : Point ≃ₗᵢ[ℝ] Point, ∀ i, U (X i) = X (σ i)) ↔ ∃ s, ∀ i, σ i = motion s i) ∧
-  (∀ s t, motion s 1 = motion t 1 → s = t) ∧
-  (∀ i, motion 0 i = i ∧ motion 1 (motion 1 i) = motion 2 i ∧
-    motion 1 (motion 2 i) = i ∧ motion 3 (motion 3 i) = i ∧
-    motion 1 (motion 3 i) = motion 4 i ∧ motion 2 (motion 3 i) = motion 5 i ∧
-    motion 3 (motion 1 i) = motion 5 i) ∧
-  ∀ s, volume (X (motion s 0)) (X (motion s 1)) (X (motion s 2)) < 0
+/-- The symmetry group of `Z` is the dihedral group `D₃` whose threefold axis is the `z`-axis and
+one of whose three twofold axes is the `x`-axis: the rotation by `2π/3` about the `z`-axis and
+the rotation by `π` about the `x`-axis are symmetries of `Z`, and every orthogonal transformation
+that is a symmetry of `Z` is one of the six rotations that these two generate, namely the
+identity, the rotations by `2π/3` and `4π/3` about the `z`-axis, and the rotations by `π` about
+the `x`-axis and about its two images under the rotations about the `z`-axis. In particular no
+reflection is a symmetry of `Z`. Here `⇑U` is the orthogonal transformation `U` as a map of
+`ℝ³`, and `f ∘ g` is the map `g` followed by the map `f`. -/
+def HasSymmetryGroupD3 (Z : Fin 15 → Point) : Prop :=
+  IsSymmetry rotateZ Z ∧ IsSymmetry rotateX Z ∧
+    ∀ U : Point ≃ₗᵢ[ℝ] Point, IsSymmetry U Z →
+      ⇑U = id ∨ ⇑U = rotateZ ∨ ⇑U = rotateZ ∘ rotateZ ∨
+        ⇑U = rotateX ∨ ⇑U = rotateZ ∘ rotateX ∨ ⇑U = rotateZ ∘ rotateZ ∘ rotateX
 
-/-- The 39 pairs of adjacent labels. -/
-def polyEdges : List (Fin 15 × Fin 15) :=
-  [
-   (0, 1), (0, 3), (0, 5), (0, 7), (0, 9),
-   (0, 10), (1, 5), (1, 7), (1, 11), (1, 12),
-   (2, 4), (2, 8), (2, 11), (2, 12), (2, 14),
-   (3, 5), (3, 6), (3, 10), (3, 13), (4, 7),
-   (4, 8), (4, 9), (4, 11), (5, 12), (5, 13),
-   (6, 8), (6, 10), (6, 13), (6, 14), (7, 9),
-   (7, 11), (8, 9), (8, 10), (8, 14), (9, 10),
-   (11, 12), (12, 13), (12, 14), (13, 14)]
+/-! ## The polyhedron -/
 
-/-- The 26 triangular faces. -/
-def polyTriangles : List (Fin 15 × Fin 15 × Fin 15) :=
-  [
-   (0, 1, 5), (0, 1, 7), (0, 3, 5), (0, 3, 10), (0, 7, 9),
-   (0, 9, 10), (1, 5, 12), (1, 7, 11), (1, 11, 12), (2, 4, 8),
-   (2, 4, 11), (2, 8, 14), (2, 11, 12), (2, 12, 14), (3, 5, 13),
-   (3, 6, 10), (3, 6, 13), (4, 7, 9), (4, 7, 11), (4, 8, 9),
-   (5, 12, 13), (6, 8, 10), (6, 8, 14), (6, 13, 14), (8, 9, 10),
-   (12, 13, 14)]
+/-- The 39 edges of the polyhedron, as pairs of labels. -/
+def edges : List (Fin 15 × Fin 15) :=
+  [(0, 3), (0, 5), (0, 6), (0, 7), (0, 9), (0, 12), (1, 3), (1, 4), (1, 7), (1, 8), (1, 10),
+   (1, 13), (2, 4), (2, 5), (2, 6), (2, 8), (2, 11), (2, 14), (3, 7), (3, 9), (3, 10), (4, 8),
+   (4, 10), (4, 11), (5, 6), (5, 9), (5, 11), (6, 12), (6, 14), (7, 12), (7, 13), (8, 13), (8, 14),
+   (9, 10), (9, 11), (10, 11), (12, 13), (12, 14), (13, 14)]
 
-/-- The points of `x` with a label in `S` form a face of the convex hull of `x`: a plane `⟨u, p⟩ = c` has all points
-of `x` on one side, and it contains the points with a label in `S` and no other point of `x`. -/
-def IsFace (x : Configuration) (S : Set (Fin 15)) : Prop :=
-  S.Nonempty ∧ ∃ (u : Fin 3 → ℝ) (c : ℝ), u ≠ 0 ∧ ∀ i, ∑ k, u k * x i k ≤ c ∧ (∑ k, u k * x i k = c ↔ i ∈ S)
+/-- The 26 triangular faces of the polyhedron, as triples of labels. -/
+def triangles : List (Fin 15 × Fin 15 × Fin 15) :=
+  [(0, 3, 7), (0, 3, 9), (0, 5, 6), (0, 5, 9), (0, 6, 12), (0, 7, 12), (1, 3, 7), (1, 3, 10),
+   (1, 4, 8), (1, 4, 10), (1, 7, 13), (1, 8, 13), (2, 4, 8), (2, 4, 11), (2, 5, 6), (2, 5, 11),
+   (2, 6, 14), (2, 8, 14), (3, 9, 10), (4, 10, 11), (5, 9, 11), (6, 12, 14), (7, 12, 13),
+   (8, 13, 14), (9, 10, 11), (12, 13, 14)]
 
-/-- **The polyhedron**: the faces of `x` are its fifteen points, the 39 pairs of `polyEdges` and the 26 triples of
-`polyTriangles`. -/
-def IsPolyhedron (x : Configuration) : Prop :=
-  ∀ S : Set (Fin 15), IsFace x S ↔
-    (∃ i, S = {i}) ∨ (∃ i j, (i, j) ∈ polyEdges ∧ S = {i, j}) ∨ (∃ i j k, (i, j, k) ∈ polyTriangles ∧ S = {i, j, k})
+/-- The points of `Z` with a label in `S` form a face of the convex hull of `Z`: there is a plane
+`⟨u, p⟩ = c` with all points of `Z` on one side, `⟨u, Z i⟩ ≤ c`, that contains the points with a
+label in `S` and no other point of `Z`, and `S` is not empty. Here `inner ℝ u p` is the inner
+product `⟨u, p⟩` of `ℝ³`. -/
+def IsFace (Z : Fin 15 → Point) (S : Set (Fin 15)) : Prop :=
+  S.Nonempty ∧ ∃ (u : Point) (c : ℝ), u ≠ 0 ∧
+    ∀ i, inner ℝ u (Z i) ≤ c ∧ (inner ℝ u (Z i) = c ↔ i ∈ S)
 
+/-- The convex hull of `Z` is a polyhedron with the 15 vertices `Z 0, …, Z 14`, the 39 edges of the
+list `edges` and the 26 triangular faces of the list `triangles`: the faces of `Z` are its single
+points, the pairs of `edges` and the triples of `triangles`, and no other sets. -/
+def IsPolyhedron (Z : Fin 15 → Point) : Prop :=
+  ∀ S : Set (Fin 15), IsFace Z S ↔
+    (∃ i, S = {i}) ∨ (∃ i j, (i, j) ∈ edges ∧ S = {i, j}) ∨
+      (∃ i j k, (i, j, k) ∈ triangles ∧ S = {i, j, k})
+
+/-! ## The coordinates of the minimizer -/
+
+/-- Fifteen points with explicit decimal coordinates, which approximate the minimizer. The
+coordinates are exact rational numbers with at most 50 decimal places, not floating-point
+numbers. The point `X₀ 0` lies on the `x`-axis, and `X₀ 1`, `X₀ 2` are its images under the
+rotations about the `z`-axis, up to the rounding of `√3 / 2`. The points `X₀ 3, …, X₀ 8` are the
+images of `X₀ 3` under the six rotations of the group, in the order `1, R, R², S, RS, R²S` for
+`R = rotateZ` and `S = rotateX`, again up to rounding, and the points `X₀ 9, …, X₀ 14` are the
+images of `X₀ 9` in the same order. Here `![x₀, …, x₁₄]` is the family with the entries
+`x₀, …, x₁₄`. -/
+def X₀ : Fin 15 → Point :=
+  ![!₂[ 1, 0, 0],
+    !₂[-0.5,  0.86602540378443864676372317075293618347140262690519, 0],
+    !₂[-0.5, -0.86602540378443864676372317075293618347140262690519, 0],
+    !₂[ 0.37706604587572397626651968216022487164010658287594,
+        0.83209186460480128119140151472889107286820567133944,
+        0.40674847990638081123412512309328836802159182771947],
+    !₂[-0.90914571596798146966565313731856073852482455663528,
+       -0.08949715766947511736542473786248003609764750378568,
+        0.40674847990638081123412512309328836802159182771947],
+    !₂[ 0.53207967009225749339913345515833586688471797375934,
+       -0.74259470693532616382597677686641103677055816755377,
+        0.40674847990638081123412512309328836802159182771947],
+    !₂[ 0.37706604587572397626651968216022487164010658287594,
+       -0.83209186460480128119140151472889107286820567133944,
+       -0.40674847990638081123412512309328836802159182771947],
+    !₂[ 0.53207967009225749339913345515833586688471797375934,
+        0.74259470693532616382597677686641103677055816755377,
+       -0.40674847990638081123412512309328836802159182771947],
+    !₂[-0.90914571596798146966565313731856073852482455663528,
+        0.08949715766947511736542473786248003609764750378568,
+       -0.40674847990638081123412512309328836802159182771947],
+    !₂[ 0.55773198989362032392475934458791407211698922213469,
+        0.06812067962095187165067743159897582035509524454995,
+        0.82722101064786926096269984991923134587840432617446],
+    !₂[-0.33786023402161538759074649108024648105879593793367,
+        0.44894973194064505973958159196479614163598721069452,
+        0.82722101064786926096269984991923134587840432617446],
+    !₂[-0.21987175587200493633401285350766759105819328420102,
+       -0.51707041156159693139025902356377196199108245524447,
+        0.82722101064786926096269984991923134587840432617446],
+    !₂[ 0.55773198989362032392475934458791407211698922213469,
+       -0.06812067962095187165067743159897582035509524454995,
+       -0.82722101064786926096269984991923134587840432617446],
+    !₂[-0.21987175587200493633401285350766759105819328420102,
+        0.51707041156159693139025902356377196199108245524447,
+       -0.82722101064786926096269984991923134587840432617446],
+    !₂[-0.33786023402161538759074649108024648105879593793367,
+       -0.44894973194064505973958159196479614163598721069452,
+       -0.82722101064786926096269984991923134587840432617446]]
+
+/-- A decimal number with 100 decimal places, which approximates the minimal energy from below. -/
 def E₀ : ℝ :=
-  806702441142939007956656148000121305093043884526817041409929436645313535348598365433496812201920425311 / 10^100
+  80.6702441142939007956656148000121305093043884526817041409929436645313535348598365433496812201920425311
 
-def Identified (X : Configuration) : Prop :=
-  (∀ i k, |X i k - X₀ i k| ≤ 6 / 10^108) ∧ HasSymmetryGroupD3 X ∧ IsPolyhedron X ∧
-  E₀ < E X ∧ E X < E₀ + 1 / 10^100
+/-! ## The main theorem -/
 
-/-- A fixed neighbourhood in the space of Gram matrices, allowing any labelling. -/
-def Nearby (Y X : Configuration) : Prop :=
-  ∃ σ : Equiv.Perm (Fin 15), ∀ i j, i < j →
-    |inner ℝ (Y (σ i)) (Y (σ j)) - inner ℝ (X i) (X j)| ≤ 1/20
+/-- **The Thomson problem for 15 points.** There is a configuration `X` with the following
+properties.
 
-def CandidateBranch : Prop :=
-  ∃ X, IsConfiguration X ∧ Identified X ∧ ∀ Y, IsConfiguration Y → Nearby Y X →
-    E X ≤ E Y ∧ (E Y = E X ↔ Congruent Y X)
+* `X` is a configuration of 15 distinct points on the unit sphere, every such configuration `Y`
+  satisfies `E(X) ≤ E(Y)`, and equality holds exactly when `Y` arises from `X` by an orthogonal
+  transformation and a relabelling of the points.
+* The symmetry group of `X` is the dihedral group `D₃`: the rotation by `2π/3` about the `z`-axis
+  and the rotation by `π` about the `x`-axis map the set of the points of `X` onto itself, and the
+  only orthogonal transformations with this property are the six rotations that these two
+  generate.
+* The convex hull of `X` is a polyhedron with 15 vertices, 39 edges and 26 triangular faces: a
+  plane that has all points of `X` on one side and contains a point of `X` contains exactly one
+  point of `X`, or the two points of one of the 39 edges, or the three points of one of the 26
+  triangles, and each of these sets occurs.
+* Every coordinate `X i k` of `X` agrees with the entry `X₀ i k` of the table up to `10⁻⁵⁰`.
+  Here `i` runs through the labels `0, …, 14` of the points and `k` through the coordinates
+  `0, 1, 2`.
+* The minimal energy `E(X)` lies strictly between `E₀` and `E₀ + 10⁻¹⁰⁰`, so that the digits of
+  `E₀` are its first 100 decimal places.
 
-def Equilibrium (X : Configuration) : Prop :=
-  ∀ i, (∑ j : Fin 15 with j ≠ i, (‖X i - X j‖ ^ 3)⁻¹ •
-     (X j - inner ℝ (X i) (X j) • X i)) = 0
-
-def Bounds : Prop :=
-  ∃ X, IsConfiguration X ∧ (∀ Y, IsConfiguration Y → E X ≤ E Y) ∧
-    88599336738765 / 1099511627776 ≤ E X ∧ E X < E₀ + 1 / 10^100 ∧
-    Equilibrium X ∧ (∀ i j, i ≠ j → inner ℝ (X i) (X j) < 701/1000)
-
-/-- Global uniqueness up to O(3) and relabelling, including the shape and the energy. -/
-def Solution : Prop := ∃ X, IsUniqueMinimizer X ∧ Identified X
+Every minimizer arises from `X` by an orthogonal transformation and a relabelling of the points,
+so that its symmetry group and its convex hull arise from those of `X` by the same orthogonal
+transformation. -/
+theorem thomson_15_points :
+    ∃ X : Fin 15 → Point,
+      IsUniqueMinimizer X ∧
+      HasSymmetryGroupD3 X ∧
+      IsPolyhedron X ∧
+      (∀ i k, |X i k - X₀ i k| ≤ 1 / 10 ^ 50) ∧
+      E₀ < E X ∧ E X < E₀ + 1 / 10 ^ 100 := by
+  sorry
 
 end Thomson15
