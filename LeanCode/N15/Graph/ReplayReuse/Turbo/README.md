@@ -37,10 +37,6 @@ N5 and N7.
   shared by the two benchmark modules and kept out of the production
   checker.
 
-[Generate.py](Generate.py) can regenerate the constant-index declarations
-with Python's standard library. The generator is optional. Its output
-is checked by the Lean kernel.
-
 ## Paired measurements
 
 From the N15 root, run
@@ -55,7 +51,7 @@ two sets of fixtures. [ScoreMeasure](../ScoreMeasure.lean) contains
 256 relabelled graph prefixes with a full root. [InvalidMeasure](../InvalidMeasure.lean)
 contains 224 synthetic open-row failures per size. The following times
 in milliseconds are Lean profiler results for kernel checking in a
-single Worldstream build, one worker at low scheduling priority.
+single build on a server, one worker at low scheduling priority.
 
 | Test | Baseline | Direct |
 | --- | ---: | ---: |

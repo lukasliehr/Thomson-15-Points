@@ -14,7 +14,7 @@ The [walk proof](../WalkList/README.md) lifts the cyclic steps of a genuine inse
 
 The proposition `Goal ks s` quantifies over the matrix, the coherent family, the current state and its labelling. It says every such realization of job `s` is represented among the keys `ks`.
 
-* [Projection tables](../../../../scripts/graph/linktable/README.md) bound possible final degrees and scores. The [direct row test](../ReplayReuse/Invalid.md) has the same truth value as checking for an empty degree mask. The root tiebreaker cancels the shared neighbours of two complete rows.
+* [Projection tables](../LinkTable) bound possible final degrees and scores. The [direct row test](../ReplayReuse/Invalid.md) has the same truth value as checking for an empty degree mask. The root tiebreaker cancels the shared neighbours of two complete rows.
 * [Expansion.lean](Expansion.lean) proves the lower bounds on the number of open labels and on the union of two adjacent marked neighbourhoods. [Closure.lean](Closure.lean) counts irregular walks and forces a label closed if no available face could receive a new neighbour of that label.
 * A forbidden pattern must have the indicated induced edges, distinct labels and all required closures. These facts are rechecked with the supplied map and its left inverse.
 * At fifteen labels the [terminal lookup](StoreSound.lean) compares the actual square with the selected entry. [Finish.lean](Finish.lean) proves that an accepted entry either violates expansion or supplies a genuine relabelling to an energy key. [Directory.lean](Directory.lean) identifies the flattened search directory with the lists in the energy theorem.
@@ -27,8 +27,6 @@ The proposition `Goal ks s` quantifies over the matrix, the coherent family, the
 
 Finally, [Bundle.lean](Bundle.lean) checks that the specified jobs agree with the [initial drawings](../Seed/README.md). These come from all 31 neighbourhoods and all their permitted placements starting at a triangle. [Conclusion.lean](Conclusion.lean) turns proofs for those drawings into the exact `FiniteCoverage` premise in [Thomson.lean](../../Thomson.lean). The initial placements and the terminal entries alone do not prove this premise. Every intervening search segment is required.
 
-See the [generation and checking instructions](../../../../scripts/graph/replay/README.md), [terminal records](../../../../Certificates/Checks/terminal.log) and [composed results](../../../../Certificates/Checks/replay.log).
-
 ## Optimized checker for the largest rows
 
-[Fast](Fast/README.md) applies the Lean4CAP techniques to the four degree-four types. The formal proofs cover score sharing, direct tests for degree constraints, exact ordered branch generation, variable-width data and compact postorder references. [The benchmark](../../../../Certificates/Checks/lean4cap.log) includes the dimensions and measurements of all four paired samples.
+[Fast](Fast/README.md) applies the Lean4CAP techniques to the four degree-four types. The formal proofs cover score sharing, direct tests for degree constraints, exact ordered branch generation, variable-width data and compact postorder references.

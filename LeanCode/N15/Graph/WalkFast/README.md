@@ -12,12 +12,6 @@ The recursion visits occurrences in ascending order, emits a prefix before its e
 
 [Checks.lean](Checks.lean) checks the selected occurrence words from all 84 starting boards against an independent positional implementation of the reference subset recursion. Each four-bit digit stores a label and its selection flag. At most eight occurrences fit into a 32-bit word on these inputs. The 84 boards have 14,523 unrestricted selections and 2,864 after early pruning. These counts concern the starting boards only. Separate examples test repeated labels and the last insertion.
 
-Regenerate the test from the N15 root with
-
-```sh
-python3 -B scripts/graph/walklist/check.py
-```
-
 ## Focus-dependent masks
 
 ```sh

@@ -14,13 +14,7 @@ An entry is a pair of a `Replay.Board` and a list of active boundary words. The 
 
 [Kernel.lean](Kernel.lean) exposes the remaining labels one at a time. At each step the earlier square of the fixed board gives the known graph, and the next row restricted to that square gives the required mask. The enumerator considers each word and selected occurrence list, then tests that the prescribed row occurs among the candidate masks. It removes the selected word by exchange with the final word and appends the nontriangular daughters. All prefixes have zero closed bits.
 
-The generated [Table.lean](../../../../Certificates/Graph/Seed/Table.lean) is checked by [Verified.lean](../../../../Certificates/Graph/Seed/Verified.lean). The finite permutation and walk checks use `decide +kernel`. Both printed axiom reports contain only `propext`. The separate [JSON export](../../../../Certificates/Graph/Seed/starts.json) has one entry per start, in traversal order. The original row number is one-based, the label permutation is zero-based, and `bits` is a decimal string to preserve large integers.
-
-Regenerate the proposals with
-
-```sh
-python3 -B scripts/graph/seed/build.py
-```
+The generated [Table.lean](../../../../Certificates/Graph/Seed/Table.lean) is checked by [Verified.lean](../../../../Certificates/Graph/Seed/Verified.lean). The finite permutation and walk checks use `decide +kernel`. Both printed axiom reports contain only `propext`.
 
 ## Coverage argument and remaining obligation
 

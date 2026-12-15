@@ -60,7 +60,78 @@ A \emph{configuration} is a family $x=(x_0,\ldots,x_{14})$ of points of $\R^3$. 
 \[
  E(x)=\sumij\frac1{r_{ij}}=\sumij f(t_{ij}).
 \]
-We seek all configurations at which $E$ takes its least value. The following table specifies the labelling and the position in space of the minimizer we shall describe.
+We seek all configurations at which $E$ takes its least value. Two configurations are \emph{congruent} if one arises from the other by an orthogonal map of $\R^3$ and a relabelling of the points. A \emph{symmetry} of a configuration is an orthogonal map preserving the set of its points. We call a nonempty set $S$ of labels a \emph{face} of $x$ if some $u\ne0$ and $c\in\R$ satisfy $\ip{u}{x_i}\le c$ for all $i$, with equality precisely for $i\in S$. Thus we include the vertices and the edges among the proper faces of the convex hull.
+
+\subsection{The statement}
+
+Let $R$ be the rotation of $\R^3$ by $2\pi/3$ about the third coordinate axis and $S$ the rotation by $\pi$ about the first,
+\begin{equation}\label{eq:rotations}
+ R(p_1,p_2,p_3)=\Bigl(-\tfrac12p_1-\tfrac{\sqrt3}{2}p_2,\ \tfrac{\sqrt3}{2}p_1-\tfrac12p_2,\ p_3\Bigr),\qquad
+ S(p_1,p_2,p_3)=(p_1,-p_2,-p_3).
+\end{equation}
+They satisfy $R^3=S^2=1$ and $SR=R^2S$, and they generate the dihedral group $D_3=\{1,R,R^2,S,RS,R^2S\}$. Its six elements are rotations: the identity, two rotations about the third axis, and the rotations by $\pi$ about the first axis and about its images under $R$ and $R^2$.
+
+Let $X_0$ be the table of fifteen points with decimal coordinates with $50$ decimal places in Appendix \ref{sec:table}. Table \ref{tab:standard} gives its entries to fifteen places. The first point is $(1,0,0)$. The points with the labels $1$ and $2$ are its images under $R$ and $R^2$, up to the rounding of $\sqrt3/2$. The points with the labels $3,\ldots,8$ are the images of the point with the label $3$ under $1,R,R^2,S,RS,R^2S$, in this order and up to rounding, and the points with the labels $9,\ldots,14$ are the images of the point with the label $9$ in the same order. Let $e_0$ be the number obtained by reading the two lines below consecutively,
+\begin{equation}\label{eq:digits}
+\begin{gathered}
+\mathtt{80.67024411429390079566561480001213050930438845268170}\\[-1pt]
+\mathtt{41409929436645313535348598365433496812201920425311}.
+\end{gathered}
+\end{equation}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$i$ & $\lambda(i)$ & \multicolumn{3}{c}{coordinates of the point $i$ of $X_0$ to fifteen places}\\
+\midrule
+$0$ & $0$ & $1$ & $0$ & $0$ \\
+$1$ & $12$ & $-0.5$ & $0.866025403784439$ & $0$ \\
+$2$ & $8$ & $-0.5$ & $-0.866025403784439$ & $0$ \\
+$3$ & $5$ & $0.377066045875724$ & $0.832091864604801$ & $0.406748479906381$ \\
+$4$ & $14$ & $-0.909145715967981$ & $-0.089497157669475$ & $0.406748479906381$ \\
+$5$ & $10$ & $0.532079670092257$ & $-0.742594706935326$ & $0.406748479906381$ \\
+$6$ & $9$ & $0.377066045875724$ & $-0.832091864604801$ & $-0.406748479906381$ \\
+$7$ & $1$ & $0.532079670092257$ & $0.742594706935326$ & $-0.406748479906381$ \\
+$8$ & $2$ & $-0.909145715967981$ & $0.089497157669475$ & $-0.406748479906381$ \\
+$9$ & $3$ & $0.557731989893620$ & $0.068120679620952$ & $0.827221010647869$ \\
+$10$ & $13$ & $-0.337860234021615$ & $0.448949731940645$ & $0.827221010647869$ \\
+$11$ & $6$ & $-0.219871755872005$ & $-0.517070411561597$ & $0.827221010647869$ \\
+$12$ & $7$ & $0.557731989893620$ & $-0.068120679620952$ & $-0.827221010647869$ \\
+$13$ & $11$ & $-0.219871755872005$ & $0.517070411561597$ & $-0.827221010647869$ \\
+$14$ & $4$ & $-0.337860234021615$ & $-0.448949731940645$ & $-0.827221010647869$ \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The table $X_0$ of the statement, and the label $\lambda(i)$ of the point $i$ in the coordinates of the proof (Table \ref{tab:coords}).}\label{tab:standard}
+\end{table}
+
+\begin{theorem}[The Thomson problem for fifteen points]\label{thm:main}
+There is a configuration $X=(x_0,\ldots,x_{14})$ of fifteen distinct points of $\Sph^2$ with the following properties.
+\begin{enumerate}
+\item[(i)] If $y$ consists of fifteen distinct points of $\Sph^2$, then $E(y)\ge E(X)$. Equality holds if and only if there are an orthogonal map $U$ of $\R^3$ and a permutation $\sigma$ of the labels such that $y_i=Ux_{\sigma(i)}$ for all $i$.
+\item[(ii)] The symmetry group of $X$ is $D_3$: the rotations $R$ and $S$ of \eqref{eq:rotations} map the set $\{x_0,\ldots,x_{14}\}$ onto itself, and an orthogonal map of $\R^3$ with this property is one of the six elements of $D_3$.
+\item[(iii)] The faces of $X$ are the fifteen singletons, the $26$ triples
+\begin{gather*}
+(0,3,7),\ (0,3,9),\ (0,5,6),\ (0,5,9),\ (0,6,12),\ (0,7,12),\ (1,3,7),\\
+(1,3,10),\ (1,4,8),\ (1,4,10),\ (1,7,13),\ (1,8,13),\ (2,4,8),\ (2,4,11),\\
+(2,5,6),\ (2,5,11),\ (2,6,14),\ (2,8,14),\ (3,9,10),\ (4,10,11),\ (5,9,11),\\
+(6,12,14),\ (7,12,13),\ (8,13,14),\ (9,10,11),\ (12,13,14).
+\end{gather*}
+and the $39$ pairs that are contained in one of these triples.
+\item[(iv)] $|x_{i,k}-x^0_{i,k}|\le10^{-50}$ for every label $i$ and every coordinate $k$, where $x^0_{i,k}$ are the entries of $X_0$.
+\item[(v)] $e_0<E(X)<e_0+10^{-100}$.
+\end{enumerate}
+\end{theorem}
+
+Thus the minimizer is chiral. An orthogonal map of determinant $-1$ takes it to another minimizer, but no rotation takes the set of its points to that mirror image. The three points with the labels $0,1,2$ lie on the three axes of the rotations by $\pi$ and form an equilateral triangle on a great circle; they have six neighbours in the polyhedron, and the other twelve points have five. The triples $(9,10,11)$ and $(12,13,14)$ are the two faces that the axis of $R$ meets.
+
+The assertion in Lean is \lean{Thomson15.thomson\_15\_points} in \file{Showcase.lean}, with its proof in \file{Showcase_WithProofs.lean}; in the files of the proof it is the proposition \lean{N15.Thomson15Structure}.
+
+\subsection{The theorem in the coordinates of the proof}
+
+The proof does not find the minimizer in the position of Theorem \ref{thm:main}. It works with the following table $\xc$, which specifies another labelling and another position in space, and it describes the symmetries by permutations of the labels. Theorem \ref{thm:main} is derived from the result in this form in Section \ref{sec:standard}.
 
 \begin{table}[ht]
 \centering
@@ -87,16 +158,10 @@ $14$ & $-0.106606545176403$ & $0.529145125706356$ & $0.841807864341238$ \\
 \bottomrule
 \end{tabular}
 \medskip
-\caption{The reference configuration. The exact decimals that define $\xc$ are in the appendix.}\label{tab:coords}
+\caption{The reference configuration. The exact decimals that define $\xc$ are in Appendix \ref{sec:digits}.}\label{tab:coords}
 \end{table}
 
-The entries of $\xc$ are rational numbers. The points of $\xc$ need not have length one. In the theorem it is a configuration $\xs$ near $\xc$ that has points of length one. Let $e_0$ be the number obtained by reading the two lines below consecutively,
-\begin{equation}\label{eq:digits}
-\begin{gathered}
-\mathtt{80.67024411429390079566561480001213050930438845268170}\\[-1pt]
-\mathtt{41409929436645313535348598365433496812201920425311}.
-\end{gathered}
-\end{equation}
+The entries of $\xc$ are rational numbers. The points of $\xc$ need not have length one. In the theorem it is a configuration $\xs$ near $\xc$ that has points of length one.
 
 Write $G$ for the group of permutations of the labels generated by
 \begin{equation}\label{eq:perms}
@@ -115,9 +180,7 @@ and by $\cT$ the union of the $G$-orbits of the unordered triples
 \end{equation}
 These conventions specify the sets before we know that the permutations are realized by isometries.
 
-A \emph{symmetry} is an orthogonal map preserving the set of points. We call a nonempty set $S$ of labels a \emph{face} of $x$ if some $u\ne0$ and $c\in\R$ satisfy $\ip{u}{x_i}\le c$ for all $i$, with equality precisely for $i\in S$. Thus we include the vertices and the edges among the proper faces of the convex hull.
-
-\begin{theorem}[The Thomson problem for fifteen points]\label{thm:main}
+\begin{theorem}[The theorem in the coordinates of the proof]\label{thm:labelled}
 There is a configuration $\xs$ of fifteen distinct points of $\Sph^2$ with the following properties.
 \begin{enumerate}
 \item[(a)] $|\xs_{i,k}-\xc_{i,k}|\le 6\cdot10^{-108}$ for every label $i$ and every coordinate $k$.
@@ -132,13 +195,11 @@ Equality holds if and only if there are an orthogonal map $U$ of $\R^3$ and a pe
 \end{enumerate}
 \end{theorem}
 
-Thus the minimizer is chiral. An isometry of determinant $-1$ takes it to another minimizer, but no rotation takes the set of points to that mirror image. The three orbits of labels are
+The three orbits of labels are
 \[
  \{0,8,12\},\quad \{1,2,5,9,10,14\},\quad \{3,4,6,7,11,13\}.
 \]
-In fact the first orbit forms an equilateral triangle on a great circle. The half-turn inducing $s$ fixes $\xs_0$. It reverses the axis of the rotation inducing $r$, since it conjugates that rotation to its inverse. Hence $\xs_0$ is perpendicular to the axis, and so are $\xs_{12}$ and $\xs_8$.
-
-The assertion in Lean is \lean{Thomson15.Solution} in \file{Showcase.lean}, and its proof is \lean{Thomson15.thomson\_15\_points} in \file{Showcase_Global.lean}. We shall first distinguish two parts of the proof. The first finds the cell in which one may look for the minimizer. The second compares the actual configurations in that cell.
+The assertion in Lean is \lean{N15.Labelled.Solution} in \file{LeanCode/N15/Labelled/Statement.lean}, and its proof is \lean{N15.Labelled.solution} in \file{Certificates/Theorem/Thomson15.lean}. Sections \ref{sec:parts} to \ref{sec:symmetry} prove Theorem \ref{thm:labelled}. We shall first distinguish two parts of the proof. The first finds the cell in which one may look for the minimizer. The second compares the actual configurations in that cell.
 
 \section{The two parts of the proof}\label{sec:parts}
 
@@ -191,10 +252,10 @@ If $x$ is a global minimizer, then, after a relabelling, $x\in\cH$.
 \end{theorem}
 
 \begin{theorem}[The inner box]\label{thm:cell}
-There is a minimizer $\xs$ of $E$ in $\cB$ satisfying (a), (b), (d) and (e) of Theorem \ref{thm:main}. For any configuration $y$ of distinct points of $\Sph^2$ which belongs to $\cH$ after a relabelling, $E(y)\ge E(\xs)$, with equality if and only if $y$ is congruent to $\xs$.
+There is a minimizer $\xs$ of $E$ in $\cB$ satisfying (a), (b), (d) and (e) of Theorem \ref{thm:labelled}. For any configuration $y$ of distinct points of $\Sph^2$ which belongs to $\cH$ after a relabelling, $E(y)\ge E(\xs)$, with equality if and only if $y$ is congruent to $\xs$.
 \end{theorem}
 
-Here and below congruence allows an orthogonal map and a relabelling. The inequality for $\cH$ in Theorem \ref{thm:cell} is useful because $\cB\subset\cH$ and because the proof of Theorem \ref{thm:route} need only reach the larger box. To derive Theorem \ref{thm:main}, take a global minimizer $x$, whose existence is proved below. By Theorems \ref{thm:route} and \ref{thm:cell}, $E(x)\ge E(\xs)$. The reverse inequality holds by minimality. The same argument applies to every minimizer, and congruence preserves energy. This proves (c).
+Here and below congruence allows an orthogonal map and a relabelling. The inequality for $\cH$ in Theorem \ref{thm:cell} is useful because $\cB\subset\cH$ and because the proof of Theorem \ref{thm:route} need only reach the larger box. To derive Theorem \ref{thm:labelled}, take a global minimizer $x$, whose existence is proved below. By Theorems \ref{thm:route} and \ref{thm:cell}, $E(x)\ge E(\xs)$. The reverse inequality holds by minimality. The same argument applies to every minimizer, and congruence preserves energy. This proves (c).
 
 \emph{Existence and stationarity.} A configuration $\widetilde X$ of rational points lies in $\cB$ and satisfies
 \begin{equation}\label{eq:upper}
@@ -1018,7 +1079,7 @@ Using \eqref{eq:retained}, \eqref{eq:radial} and $\sumij\ip{d_i}{d_j}^2\le D^2/2
 Now $1/128-282\cdot16\cdot10^{-6}>0.003$, so \eqref{eq:small} proves \eqref{eq:cost}.
 \end{proof}
 
-For a minimum in $\cB$ we have $E(x)\le E(\wh)$. Thus \eqref{eq:cost} gives $\sqrt D\le10^{-110}/0.003$. Each coordinate of $Ux_i$ differs from that of $p_i$ by at most $\sqrt D+\nu<5\cdot10^{-108}$. Taking $\xs=Ux$ and using \eqref{eq:reference} proves Theorem \ref{thm:main}(a). This argument applies separately to every minimum in the box.
+For a minimum in $\cB$ we have $E(x)\le E(\wh)$. Thus \eqref{eq:cost} gives $\sqrt D\le10^{-110}/0.003$. Each coordinate of $Ux_i$ differs from that of $p_i$ by at most $\sqrt D+\nu<5\cdot10^{-108}$. Taking $\xs=Ux$ and using \eqref{eq:reference} proves Theorem \ref{thm:labelled}(a). This argument applies separately to every minimum in the box.
 
 We also have $E(x)\ge E(\wh)-10^{-110}$. For a lower bound on $E(\wh)$, observe that $\ip{\wh_i}{\wh_j}\ge q_{ij}-2^{-360}$ by the bound on $m$. For each pair we give a nonnegative integer $n_{ij}$ satisfying
 \[
@@ -1028,7 +1089,7 @@ It follows from monotonicity of $f$ that the pair contributes at least $2^{-380}
 \[
  E(\wh)\ge 2^{-380}\sumij n_{ij}\ge e_0+10^{-105}.
 \]
-Together with \eqref{eq:upper} this proves Theorem \ref{thm:main}(b). In particular the last decimal place in \eqref{eq:digits} is determined by two strict inequalities for the minimum.
+Together with \eqref{eq:upper} this proves Theorem \ref{thm:labelled}(b). In particular the last decimal place in \eqref{eq:digits} is determined by two strict inequalities for the minimum.
 
 \subsection{Uniqueness after alignment}
 
@@ -1130,7 +1191,7 @@ For each of the six triples $(i,j,k)$ in the list we have
 \[
  \det(\xc_i,\xc_j,\xc_k)<-1/4 .
 \]
-These are integer tests after multiplication by $10^{324}$. In passing to $\xs$ each of the six products of three coordinates in the determinant changes by less than $0.01$, by Theorem \ref{thm:main}(a). All six determinants remain negative. In particular $\xs_0,\xs_1,\xs_2$ are a basis, so $U_\sigma$ is unique. The determinant of $U_\sigma$ is a quotient of two negative determinants and must be $1$. This proves (d). It also explains why two configurations of opposite handedness have to be identified in (c).
+These are integer tests after multiplication by $10^{324}$. In passing to $\xs$ each of the six products of three coordinates in the determinant changes by less than $0.01$, by Theorem \ref{thm:labelled}(a). All six determinants remain negative. In particular $\xs_0,\xs_1,\xs_2$ are a basis, so $U_\sigma$ is unique. The determinant of $U_\sigma$ is a quotient of two negative determinants and must be $1$. This proves (d). It also explains why two configurations of opposite handedness have to be identified in (c).
 
 \subsection{The faces}
 
@@ -1160,11 +1221,98 @@ are positive. For example for $(0,2)$ take $(9,13,11)$. The four tests for each 
 \end{align*}
 A supporting functional taking its maximum at both $i$ and $j$ must vanish on the difference on the left. Applied to the right it gives three nonpositive terms, so all three are zero. The three differences are independent, a contradiction. This proves (e).
 
-In particular the contact graph and the graph of the convex hull agree for the minimizer. This can also be seen from Table \ref{tab:boxes}, since in $\cB$ the lower endpoints for $\cP$ exceed $1/5$ and the upper endpoints for all other pairs are smaller than $1/5$. We did not assume this identification when enumerating the graphs. This completes the proof of Theorem \ref{thm:cell}, and hence of Theorem \ref{thm:main}.
+In particular the contact graph and the graph of the convex hull agree for the minimizer. This can also be seen from Table \ref{tab:boxes}, since in $\cB$ the lower endpoints for $\cP$ exceed $1/5$ and the upper endpoints for all other pairs are smaller than $1/5$. We did not assume this identification when enumerating the graphs. This completes the proof of Theorem \ref{thm:cell}, and hence of Theorem \ref{thm:labelled}.
+
+\section{The standard position}\label{sec:standard}
+
+We derive Theorem \ref{thm:main} from Theorem \ref{thm:labelled}. Let $\xs$ be the configuration of Theorem \ref{thm:labelled}, and let $U_r$ and $U_s$ be the orthogonal maps that induce the permutations $r$ and $s$ of \eqref{eq:perms}. By (d) they preserve the determinant $\vol{a}{b}{c}$ of three vectors. We write $p_0=\xs_0$, $p_1=\xs_{12}$ and $p_2=\xs_8$ for the points of the first orbit, so that
+\[
+ U_rp_0=p_1,\quad U_rp_1=p_2,\quad U_rp_2=p_0,\qquad U_sp_0=p_0,\quad U_sp_1=p_2,\quad U_sp_2=p_1 .
+\]
+
+\subsection{The three points on the axes}
+
+\begin{lemma}\label{lem:triangle}
+We have $\ip{p_0}{p_1}=\ip{p_1}{p_2}=\ip{p_0}{p_2}=-1/2$ and $p_0+p_1+p_2=0$.
+\end{lemma}
+
+\begin{proof}
+The map $U_s$ fixes $p_0$ and exchanges $p_1$ and $p_2$. Since it preserves determinants,
+\[
+ \vol{p_0}{p_1}{p_2}=\vol{U_sp_0}{U_sp_1}{U_sp_2}=\vol{p_0}{p_2}{p_1}=-\vol{p_0}{p_1}{p_2},
+\]
+so that the determinant of the three points vanishes. The maps $U_r$ and $U_s$ preserve inner products, hence $\ip{p_1}{p_2}=\ip{p_0}{p_1}$ and $\ip{p_0}{p_2}=\ip{p_0}{p_1}$. Let $g$ be this number. The square of the determinant of three unit vectors with the inner products $g$ is the determinant of their Gram matrix,
+\[
+ 0=\vol{p_0}{p_1}{p_2}^2=1+2g^3-3g^2=(1-g)^2(1+2g).
+\]
+If $g=1$, then $|p_0-p_1|^2=2-2g=0$, but the points of $\xs$ are distinct. So $g=-1/2$, and $|p_0+p_1+p_2|^2=3+6g=0$.
+\end{proof}
+
+It is here that the proof uses that the six symmetries are rotations. A reflection in a plane through $p_0$ and the axis of $U_r$ would also fix $p_0$ and exchange $p_1$ and $p_2$, and the three points could then lie on any circle of latitude.
+
+\subsection{The frame}
+
+Let
+\[
+ a_1=p_0,\qquad a_2=\frac{p_0+2p_1}{\sqrt3},\qquad a_3=\frac{2\,p_0\times p_1}{\sqrt3}.
+\]
+By Lemma \ref{lem:triangle}, $|a_2|^2=(1+4g+4)/3=1$ and $\ip{a_1}{a_2}=(1+2g)/\sqrt3=0$. The vector $a_3$ is orthogonal to $p_0$ and $p_1$, and $|p_0\times p_1|^2=1-g^2=3/4$. So $a_1,a_2,a_3$ is an orthonormal frame. Let $V$ be the orthogonal map with
+\begin{equation}\label{eq:frame}
+ Vp=\bigl(\ip{a_1}{p},\ \ip{a_2}{p},\ \ip{a_3}{p}\bigr)
+ =\Bigl(\ip{p_0}{p},\ \frac{\ip{p_0}{p}+2\ip{p_1}{p}}{\sqrt3},\ \frac{2\vol{p_0}{p_1}{p}}{\sqrt3}\Bigr).
+\end{equation}
+
+\begin{lemma}\label{lem:conjugate}
+$VU_rV^{-1}=R$ and $VU_sV^{-1}=S$.
+\end{lemma}
+
+\begin{proof}
+Let $p\in\R^3$, and put $A=\ip{p_0}{p}$, $B=\ip{p_1}{p}$ and $C=\vol{p_0}{p_1}{p}$. Since $U_rp_2=p_0$ and $p_2=-p_0-p_1$,
+\[
+ \ip{p_0}{U_rp}=\ip{p_2}{p}=-A-B,\qquad \ip{p_1}{U_rp}=\ip{p_0}{p}=A,
+\]
+and $\vol{p_0}{p_1}{U_rp}=\vol{U_rp_2}{U_rp_0}{U_rp}=\vol{p_2}{p_0}{p}=\vol{p_0}{p_1}{p}=C$. By \eqref{eq:frame},
+\[
+ VU_rp=\Bigl(-A-B,\ \frac{A-B}{\sqrt3},\ \frac{2C}{\sqrt3}\Bigr)=R\Bigl(A,\ \frac{A+2B}{\sqrt3},\ \frac{2C}{\sqrt3}\Bigr)=RVp .
+\]
+In the same way $\ip{p_0}{U_sp}=A$, $\ip{p_1}{U_sp}=\ip{p_2}{p}=-A-B$ and $\vol{p_0}{p_1}{U_sp}=\vol{p_0}{p_2}{p}=-C$, so that $VU_sp=(A,-(A+2B)/\sqrt3,-2C/\sqrt3)=SVp$.
+\end{proof}
+
+\subsection{The configuration of the theorem}
+
+Let $\lambda$ be the bijection of the labels of Table \ref{tab:standard}, and put
+\[
+ x_i=V\xs_{\lambda(i)}\qquad(0\le i\le14).
+\]
+The configuration $X=(x_0,\ldots,x_{14})$ is congruent to $\xs$. So it has the energy of $\xs$, which gives (v), and (i) follows from (c) of Theorem \ref{thm:labelled}, since congruence is an equivalence relation.
+
+\emph{The symmetries.} By Lemma \ref{lem:conjugate} and \eqref{eq:isometry}, $Rx_i=VU_r\xs_{\lambda(i)}=V\xs_{r(\lambda(i))}=x_{\rho(i)}$ with the permutation $\rho=\lambda^{-1}r\lambda$, and $Sx_i=x_{\varphi(i)}$ with $\varphi=\lambda^{-1}s\lambda$,
+\[
+\begin{aligned}
+ \rho&=(0\,1\,2)(3\,4\,5)(6\,7\,8)(9\,10\,11)(12\,13\,14),\\
+ \varphi&=(1\,2)(3\,6)(4\,8)(5\,7)(9\,12)(10\,14)(11\,13).
+\end{aligned}
+\]
+So $R$ and $S$ are symmetries of $X$. Conversely let $W$ be a symmetry of $X$. Then $V^{-1}WV$ is a symmetry of $\xs$. By (d) it induces a permutation $\sigma\in G$, and it is the only orthogonal map that induces $\sigma$, since $\xs_0,\xs_1,\xs_2$ are a basis. The six products of $U_r$ and $U_s$ that correspond to $1,r,r^2,s,rs,r^2s$ induce the six permutations of $G$. Hence $V^{-1}WV$ is one of these products, and $W$ is one of $1,R,R^2,S,RS,R^2S$ by Lemma \ref{lem:conjugate}. This proves (ii).
+
+\emph{The faces.} If $\ip{u}{x_i}\le c$ for all $i$ with equality precisely on $S$, then $\ip{V^{-1}u}{\xs_j}\le c$ for all $j$ with equality precisely on $\lambda(S)$, and conversely. So $S$ is a face of $X$ if and only if $\lambda(S)$ is a face of $\xs$. The triples of (iii) are the images of the triples of $\cT$ under $\lambda^{-1}$, with their entries in increasing order, and the pairs that they contain are the images of the pairs of $\cP$. Both are comparisons of finite lists. This proves (iii).
+
+\emph{The coordinates.} By \eqref{eq:frame} the coordinates of $x_i$ are
+\[
+ \ip{\xs_0}{q},\qquad \frac{\ip{\xs_0}{q}+2\ip{\xs_{12}}{q}}{\sqrt3},\qquad \frac{2\vol{\xs_0}{\xs_{12}}{q}}{\sqrt3}
+ \qquad\text{for }q=\xs_{\lambda(i)}.
+\]
+Replace the points of $\xs$ by the points of $\xc$. The coordinates of $\xc$ are at most $1$ in absolute value and those of $\xs$ at most $2$, and they differ by at most $\delta=6\cdot10^{-108}$. A product of two coordinates therefore changes by at most $3\delta$ and a product of three by at most $7\delta$, so that an inner product changes by at most $9\delta$ and a determinant by at most $42\delta$. The inner products and the determinants of the rows of $\xc$ are integers divided by $10^{216}$ and by $10^{324}$. Let $m$ be the integer part of $10^{60}/\sqrt3$, that is, the integer with $3m^2\le10^{120}<3(m+1)^2$. Then $1/\sqrt3$ lies between $m/10^{60}$ and $(m+1)/10^{60}$, and the three numbers above differ from
+\[
+ \ip{\xc_0}{q^\circ},\qquad \frac{m}{10^{60}}\bigl(\ip{\xc_0}{q^\circ}+2\ip{\xc_{12}}{q^\circ}\bigr),\qquad \frac{2m}{10^{60}}\vol{\xc_0}{\xc_{12}}{q^\circ},
+\]
+where $q^\circ=\xc_{\lambda(i)}$, by less than $10^{-57}$. These are rational numbers with powers of ten as denominators. A comparison of integers shows that each of them differs from the entry of $X_0$ by at most $0.6\cdot10^{-50}$. This proves (iv).
+
+In Lean the hypotheses of this section are the structure \lean{Chiral} of the namespace \lean{N15.Structure}, in the files of \file{LeanCode/N15/Structure}. Lemma \ref{lem:triangle} is \lean{inner\_0\_12} and \lean{sum\_axis}, the map $V$ is \lean{toStd}, and Lemma \ref{lem:conjugate} is \lean{toStd\_turn} and \lean{toStd\_flip}. The four parts of the argument are \lean{group\_exact} for the symmetries, \lean{isPolyhedron\_std} for the faces, \lean{std\_close} for the coordinates, and \lean{isUniqueMinimizer\_std}. The integer comparisons are \lean{cert\_zero}, \lean{cert\_one} and \lean{cert\_two} in \file{Table.lean} of that folder. The result is \lean{N15.thomson15Structure\_of}: Theorem \ref{thm:labelled} implies Theorem \ref{thm:main}.
 
 \section{The proof in Lean}\label{sec:lean}
 
-The statement in \file{Showcase.lean} uses only Mathlib. The label type is \lean{Fin 15}, the point type is the Euclidean space of dimension three over $\R$, and the energy sums over $i<j$. The assertion \lean{HasSymmetryGroupD3} records the permutations, their multiplication relations and the signs of the six determinants. The last condition is the orientation test used in Section \ref{sec:symmetry}.
+The statement in \file{Showcase.lean} uses only Mathlib. The label type is \lean{Fin 15}, the point type is the Euclidean space of dimension three over $\R$, and the energy sums over $i<j$. The assertion \lean{HasSymmetryGroupD3} of that file is (ii) of Theorem \ref{thm:main}. The statement of Theorem \ref{thm:labelled} is \lean{N15.Labelled.Solution}; its assertion \lean{N15.Labelled.HasSymmetryGroupD3} records the permutations, their multiplication relations and the signs of the six determinants. The last condition is the orientation test used in Section \ref{sec:symmetry}.
 
 As in \cite{T13,T14}, a general theorem gives the mathematical implication of a successful test. An evaluation on the integers in the certificate supplies its hypotheses. For \eqref{eq:chord}, for instance, the theorem deduces an inequality for every real point of the interval from comparisons of integer columns. In the graph search the general theorem is the induction of Section \ref{sec:enumeration}.
 
@@ -1172,15 +1320,17 @@ The implementation uses the methods of \cite{CAP}. We describe two examples wher
 
 Subtrees are proved separately. The propositions at a join specify the intervals or graph states at the children. Lean checks the supplied proofs against these propositions, independently of the programs proposing factors, cuts and permutations.
 
-Here are the final steps in the namespace \lean{Thomson15}.
+Here are the final steps.
 \begin{itemize}
-\item \lean{thomson\_15\_candidate} in \file{Showcase_WithProofs.lean} proves the assertion about the identified minimum and comparison within $1/20$ in every inner product after relabelling. The margin following \eqref{eq:error} explains the size of this neighbourhood. The larger comparison is in \file{LeanCode/N15/Candidate/Hull.lean}.
-\item \lean{verified\_census} in \file{Showcase_Global.lean} joins the proofs for the $31$ rows and yields the finite coverage used in Theorem \ref{thm:census}. The theorem \lean{thomson\_15\_key} combines this coverage with the energy exclusions and gives $K$ up to relabelling.
-\item \lean{thomson\_15\_of\_finite} takes the excluded catalogue, the finite coverage, the five ordinary and five ordered tree statements and the last chord bound. The proof supplies the extra $363$ exclusions and the other bounds of Section \ref{sec:boxes}. This yields the localization needed by \lean{thomson\_15\_of\_localization}.
-\item \lean{thomson\_15\_points} supplies the proofs of all the hypotheses and has type \lean{Thomson15.Solution}. Lean reports only the axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}.
+\item \lean{N15.Labelled.thomson\_15\_candidate} in \file{LeanCode/N15/Labelled/Reduction.lean} proves the assertion about the identified minimum and comparison within $1/20$ in every inner product after relabelling. The margin following \eqref{eq:error} explains the size of this neighbourhood. The larger comparison is in \file{LeanCode/N15/Candidate/Hull.lean}.
+\item \lean{N15.Labelled.verified\_census} in \file{Certificates/Theorem/Thomson15.lean} joins the proofs for the $31$ rows and yields the finite coverage used in Theorem \ref{thm:census}. The theorem \lean{thomson\_15\_key} of the same file combines this coverage with the energy exclusions and gives $K$ up to relabelling.
+\item \lean{N15.Labelled.thomson\_15\_of\_finite} takes the excluded catalogue, the finite coverage, the five ordinary and five ordered tree statements and the last chord bound. The proof supplies the extra $363$ exclusions and the other bounds of Section \ref{sec:boxes}. This yields the localization needed by \lean{thomson\_15\_of\_localization}.
+\item \lean{N15.Labelled.solution} supplies the proofs of all the hypotheses and has type \lean{N15.Labelled.Solution}. This is Theorem \ref{thm:labelled}.
+\item \lean{N15.thomson15Structure\_of} in \file{LeanCode/N15/Structure.lean} is Section \ref{sec:standard}, and \lean{N15.thomson15Structure} in \file{Certificates/Theorem/Thomson15.lean} is Theorem \ref{thm:main}.
+\item \lean{Thomson15.thomson\_15\_points} in \file{Showcase_WithProofs.lean} states Theorem \ref{thm:main} with the definitions of \file{Showcase.lean} and proves it from the previous item. Lean reports only the axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}.
 \end{itemize}
 
-The command \lean{bash scripts/verify.sh full} reproduces the large proof modules. The final import with the energy sums written out is recorded in \file{Certificates/Checks/global.log}.
+The certificates are Lean modules in the folder \file{Certificates}: the search rows of Section \ref{sec:enumeration} in \file{Certificates/Census}, the chord bounds of Section \ref{sec:boxes} in \file{Certificates/Zonal}, and the other bounds in the folders that \file{Certificates/README.md} lists. The command \lean{lake build} compiles them together with the two showcase files.
 
 \begin{thebibliography}{9}
 \bibitem{T13} \emph{The Thomson problem for thirteen points}, analytic arguments in \url{https://github.com/lukasliehr/Thomson-13-Points/tree/main/AnalyticArguments}.
@@ -1192,7 +1342,7 @@ The command \lean{bash scripts/verify.sh full} reproduces the large proof module
 \appendix
 \section{The reference configuration}\label{sec:digits}
 
-For each label $i$ and coordinate $k$, read both lines of digits as one signed integer and divide by $10^{108}$ to obtain $\xc_{i,k}$. The indices $k=1,2,3$ correspond to $0,1,2$ in \lean{Fin 3}. The integers are \lean{Thomson15.coordinates} in \file{Showcase.lean}.
+For each label $i$ and coordinate $k$, read both lines of digits as one signed integer and divide by $10^{108}$ to obtain $\xc_{i,k}$. The indices $k=1,2,3$ correspond to $0,1,2$ in \lean{Fin 3}. The integers are \lean{N15.Labelled.coordinates} in \file{LeanCode/N15/Labelled/Statement.lean}.
 
 \begin{center}
 \footnotesize
@@ -1317,4 +1467,78 @@ $14$ & $1$ & $-$ & \texttt{106606545\,176402957\,002395383\,431747754\,137130665
 \bottomrule
 \end{tabular}
 \end{center}
+\clearpage
+\section{The table of the statement}\label{sec:table}
+
+The entries $x^0_{i,k}$ of the table $X_0$ of Theorem \ref{thm:main}. The indices $k=1,2,3$ correspond to $0,1,2$ in \lean{Fin 3}. The table is \lean{Thomson15.X\textsubscript{0}} in \file{Showcase.lean}.
+
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}rrr@{\;}l@{}}
+\toprule
+$i$ & $k$ & & \multicolumn{1}{c}{$x^0_{i,k}$}\\
+\midrule
+$0$ & $1$ & $+$ & \texttt{1} \\
+ & $2$ & $$ & \texttt{0} \\
+ & $3$ & $$ & \texttt{0} \\
+\addlinespace[2.5pt]
+$1$ & $1$ & $-$ & \texttt{0.5} \\
+ & $2$ & $+$ & \texttt{0.8660254037\,8443864676\,3723170752\,9361834714\,0262690519} \\
+ & $3$ & $$ & \texttt{0} \\
+\addlinespace[2.5pt]
+$2$ & $1$ & $-$ & \texttt{0.5} \\
+ & $2$ & $-$ & \texttt{0.8660254037\,8443864676\,3723170752\,9361834714\,0262690519} \\
+ & $3$ & $$ & \texttt{0} \\
+\addlinespace[2.5pt]
+$3$ & $1$ & $+$ & \texttt{0.3770660458\,7572397626\,6519682160\,2248716401\,0658287594} \\
+ & $2$ & $+$ & \texttt{0.8320918646\,0480128119\,1401514728\,8910728682\,0567133944} \\
+ & $3$ & $+$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$4$ & $1$ & $-$ & \texttt{0.9091457159\,6798146966\,5653137318\,5607385248\,2455663528} \\
+ & $2$ & $-$ & \texttt{0.0894971576\,6947511736\,5424737862\,4800360976\,4750378568} \\
+ & $3$ & $+$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$5$ & $1$ & $+$ & \texttt{0.5320796700\,9225749339\,9133455158\,3358668847\,1797375934} \\
+ & $2$ & $-$ & \texttt{0.7425947069\,3532616382\,5976776866\,4110367705\,5816755377} \\
+ & $3$ & $+$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$6$ & $1$ & $+$ & \texttt{0.3770660458\,7572397626\,6519682160\,2248716401\,0658287594} \\
+ & $2$ & $-$ & \texttt{0.8320918646\,0480128119\,1401514728\,8910728682\,0567133944} \\
+ & $3$ & $-$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$7$ & $1$ & $+$ & \texttt{0.5320796700\,9225749339\,9133455158\,3358668847\,1797375934} \\
+ & $2$ & $+$ & \texttt{0.7425947069\,3532616382\,5976776866\,4110367705\,5816755377} \\
+ & $3$ & $-$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$8$ & $1$ & $-$ & \texttt{0.9091457159\,6798146966\,5653137318\,5607385248\,2455663528} \\
+ & $2$ & $+$ & \texttt{0.0894971576\,6947511736\,5424737862\,4800360976\,4750378568} \\
+ & $3$ & $-$ & \texttt{0.4067484799\,0638081123\,4125123093\,2883680215\,9182771947} \\
+\addlinespace[2.5pt]
+$9$ & $1$ & $+$ & \texttt{0.5577319898\,9362032392\,4759344587\,9140721169\,8922213469} \\
+ & $2$ & $+$ & \texttt{0.0681206796\,2095187165\,0677431598\,9758203550\,9524454995} \\
+ & $3$ & $+$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\addlinespace[2.5pt]
+$10$ & $1$ & $-$ & \texttt{0.3378602340\,2161538759\,0746491080\,2464810587\,9593793367} \\
+ & $2$ & $+$ & \texttt{0.4489497319\,4064505973\,9581591964\,7961416359\,8721069452} \\
+ & $3$ & $+$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\addlinespace[2.5pt]
+$11$ & $1$ & $-$ & \texttt{0.2198717558\,7200493633\,4012853507\,6675910581\,9328420102} \\
+ & $2$ & $-$ & \texttt{0.5170704115\,6159693139\,0259023563\,7719619910\,8245524447} \\
+ & $3$ & $+$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\addlinespace[2.5pt]
+$12$ & $1$ & $+$ & \texttt{0.5577319898\,9362032392\,4759344587\,9140721169\,8922213469} \\
+ & $2$ & $-$ & \texttt{0.0681206796\,2095187165\,0677431598\,9758203550\,9524454995} \\
+ & $3$ & $-$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\addlinespace[2.5pt]
+$13$ & $1$ & $-$ & \texttt{0.2198717558\,7200493633\,4012853507\,6675910581\,9328420102} \\
+ & $2$ & $+$ & \texttt{0.5170704115\,6159693139\,0259023563\,7719619910\,8245524447} \\
+ & $3$ & $-$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\addlinespace[2.5pt]
+$14$ & $1$ & $-$ & \texttt{0.3378602340\,2161538759\,0746491080\,2464810587\,9593793367} \\
+ & $2$ & $-$ & \texttt{0.4489497319\,4064505973\,9581591964\,7961416359\,8721069452} \\
+ & $3$ & $-$ & \texttt{0.8272210106\,4786926096\,2699849919\,2313458784\,0432617446} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
 \end{document}

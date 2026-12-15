@@ -70,7 +70,7 @@ LEAN_NUM_THREADS=2 lake build N15.Graph.ReplayReuse.Measure N15.Graph.ReplayReus
 
 [Tests](Tests.lean) exercises both comparators on positive and negative
 fixtures. The two timing modules use the same frozen inputs for each
-variant. During one two-worker build on Worldstream the Lean profiler
+variant. During one two-worker build on a server the Lean profiler
 reported the following kernel checking times.
 
 | Workload | Original | Packed or supplied rank | Shortcut with supplied rank |

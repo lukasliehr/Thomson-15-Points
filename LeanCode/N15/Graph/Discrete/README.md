@@ -1,6 +1,6 @@
 # The finite graph problem
 
-[The global proof](../../../../Showcase_Global.lean) applies `thomson_15_of_finite` to the verified numerical trees and a proof of `N15.FiniteCoverage` for their key list. This last assertion concerns a set of fifteen labels.
+[The global proof](../../../../Certificates/Theorem/Thomson15.lean) applies `thomson_15_of_finite` to the verified numerical trees and a proof of `N15.FiniteCoverage` for their key list. This last assertion concerns a set of fifteen labels.
 
 > Every symmetric contact matrix that passes the local restrictions and admits a coherent family of states is isomorphic to a listed key.
 
@@ -22,7 +22,7 @@ This statement may include matrices that have no geometric realization. The one 
 
 ## Verified enumeration
 
-[The Lean replay](../Replay/README.md) checks unfilled walks, choices at the root and partial rows, closure propagation, continuation masks and identification with full keys. The [expanded census](../../../../scripts/graph/README.md) removes some count tests by admitting 363 more keys. [The final proof](../../../../Showcase_Global.lean) assembles all starting branches into `verified_census`. The external search proposes instructions only.
+[The Lean replay](../Replay/README.md) checks unfilled walks, choices at the root and partial rows, closure propagation, continuation masks and identification with full keys. The expanded census removes some count tests by admitting 363 more keys. [The final proof](../../../../Certificates/Theorem/Thomson15.lean) assembles all starting branches into `verified_census`. The external search proposes instructions only.
 
 ## Starting branches
 
@@ -34,7 +34,7 @@ A second version, [localizes_of_seventeen](../../EdgeCount/Ranking.lean), uses o
 
 [Reuse.lean](Reuse.lean) represents the local search data by the induced matrix, the marked vertices, a root label and the list of unfilled walks. A relabelling acts on the representation of the state. The original matrix, its coherent family and the unknown continuation are unchanged. `View.reuse` therefore transports a coverage theorem from an unrestricted visit to an equivalent visit. A restricted continuation cannot fill an unrestricted cache entry.
 
-[Compare.lean](Compare.lean) performs the equality checks on the offered permutations, adjacency bits, closure bits and complete lists of boundary labels. Its verified implications for [102 actual repeats](../../../../Certificates/Graph/Repeated.lean) give a small test of the format. The [measurements for the full external search](../../../../scripts/graph/README.md) count the masks avoided by this rule.
+[Compare.lean](Compare.lean) performs the equality checks on the offered permutations, adjacency bits, closure bits and complete lists of boundary labels. Its verified implications for [102 actual repeats](../../../../Certificates/Graph/Repeated.lean) give a small test of the format.
 
 ## Production verification
 

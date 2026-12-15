@@ -32,19 +32,6 @@ rank, and the successful test.
    after five neighbours. The Lean kernel checks both lookups against
    the original tables at every one of their 32,768 addresses.
 
-The two unpaged numerals can also be constructed from the existing
-generator in the repository root. The printed words are ordered as
-`big6`, then `big5`.
-
-~~~sh
-PYTHONPATH=scripts/graph/linktable python3 -B - <<'PY'
-from generate import packed, project
-same, extra, _ = project()
-for row in [same[6], extra[5]]:
-    print(format(packed(row, 5), 'x'))
-PY
-~~~
-
 ## Optional reason bits
 
 [InvalidHint](InvalidHint.lean) provides `invalidHint b rank i u`.
@@ -66,8 +53,8 @@ LEAN_NUM_THREADS=1 lake build N15.Graph.ReplayReuse.InvalidMeasure \
 ~~~
 
 [InvalidMeasure](InvalidMeasure.lean) checks 224 distinct synthetic
-open-row failures at each size under both evaluators. One Worldstream
-run at low scheduling priority gave the following kernel checking times.
+open-row failures at each size under both evaluators. One run on a
+server at low scheduling priority gave the following kernel checking times.
 
 | Exposed size | Full mask compared with zero | Direct rejection |
 |---|---:|---:|

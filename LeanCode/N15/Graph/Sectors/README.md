@@ -49,4 +49,4 @@ For $W$ equal to one boundary cycle the value $b_W(u,v)+m_W(u,v)$ is independent
 
 ## From face boundaries to the full proof
 
-The [transfer to discrete data](../Discrete/README.md) connects these theorems to a finite search. The [Lean checker](../Replay/README.md) handles complete initial stars, closure choices, visible and hidden sites, cyclic walk updates and terminal relabellings. Its [coverage theorem](../../../../Showcase_Global.lean) applies to the actual list of keys.
+The [transfer to discrete data](../Discrete/README.md) connects these theorems to a finite search. The [Lean checker](../Replay/README.md) handles complete initial stars, closure choices, visible and hidden sites, cyclic walk updates and terminal relabellings. Its [coverage theorem](../../../../Certificates/Theorem/Thomson15.lean) applies to the actual list of keys.
